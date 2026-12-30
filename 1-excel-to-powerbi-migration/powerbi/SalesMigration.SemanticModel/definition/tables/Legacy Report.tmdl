@@ -1,27 +1,35 @@
 /// Monthly totals from the old Excel report. Used only for reconciliation
 table 'Legacy Report'
+	lineageTag: 4d4e19dd-0a32-49db-ab15-b4295cc83c73
 
 	/// Monthly total from the old Excel report
 	measure 'Legacy Sales' = SUM('Legacy Report'[Legacy Amount])
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 5a4bc55c-2f2e-429c-b471-b09200e649a7
 
 	/// New total less old total
 	measure 'Sales Difference' = [Total Sales] - [Legacy Sales]
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: db0ac5dd-72dc-41f3-a8e0-116e59a7fd46
 
 	/// Match when old and new agree to the cent
 	measure 'Reconciliation Status' = IF(ABS([Sales Difference]) < 0.01, "Match", "Check")
+		lineageTag: 28f849d7-645b-4f40-8773-676c36d5622c
 
 	column 'Month Start'
 		dataType: dateTime
 		isHidden
 		formatString: yyyy-mm-dd
+		lineageTag: 229aaac7-3614-4845-8d98-d2adad6c1c5c
 		summarizeBy: none
 		sourceColumn: Month Start
+
+		annotation UnderlyingDateTimeDataType = Date
 
 	column 'Legacy Amount'
 		dataType: decimal
 		isHidden
+		lineageTag: 538b8bcf-dc3e-4089-9307-4282e20eb049
 		summarizeBy: none
 		sourceColumn: Legacy Amount
 

@@ -10,6 +10,8 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_QueryOrder = ["ProjectFolder", "Sales", "Date", "Product", "Region", "Legacy Report"]
 
+annotation PBI_ProTooling = ["DevMode"]
+
 ref table Sales
 ref table Date
 ref table Product

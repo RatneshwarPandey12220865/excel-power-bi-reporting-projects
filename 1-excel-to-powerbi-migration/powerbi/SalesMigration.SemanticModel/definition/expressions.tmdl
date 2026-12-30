@@ -1,2 +1,5 @@
 expression ProjectFolder = "C:\Users\pande\Desktop\a\Project\PowerBI\1-excel-to-powerbi-migration\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: 308686c0-edbb-4153-b3ad-a4b5b5ed756b
+
+	annotation PBI_ResultType = Text
 

@@ -1,25 +1,30 @@
 /// One row per sales territory
 table Region
+	lineageTag: 377a8c17-c103-424f-9004-23b7f09f6718
 
 	column SalesTerritoryKey
 		dataType: int64
 		isHidden
 		isKey
+		lineageTag: c931d253-6eae-43e3-8f0d-5c76ce52ff31
 		summarizeBy: none
 		sourceColumn: SalesTerritoryKey
 
 	column Region
 		dataType: string
+		lineageTag: 10e0690f-56db-4e9f-86b3-09b979c04510
 		summarizeBy: none
 		sourceColumn: Region
 
 	column Country
 		dataType: string
+		lineageTag: d1652f82-a7d8-4603-9e2e-070bed09c195
 		summarizeBy: none
 		sourceColumn: Country
 
 	column Group
 		dataType: string
+		lineageTag: c8c78d14-ddae-4e8d-93aa-879b53968fbc
 		summarizeBy: none
 		sourceColumn: Group
 

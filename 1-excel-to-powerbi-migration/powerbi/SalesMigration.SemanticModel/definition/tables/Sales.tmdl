@@ -1,21 +1,26 @@
 /// Fact table: one row per sales order line
 table Sales
+	lineageTag: 68172d43-2239-41a4-ba0e-4de0ef546701
 
 	/// Sales value of all order lines
 	measure 'Total Sales' = SUM(Sales[Sales Amount])
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 60d23e87-be52-4f3a-b8e8-2107b5de1e29
 
 	/// Units sold
 	measure 'Total Quantity' = SUM(Sales[Order Quantity])
 		formatString: #,0
+		lineageTag: 070eeed6-fb3f-4591-b9fe-59d7abff0a06
 
 	/// Sales less product cost, as a share of sales
 	measure 'Gross Margin %' = DIVIDE([Total Sales] - SUM(Sales[Total Product Cost]), [Total Sales])
 		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: c7e06ef7-4d40-4ed1-9a62-12e5126e97aa
 
 	/// Sales in the month before the one shown
 	measure 'Previous Month Sales' = CALCULATE([Total Sales], DATEADD('Date'[Date], -1, MONTH))
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 9f3c7bfe-df82-4cb0-8314-0e62bea7e6a5
 
 	/// Month-on-month growth. Blank unless exactly one month is in view
 	measure 'MoM Growth %' =
@@ -24,14 +29,17 @@ table Sales
 			    DIVIDE([Total Sales] - [Previous Month Sales], [Previous Month Sales])
 			)
 		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 0e6979cb-3993-4efb-8921-cb8ee80b2bdb
 
 	/// Calendar year to date, from 1 January
 	measure 'Sales YTD' = IF(NOT ISBLANK([Total Sales]), TOTALYTD([Total Sales], 'Date'[Date]))
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: ec963f23-4222-45f3-ab9b-964c3f6efbd6
 
 	/// Fiscal year to date, from 1 July
 	measure 'Sales Fiscal YTD' = IF(NOT ISBLANK([Total Sales]), TOTALYTD([Total Sales], 'Date'[Date], "06-30"))
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: cc47b76d-c49b-43a2-82b1-0e2ac83d348d
 
 	/// Sales in the last month with complete data
 	measure 'Latest Full Month Sales' =
@@ -39,6 +47,7 @@ table Sales
 			VAR FullMonth = CALCULATE(MAX('Date'[Month Key]), FILTER(ALL('Date'), 'Date'[Month End] <= LastSale))
 			RETURN CALCULATE([Total Sales], FILTER(ALL('Date'), 'Date'[Month Key] = FullMonth))
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: 4f633415-efbf-4645-9f5f-e05034612a07
 
 	/// Month-on-month growth for the last complete month
 	measure 'Latest Full Month MoM %' =
@@ -46,6 +55,7 @@ table Sales
 			VAR FullMonth = CALCULATE(MAX('Date'[Month Key]), FILTER(ALL('Date'), 'Date'[Month End] <= LastSale))
 			RETURN CALCULATE([MoM Growth %], FILTER(ALL('Date'), 'Date'[Month Key] = FullMonth))
 		formatString: 0.0%;-0.0%;0.0%
+		lineageTag: 508d7971-a8eb-4660-84f2-265388119987
 
 	/// Calendar year to date at the last complete month
 	measure 'Latest Full Month YTD' =
@@ -53,40 +63,47 @@ table Sales
 			VAR FullMonth = CALCULATE(MAX('Date'[Month Key]), FILTER(ALL('Date'), 'Date'[Month End] <= LastSale))
 			RETURN CALCULATE([Sales YTD], FILTER(ALL('Date'), 'Date'[Month Key] = FullMonth))
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: ee7de979-3871-44ac-b5de-c4bfb61e0d4a
 
 	column SalesOrderLineKey
 		dataType: int64
 		isHidden
+		lineageTag: 6e7d52e4-5f7f-4598-8e19-141b2e39d268
 		summarizeBy: none
 		sourceColumn: SalesOrderLineKey
 
 	column ProductKey
 		dataType: int64
 		isHidden
+		lineageTag: f8daa33c-7a42-4fc7-9041-029963f9b360
 		summarizeBy: none
 		sourceColumn: ProductKey
 
 	column SalesTerritoryKey
 		dataType: int64
 		isHidden
+		lineageTag: 97c81c6e-202c-461e-aa44-2852ea308770
 		summarizeBy: none
 		sourceColumn: SalesTerritoryKey
 
 	column 'Order Quantity'
 		dataType: int64
 		isHidden
+		lineageTag: a4848770-e70c-4f75-8293-1e767567c744
 		summarizeBy: none
 		sourceColumn: Order Quantity
 
 	column 'Sales Amount'
 		dataType: decimal
 		isHidden
+		lineageTag: 7acdf26a-265d-45a3-9107-e3df64103efb
 		summarizeBy: none
 		sourceColumn: Sales Amount
 
 	column 'Total Product Cost'
 		dataType: decimal
 		isHidden
+		lineageTag: 46ecd09c-7ffc-402e-bff0-94025cea3ae8
 		summarizeBy: none
 		sourceColumn: Total Product Cost
 
@@ -94,8 +111,11 @@ table Sales
 		dataType: dateTime
 		isHidden
 		formatString: yyyy-mm-dd
+		lineageTag: 04f4d7d7-88e4-40ef-b329-f61ed7148712
 		summarizeBy: none
 		sourceColumn: Order Date
+
+		annotation UnderlyingDateTimeDataType = Date
 
 	partition Sales = m
 		mode: import

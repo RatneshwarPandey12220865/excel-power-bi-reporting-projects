@@ -5,8 +5,8 @@
     "x": 20,
     "y": 475,
     "z": 8000,
-    "width": 820,
     "height": 235,
+    "width": 820,
     "tabOrder": 8000
   },
   "visual": {
@@ -103,11 +103,9 @@
             },
             "direction": "Descending"
           }
-        ],
-        "isDefaultSort": false
+        ]
       }
     },
-    "drillFilterOtherVisuals": true,
     "visualContainerObjects": {
       "title": [
         {
@@ -129,6 +127,7 @@
           }
         }
       ]
-    }
+    },
+    "drillFilterOtherVisuals": true
   }
 }

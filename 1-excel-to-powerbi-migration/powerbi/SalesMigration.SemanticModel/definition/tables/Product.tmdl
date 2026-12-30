@@ -1,41 +1,49 @@
 /// One row per product
 table Product
+	lineageTag: b9ef65b9-0e3d-4260-8c7b-8698041b7185
 
 	column ProductKey
 		dataType: int64
 		isHidden
 		isKey
+		lineageTag: b722eff2-79e2-4df3-a512-07e4c682fc47
 		summarizeBy: none
 		sourceColumn: ProductKey
 
 	column SKU
 		dataType: string
+		lineageTag: 4664707b-f934-4135-91fe-6ee3efeb46e9
 		summarizeBy: none
 		sourceColumn: SKU
 
 	column Product
 		dataType: string
+		lineageTag: f527ae4f-1e48-4198-9242-1afc8325e9bd
 		summarizeBy: none
 		sourceColumn: Product
 
 	column Subcategory
 		dataType: string
+		lineageTag: 890c4854-b16f-417b-9ba3-1477d2b3804a
 		summarizeBy: none
 		sourceColumn: Subcategory
 
 	column Category
 		dataType: string
+		lineageTag: 4e29ff14-bb24-4cd0-b567-903e7accf6ed
 		summarizeBy: none
 		sourceColumn: Category
 
 	column Color
 		dataType: string
+		lineageTag: adc1605b-4f41-42d8-bb54-667493d9e975
 		summarizeBy: none
 		sourceColumn: Color
 
 	column 'List Price'
 		dataType: decimal
 		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		lineageTag: af67a804-239a-4291-a85c-b543b4b88f52
 		summarizeBy: none
 		sourceColumn: List Price
 
