@@ -62,7 +62,7 @@ What the quality checks find:
 ## Opening the Power BI files
 
 1. If the project is not in the folder it was built in, go to **Transform data > Edit parameters** and set `ProjectFolder` to your own path, ending with a backslash: the `1-excel-to-powerbi-migration` folder for Project 1, or `3-multi-source-dashboard` for Project 3.
-2. The files hold no data, so visuals are blank at first. Click **Refresh now** in the bar above the report. If the bar comes back, click it again: the first refresh links the tables and the second loads the data.
+2. The files hold no data, so visuals are blank at first. Click **Refresh now** in the bar above the report. If the bar comes back, click it again: the first refresh links the tables and the second loads the data. Loading can take a couple of minutes. If a bar about pending changes appears afterwards, click **Apply changes**.
 
 Project 2 finds its own folder, so it needs no change.
 
