@@ -1,0 +1,39 @@
+/// Monthly totals from the old Excel report. Used only for reconciliation
+table 'Legacy Report'
+
+	/// Monthly total from the old Excel report
+	measure 'Legacy Sales' = SUM('Legacy Report'[Legacy Amount])
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+
+	/// New total less old total
+	measure 'Sales Difference' = [Total Sales] - [Legacy Sales]
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+
+	/// Match when old and new agree to the cent
+	measure 'Reconciliation Status' = IF(ABS([Sales Difference]) < 0.01, "Match", "Check")
+
+	column 'Month Start'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Month Start
+
+	column 'Legacy Amount'
+		dataType: decimal
+		isHidden
+		summarizeBy: none
+		sourceColumn: Legacy Amount
+
+	partition 'Legacy Report' = m
+		mode: import
+		source =
+				let
+				    Book = Excel.Workbook(File.Contents(ProjectFolder & "excel\Monthly_Sales_Report.xlsx"), null, true),
+				    Report = Book{[Item="MonthlyReport",Kind="Table"]}[Data],
+				    Keep = Table.SelectColumns(Report, {"Month","Total Sales"}),
+				    Types = Table.TransformColumnTypes(Keep, {{"Month", type date}, {"Total Sales", Currency.Type}}),
+				    Rename = Table.RenameColumns(Types, {{"Month", "Month Start"}, {"Total Sales", "Legacy Amount"}})
+				in
+				    Rename
+

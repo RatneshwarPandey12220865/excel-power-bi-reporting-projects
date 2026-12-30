@@ -1,0 +1,60 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/1.0.0/schema.json",
+  "name": "cardDiff",
+  "position": {
+    "x": 650,
+    "y": 70,
+    "z": 3000,
+    "width": 295,
+    "height": 110,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Legacy Report"
+                    }
+                  },
+                  "Property": "Sales Difference"
+                }
+              },
+              "queryRef": "Legacy Report.Sales Difference",
+              "nativeQueryRef": "Sales Difference"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true,
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Difference'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

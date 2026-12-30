@@ -1,0 +1,113 @@
+/// Fact table: one row per sales order line
+table Sales
+
+	/// Sales value of all order lines
+	measure 'Total Sales' = SUM(Sales[Sales Amount])
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+
+	/// Units sold
+	measure 'Total Quantity' = SUM(Sales[Order Quantity])
+		formatString: #,0
+
+	/// Sales less product cost, as a share of sales
+	measure 'Gross Margin %' = DIVIDE([Total Sales] - SUM(Sales[Total Product Cost]), [Total Sales])
+		formatString: 0.0%;-0.0%;0.0%
+
+	/// Sales in the month before the one shown
+	measure 'Previous Month Sales' = CALCULATE([Total Sales], DATEADD('Date'[Date], -1, MONTH))
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+
+	/// Month-on-month growth. Blank unless exactly one month is in view
+	measure 'MoM Growth %' =
+			IF(
+			    DISTINCTCOUNT('Date'[Month Key]) = 1 && NOT ISBLANK([Total Sales]),
+			    DIVIDE([Total Sales] - [Previous Month Sales], [Previous Month Sales])
+			)
+		formatString: 0.0%;-0.0%;0.0%
+
+	/// Calendar year to date, from 1 January
+	measure 'Sales YTD' = IF(NOT ISBLANK([Total Sales]), TOTALYTD([Total Sales], 'Date'[Date]))
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+
+	/// Fiscal year to date, from 1 July
+	measure 'Sales Fiscal YTD' = IF(NOT ISBLANK([Total Sales]), TOTALYTD([Total Sales], 'Date'[Date], "06-30"))
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+
+	/// Sales in the last month with complete data
+	measure 'Latest Full Month Sales' =
+			VAR LastSale = CALCULATE(MAX(Sales[Order Date]), ALL(Sales), ALL('Date'))
+			VAR FullMonth = CALCULATE(MAX('Date'[Month Key]), FILTER(ALL('Date'), 'Date'[Month End] <= LastSale))
+			RETURN CALCULATE([Total Sales], FILTER(ALL('Date'), 'Date'[Month Key] = FullMonth))
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+
+	/// Month-on-month growth for the last complete month
+	measure 'Latest Full Month MoM %' =
+			VAR LastSale = CALCULATE(MAX(Sales[Order Date]), ALL(Sales), ALL('Date'))
+			VAR FullMonth = CALCULATE(MAX('Date'[Month Key]), FILTER(ALL('Date'), 'Date'[Month End] <= LastSale))
+			RETURN CALCULATE([MoM Growth %], FILTER(ALL('Date'), 'Date'[Month Key] = FullMonth))
+		formatString: 0.0%;-0.0%;0.0%
+
+	/// Calendar year to date at the last complete month
+	measure 'Latest Full Month YTD' =
+			VAR LastSale = CALCULATE(MAX(Sales[Order Date]), ALL(Sales), ALL('Date'))
+			VAR FullMonth = CALCULATE(MAX('Date'[Month Key]), FILTER(ALL('Date'), 'Date'[Month End] <= LastSale))
+			RETURN CALCULATE([Sales YTD], FILTER(ALL('Date'), 'Date'[Month Key] = FullMonth))
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+
+	column SalesOrderLineKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: SalesOrderLineKey
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+	column SalesTerritoryKey
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: SalesTerritoryKey
+
+	column 'Order Quantity'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Order Quantity
+
+	column 'Sales Amount'
+		dataType: decimal
+		isHidden
+		summarizeBy: none
+		sourceColumn: Sales Amount
+
+	column 'Total Product Cost'
+		dataType: decimal
+		isHidden
+		summarizeBy: none
+		sourceColumn: Total Product Cost
+
+	column 'Order Date'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Order Date
+
+	partition Sales = m
+		mode: import
+		source =
+				let
+				    Book = Excel.Workbook(File.Contents(ProjectFolder & "data\AdventureWorks Sales.xlsx"), null, true),
+				    Sheet = Book{[Item="Sales_data",Kind="Sheet"]}[Data],
+				    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+				    Keep = Table.SelectColumns(Headers, {"SalesOrderLineKey","OrderDateKey","ProductKey","SalesTerritoryKey","Order Quantity","Sales Amount","Total Product Cost"}),
+				    AddDate = Table.AddColumn(Keep, "Order Date", each Date.FromText(Text.From([OrderDateKey]), [Format="yyyyMMdd"]), type date),
+				    Drop = Table.RemoveColumns(AddDate, {"OrderDateKey"}),
+				    Types = Table.TransformColumnTypes(Drop, {{"SalesOrderLineKey", Int64.Type}, {"ProductKey", Int64.Type}, {"SalesTerritoryKey", Int64.Type}, {"Order Quantity", Int64.Type}, {"Sales Amount", Currency.Type}, {"Total Product Cost", Currency.Type}})
+				in
+				    Types
+

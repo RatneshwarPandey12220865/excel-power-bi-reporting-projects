@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "SalesMigration"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "5382cd13-6949-55d1-a5c1-17b2a0cbdf2c"
+  }
+}

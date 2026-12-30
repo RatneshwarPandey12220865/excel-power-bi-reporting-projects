@@ -1,0 +1,1830 @@
+Order Line,Order Date,Region,Category,Product,Quantity,Sales Amount
+SO55233 - 1,2019-10-01,Southwest,Bikes,"Road-750 Black, 48",4,1295.98
+SO55233 - 10,2019-10-01,Southwest,Components,"ML Road Frame-W - Yellow, 44",6,2141.39
+SO55233 - 11,2019-10-01,Southwest,Clothing,"Racing Socks, M",8,43.15
+SO55233 - 12,2019-10-01,Southwest,Clothing,"Racing Socks, L",8,43.15
+SO55233 - 13,2019-10-01,Southwest,Components,HL Road Pedal,4,194.38
+SO55233 - 14,2019-10-01,Southwest,Bikes,"Road-250 Black, 52",4,5864.04
+SO55233 - 15,2019-10-01,Southwest,Bikes,"Road-350-W Yellow, 42",1,1020.59
+SO55233 - 16,2019-10-01,Southwest,Bikes,"Road-250 Black, 44",4,5864.04
+SO55233 - 17,2019-10-01,Southwest,Components,"LL Road Frame - Black, 52",5,1011.66
+SO55233 - 18,2019-10-01,Southwest,Bikes,"Road-550-W Yellow, 42",1,672.29
+SO55233 - 19,2019-10-01,Southwest,Bikes,"Road-750 Black, 44",6,1943.96
+SO55233 - 2,2019-10-01,Southwest,Bikes,"Road-750 Black, 58",5,1619.97
+SO55233 - 20,2019-10-01,Southwest,Bikes,"Road-550-W Yellow, 38",6,4033.76
+SO55233 - 21,2019-10-01,Southwest,Components,ML Road Pedal,5,186.27
+SO55233 - 22,2019-10-01,Southwest,Bikes,"Road-750 Black, 52",1,323.99
+SO55233 - 23,2019-10-01,Southwest,Bikes,"Road-250 Red, 58",5,7330.05
+SO55233 - 24,2019-10-01,Southwest,Bikes,"Road-350-W Yellow, 48",2,2041.19
+SO55233 - 25,2019-10-01,Southwest,Bikes,"Road-550-W Yellow, 48",6,4033.76
+SO55233 - 3,2019-10-01,Southwest,Bikes,"Road-550-W Yellow, 40",2,1344.59
+SO55233 - 4,2019-10-01,Southwest,Bikes,"Road-550-W Yellow, 44",1,672.29
+SO55233 - 5,2019-10-01,Southwest,Bikes,"Road-350-W Yellow, 40",5,5102.97
+SO55233 - 6,2019-10-01,Southwest,Bikes,"Road-350-W Yellow, 44",1,1020.59
+SO55233 - 7,2019-10-01,Southwest,Bikes,"Road-250 Black, 48",4,5864.04
+SO55233 - 8,2019-10-01,Southwest,Bikes,"Road-250 Black, 58",5,7330.05
+SO55233 - 9,2019-10-01,Southwest,Components,LL Road Pedal,5,121.47
+SO55234 - 1,2019-10-02,Southeast,Bikes,"Mountain-400-W Silver, 46",1,461.69
+SO55234 - 10,2019-10-02,Southeast,Components,"LL Mountain Frame - Silver, 40",1,158.43
+SO55234 - 11,2019-10-02,Southeast,Components,LL Mountain Seat/Saddle,1,16.27
+SO55234 - 12,2019-10-02,Southeast,Components,"LL Mountain Frame - Black, 42",1,149.87
+SO55234 - 13,2019-10-02,Southeast,Components,"LL Mountain Frame - Black, 48",2,299.75
+SO55234 - 14,2019-10-02,Southeast,Components,"LL Mountain Frame - Silver, 44",2,316.86
+SO55234 - 15,2019-10-02,Southeast,Clothing,"Long-Sleeve Logo Jersey, L",1,29.99
+SO55234 - 16,2019-10-02,Southeast,Clothing,"Short-Sleeve Classic Jersey, L",5,161.97
+SO55234 - 17,2019-10-02,Southeast,Clothing,"Women's Mountain Shorts, S",7,293.96
+SO55234 - 18,2019-10-02,Southeast,Clothing,"Half-Finger Gloves, M",4,58.78
+SO55234 - 19,2019-10-02,Southeast,Clothing,"Classic Vest, M",4,152.4
+SO55234 - 2,2019-10-02, southeast,Bikes,"Mountain-500 Silver, 44",1,338.99
+SO55234 - 20,2019-10-02,Southeast,Accessories,Hydration Pack - 70 oz.,4,131.98
+SO55234 - 21,2019-10-02,Southeast,Accessories,"Sport-100 Helmet, Blue",4,83.98
+SO55234 - 22,2019-10-02,Southeast,Accessories,Bike Wash - Dissolver,1,4.77
+SO55234 - 23,2019-10-02,Southeast,Accessories,"Sport-100 Helmet, Black",4,83.98
+SO55234 - 24,2019-10-02,Southeast,Accessories,Water Bottle - 30 oz.,6,17.96
+SO55234 - 25,2019-10-02,Southeast,Components,HL Mountain Pedal,1,48.59
+SO55234 - 26,2019-10-02,Southeast,Bikes,"Mountain-500 Silver, 40",1,338.99
+SO55234 - 27,2019-10-02,Southeast,Components,"LL Mountain Frame - Silver, 52",1,158.43
+SO55234 - 28,2019-10-02,Southeast,Accessories,"Sport-100 Helmet, Red",7,146.96
+SO55234 - 29,2019-10-02,Southeast,Components,"LL Mountain Frame - Black, 44",3,449.62
+SO55234 - 3,2019-10-02,Southeast,Bikes,"Mountain-500 Black, 42",2,647.99
+SO55234 - 30,2019-10-02,Southeast,Bikes,"Mountain-200 Silver, 38",8,11135.95
+SO55234 - 31,2019-10-02,Southeast,Bikes,"Mountain-500 Black, 48",2,647.99
+SO55234 - 32,2019-10-02,Southeast,Bikes,"Mountain-500 Black, 44",3,971.98
+SO55234 - 33,2019-10-02,Southeast,Clothing,"Half-Finger Gloves, S",3,44.08
+SO55234 - 34,2019-10-02,Southeast,Clothing,AWC Logo Cap,7,37.76
+SO55234 - 35,2019-10-02,Southeast,Components,"ML Mountain Frame-W - Silver, 40",4,873.82
+SO55234 - 36,2019-10-02,Southeast,Components,HL Mountain Seat/Saddle,2,63.17
+SO55234 - 37,2019-10-02,Southeast,Clothing,"Long-Sleeve Logo Jersey, M",5,149.97
+SO55234 - 38,2019-10-02,Southeast,Components,HL Mountain Handlebars,4,288.65
+SO55234 - 39,2019-10-02,SOUTHEAST ,Bikes,"Mountain-400-W Silver, 40",4,1846.78
+SO55234 - 4,2019-10-02,Southeast,Bikes,"Mountain-500 Black, 52",2,647.99
+SO55234 - 40,2019-10-02, southeast,Clothing,"Short-Sleeve Classic Jersey, XL",9,291.55
+SO55234 - 41,2019-10-02,Southeast,Bikes,"Mountain-200 Black, 42",2,2753.99
+SO55234 - 42,2019-10-02,Southeast,Clothing,"Short-Sleeve Classic Jersey, S",4,129.58
+SO55234 - 43,2019-10-02,Southeast,Bikes,"Mountain-200 Silver, 46",4,5567.98
+SO55234 - 44,2019-10-02,Southeast,Clothing,"Classic Vest, S",11,397.03
+SO55234 - 45,2019-10-02,Southeast,Accessories,Hitch Rack - 4-Bike,2,144.0
+SO55234 - 46,2019-10-02,Southeast,Components,"HL Mountain Frame - Silver, 38",2,1637.4
+SO55234 - 5,2019-10-02,Southeast,Bikes,"Mountain-500 Silver, 48",1,338.99
+SO55234 - 6,2019-10-02,Southeast,Bikes,"Mountain-400-W Silver, 42",1,461.69
+SO55234 - 7,2019-10-02,Southeast,Bikes,"Mountain-200 Black, 38",6,8261.96
+SO55234 - 8,2019-10-02,Southeast,Bikes,"Mountain-200 Black, 46",1,1376.99
+SO55234 - 9,2019-10-02,Southeast,Bikes,"Mountain-200 Silver, 42",4,5567.98
+SO55235 - 1,2019-10-02,Southwest,Components,"LL Mountain Frame - Silver, 52",1,158.43
+SO55235 - 2,2019-10-02,Southwest,Components,"ML Mountain Frame-W - Silver, 46",2,436.91
+SO55236 - 1,2019-10-02,United Kingdom,Bikes,"Touring-3000 Blue, 58",1,445.41
+SO55236 - 10,2019-10-02,United Kingdom,Components,LL Bottom Bracket,3,97.18
+SO55236 - 11,2019-10-02,United Kingdom,Components,Rear Derailleur,1,72.88
+SO55236 - 12,2019-10-02,United Kingdom,Bikes,"Touring-1000 Yellow, 46",1,1430.44
+SO55236 - 13,2019-10-02,United Kingdom,Bikes,"Touring-3000 Yellow, 54",3,1336.23
+SO55236 - 14,2019-10-02,United Kingdom,Bikes,"Touring-2000 Blue, 50",1,728.91
+SO55236 - 15,2019-10-02,United Kingdom,Bikes,"Touring-2000 Blue, 60",3,2186.73
+SO55236 - 16,2019-10-02,United Kingdom,Bikes,"Touring-1000 Blue, 54",1,1430.44
+SO55236 - 17,2019-10-02,United Kingdom,Bikes,"Touring-1000 Blue, 46",1,1430.44
+SO55236 - 18,2019-10-02,United Kingdom,Bikes,"Touring-2000 Blue, 46",4,2915.64
+SO55236 - 19,2019-10-02,United Kingdom,Bikes,"Touring-1000 Blue, 50",1,1430.44
+SO55236 - 2,2019-10-02,United Kingdom,Bikes,"Touring-1000 Yellow, 60",1,1430.44
+SO55236 - 20,2019-10-02,United Kingdom,Bikes,"Touring-3000 Yellow, 58",3,1336.23
+SO55236 - 21,2019-10-02,United Kingdom,Components,HL Crankset,2,485.99
+SO55236 - 22,2019-10-02,United Kingdom,Bikes,"Touring-3000 Yellow, 44",2,890.82
+SO55236 - 23,2019-10-02,United Kingdom,Components,HL Bottom Bracket,1,72.89
+SO55236 - 24,2019-10-02,United Kingdom,Components,Chain,1,12.14
+SO55236 - 25,2019-10-02,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, S",5,161.97
+SO55236 - 3,2019-10-02,United Kingdom,Bikes,"Touring-1000 Blue, 60",2,2860.88
+SO55236 - 4,2019-10-02,United Kingdom,Components,Rear Brakes,2,127.8
+SO55236 - 5,2019-10-02,United Kingdom,Bikes,"Touring-3000 Blue, 50",3,1336.23
+SO55236 - 6,2019-10-02,United Kingdom,Components,Front Brakes,1,63.9
+SO55236 - 7,2019-10-02,United Kingdom,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55236 - 8,2019-10-02,United Kingdom,Components,Front Derailleur,1,54.89
+SO55236 - 9,2019-10-02,United Kingdom,Bikes,"Touring-1000 Yellow, 50",2,2860.88
+SO55237 - 1,2019-10-03,Germany,Components,HL Road Handlebars,1,72.16
+SO55238 - 1,2019-10-03,Central,Accessories,"Sport-100 Helmet, Black",2,41.99
+SO55238 - 10,2019-10-03,Central,Clothing,AWC Logo Cap,2,10.79
+SO55238 - 11,2019-10-03,Central,Bikes,"Road-750 Black, 52",1,323.99
+SO55238 - 12,2019-10-03,Central,Bikes,"Road-350-W Yellow, 40",2,2041.19
+SO55238 - 13,2019-10-03,Central,Bikes,"Road-350-W Yellow, 42",1,1020.59
+SO55238 - 14,2019-10-03,Central,Clothing,"Classic Vest, S",6,228.6
+SO55238 - 15,2019-10-03,Central,Components,"ML Road Frame-W - Yellow, 44",1,356.9
+SO55238 - 16,2019-10-03,Central,Clothing,"Short-Sleeve Classic Jersey, XL",5,161.97
+SO55238 - 17,2019-10-03,Central,Components,LL Road Pedal,1,24.29
+SO55238 - 18,2019-10-03,Central,Clothing,"Short-Sleeve Classic Jersey, L",2,64.79
+SO55238 - 2,2019-10-03,Central,Clothing,"Racing Socks, L",3,16.18
+SO55238 - 3,2019-10-03,Central,Bikes,"Road-750 Black, 48",2,647.99
+SO55238 - 4,2019-10-03,Central,Bikes,"Road-350-W Yellow, 48",2,2041.19
+SO55238 - 5,2019-10-03,Central,Clothing,"Racing Socks, M",4,21.58
+SO55238 - 6,2019-10-03,Central,Clothing,"Long-Sleeve Logo Jersey, L",3,89.98
+SO55238 - 7,2019-10-03,Central,Components,ML Road Pedal,1,37.25
+SO55238 - 8,2019-10-03,Central,Accessories,Bike Wash - Dissolver,1,4.77
+SO55238 - 9,2019-10-03,Central,Accessories,Water Bottle - 30 oz.,1,2.99
+SO55239 - 1,2019-10-03,Northeast,Bikes,"Mountain-200 Black, 42",3,4130.98
+SO55239 - 10,2019-10-03,Northeast,Bikes,"Mountain-500 Black, 48",1,323.99
+SO55239 - 11,2019-10-03,Northeast,Bikes,"Mountain-500 Silver, 44",1,338.99
+SO55239 - 12,2019-10-03,Northeast,Clothing,"Women's Mountain Shorts, M",1,41.99
+SO55239 - 13,2019-10-03,Northeast,Components,HL Mountain Handlebars,2,144.32
+SO55239 - 14,2019-10-03,Northeast,Bikes,"Mountain-500 Black, 44",1,323.99
+SO55239 - 15,2019-10-03,Northeast,Bikes,"Mountain-400-W Silver, 38",1,461.69
+SO55239 - 16,2019-10-03,Northeast,Components,LL Mountain Seat/Saddle,2,32.54
+SO55239 - 17,2019-10-03,Northeast,Components,"HL Mountain Frame - Silver, 38",1,818.7
+SO55239 - 18,2019-10-03,Northeast,Components,HL Mountain Seat/Saddle,1,31.58
+SO55239 - 19,2019-10-03,Northeast,Bikes,"Mountain-500 Black, 40",1,323.99
+SO55239 - 2,2019-10-03,Northeast,Bikes,"Mountain-500 Silver, 48",1,338.99
+SO55239 - 20,2019-10-03,Northeast,Bikes,"Mountain-200 Black, 38",4,5507.98
+SO55239 - 21,2019-10-03,Northeast,Components,"LL Mountain Frame - Black, 44",2,299.75
+SO55239 - 22,2019-10-03,Northeast,Components,"ML Mountain Frame-W - Silver, 42",2,436.91
+SO55239 - 23,2019-10-03,Northeast,Bikes,"Mountain-500 Silver, 42",2,677.99
+SO55239 - 24,2019-10-03,Northeast,Bikes,"Mountain-500 Silver, 52",9,3050.95
+SO55239 - 25,2019-10-03,Northeast,Bikes,"Mountain-200 Silver, 42",8,11135.95
+SO55239 - 26,2019-10-03,Northeast,Bikes,"Mountain-200 Black, 46",2,2753.99
+SO55239 - 27,2019-10-03,Northeast,Components,"ML Mountain Frame-W - Silver, 40",1,218.45
+SO55239 - 28,2019-10-03,Northeast,Components,"HL Mountain Frame - Black, 42",3,2429.28
+SO55239 - 29,2019-10-03,Northeast,Components,ML Mountain Handlebars,1,37.15
+SO55239 - 3,2019-10-03,Northeast,Bikes,"Mountain-400-W Silver, 40",1,461.69
+SO55239 - 30,2019-10-03,Northeast,Bikes,"Mountain-400-W Silver, 42",5,2308.47
+SO55239 - 31,2019-10-03,Northeast,Bikes,"Mountain-400-W Silver, 46",3,1385.08
+SO55239 - 32,2019-10-03,Northeast,Clothing,"Women's Mountain Shorts, L",21,767.97
+SO55239 - 4,2019-10-03,Northeast,Components,LL Mountain Pedal,2,48.59
+SO55239 - 5,2019-10-03,Northeast,Components,HL Mountain Pedal,1,48.59
+SO55239 - 6,2019-10-03,Northeast,Clothing,"Women's Mountain Shorts, S",6,251.96
+SO55239 - 7,2019-10-03,Northeast,Components,"LL Mountain Frame - Black, 48",1,149.87
+SO55239 - 8,2019-10-03,Northeast,Components,ML Mountain Pedal,4,149.02
+SO55239 - 9,2019-10-03,Northeast,Bikes,"Mountain-500 Silver, 40",1,338.99
+SO55240 - 1,2019-10-03,Australia,Bikes,"Touring-3000 Yellow, 54",1,445.41
+SO55240 - 2,2019-10-03,Australia,Bikes,"Touring-3000 Blue, 58",1,445.41
+SO55241 - 1,2019-10-04,Northwest,Components,"ML Mountain Frame-W - Silver, 42",3,655.36
+SO55241 - 10,2019-10-04,Northwest,Bikes,"Mountain-200 Black, 42",8,11015.95
+SO55241 - 11,2019-10-04,Northwest,Bikes,"Mountain-200 Silver, 42",2,2783.99
+SO55241 - 12,2019-10-04,Northwest,Components,ML Mountain Handlebars,6,222.91
+SO55241 - 13,2019-10-04,Northwest,Components,HL Mountain Seat/Saddle,3,94.75
+SO55241 - 14,2019-10-04,Northwest,Components,HL Mountain Handlebars,5,360.81
+SO55241 - 15,2019-10-04,Northwest,Bikes,"Mountain-400-W Silver, 40",5,2308.47
+SO55241 - 16,2019-10-04,Northwest,Bikes,"Mountain-500 Black, 52",4,1295.98
+SO55241 - 17,2019-10-04,Northwest,Bikes,"Mountain-500 Silver, 40",2,677.99
+SO55241 - 18,2019-10-04,Northwest,Components,LL Mountain Pedal,1,24.29
+SO55241 - 19,2019-10-04,Northwest,Accessories,Hydration Pack - 70 oz.,1,32.99
+SO55241 - 2,2019-10-04,Northwest,Bikes,"Mountain-200 Silver, 38",2,2783.99
+SO55241 - 20,2019-10-04,Northwest,Bikes,"Mountain-400-W Silver, 42",4,1846.78
+SO55241 - 21,2019-10-04,Northwest,Clothing,"Women's Mountain Shorts, M",3,125.98
+SO55241 - 22,2019-10-04,Northwest,Bikes,"Mountain-500 Black, 40",2,647.99
+SO55241 - 23,2019-10-04,Northwest,Bikes,"Mountain-500 Silver, 42",5,1694.97
+SO55241 - 24,2019-10-04,Northwest,Bikes,"Mountain-500 Silver, 48",3,1016.98
+SO55241 - 25,2019-10-04,Northwest,Clothing,"Women's Mountain Shorts, L",12,477.39
+SO55241 - 26,2019-10-04,Northwest,Bikes,"Mountain-500 Silver, 44",5,1694.97
+SO55241 - 27,2019-10-04,Northwest,Components,"LL Mountain Frame - Silver, 44",3,475.29
+SO55241 - 28,2019-10-04,Northwest,Components,"LL Mountain Frame - Black, 48",3,449.62
+SO55241 - 29,2019-10-04,Northwest,Bikes,"Mountain-200 Silver, 46",2,2783.99
+SO55241 - 3,2019-10-04,Northwest,Components,HL Mountain Pedal,2,97.19
+SO55241 - 30,2019-10-04,Northwest,Bikes,"Mountain-200 Black, 46",8,11015.95
+SO55241 - 31,2019-10-04,Northwest,Clothing,"Short-Sleeve Classic Jersey, S",2,64.79
+SO55241 - 32,2019-10-04,Northwest,Clothing,"Long-Sleeve Logo Jersey, M",3,89.98
+SO55241 - 33,2019-10-04,Northwest,Bikes,"Mountain-400-W Silver, 38",9,4155.25
+SO55241 - 34,2019-10-04,Northwest,Components,ML Mountain Pedal,1,37.25
+SO55241 - 35,2019-10-04,Northwest,Components,"LL Mountain Frame - Silver, 42",4,633.72
+SO55241 - 36,2019-10-04,Northwest,Bikes,"Mountain-500 Black, 42",1,323.99
+SO55241 - 4,2019-10-04,Northwest,Components,"HL Mountain Frame - Silver, 38",4,3274.8
+SO55241 - 5,2019-10-04,Northwest,Bikes,"Mountain-200 Black, 38",2,2753.99
+SO55241 - 6,2019-10-04,Northwest,Bikes,"Mountain-400-W Silver, 46",3,1385.08
+SO55241 - 7,2019-10-04,Northwest,Bikes,"Mountain-500 Black, 48",2,647.99
+SO55241 - 8,2019-10-04,NORTHWEST ,Components,"ML Mountain Frame-W - Silver, 40",7,1529.18
+SO55241 - 9,2019-10-04,Northwest,Clothing,"Women's Mountain Shorts, S",33,1039.35
+SO55242 - 1,2019-10-04,Central,Clothing,"Long-Sleeve Logo Jersey, L",2,59.99
+SO55242 - 2,2019-10-04,Central,Clothing,"Short-Sleeve Classic Jersey, XL",4,129.58
+SO55242 - 3,2019-10-04,Central,Accessories,Hitch Rack - 4-Bike,4,288.0
+SO55242 - 4,2019-10-04,Central,Bikes,"Touring-1000 Blue, 60",1,1430.44
+SO55242 - 5,2019-10-04,Central,Clothing,AWC Logo Cap,2,10.79
+SO55242 - 6,2019-10-04,Central,Bikes,"Touring-2000 Blue, 54",2,1457.82
+SO55242 - 7,2019-10-04,Central,Clothing,"Classic Vest, S",6,228.6
+SO55243 - 1,2019-10-04,Canada,Clothing,"Half-Finger Gloves, L",1,14.69
+SO55243 - 10,2019-10-04,Canada,Clothing,"Half-Finger Gloves, M",16,204.74
+SO55243 - 11,2019-10-04,Canada,Clothing,"Classic Vest, M",7,266.7
+SO55243 - 12,2019-10-04,Canada,Components,"ML Road Frame-W - Yellow, 38",3,1070.69
+SO55243 - 13,2019-10-04,Canada,Bikes,"Road-350-W Yellow, 42",7,7144.16
+SO55243 - 14,2019-10-04,Canada,Bikes,"Road-750 Black, 48",2,647.99
+SO55243 - 15,2019-10-04,Canada,Clothing,"Long-Sleeve Logo Jersey, XL",3,89.98
+SO55243 - 16,2019-10-04,Canada,Components,HL Road Pedal,1,48.59
+SO55243 - 17,2019-10-04,Canada,Bikes,"Road-750 Black, 58",1,323.99
+SO55243 - 18,2019-10-04,Canada,Components,LL Road Pedal,1,24.29
+SO55243 - 19,2019-10-04,Canada,Clothing,"Long-Sleeve Logo Jersey, L",8,239.95
+SO55243 - 2,2019-10-04,Canada,Components,"HL Road Frame - Black, 44",1,858.9
+SO55243 - 20,2019-10-04,Canada,Clothing,"Half-Finger Gloves, S",3,44.08
+SO55243 - 21,2019-10-04,Canada,Bikes,"Road-350-W Yellow, 40",6,6123.56
+SO55243 - 22,2019-10-04,Canada,Bikes,"Road-550-W Yellow, 48",1,672.29
+SO55243 - 23,2019-10-04,Canada,Components,"ML Road Frame-W - Yellow, 48",3,1070.69
+SO55243 - 24,2019-10-04,Canada,Components,HL Road Handlebars,1,72.16
+SO55243 - 25,2019-10-04,Canada,Clothing,"Short-Sleeve Classic Jersey, S",3,97.18
+SO55243 - 26,2019-10-04,Canada,Clothing,"Long-Sleeve Logo Jersey, M",3,89.98
+SO55243 - 27,2019-10-04,Canada,Components,"HL Road Frame - Red, 62",1,858.9
+SO55243 - 28,2019-10-04,Canada,Components,"LL Road Frame - Black, 58",1,202.33
+SO55243 - 29,2019-10-04,Canada,Bikes,"Road-550-W Yellow, 42",2,1344.59
+SO55243 - 3,2019-10-04,Canada,Accessories,"Sport-100 Helmet, Black",14,278.44
+SO55243 - 30,2019-10-04,Canada,Clothing,"Short-Sleeve Classic Jersey, XL",10,323.94
+SO55243 - 31,2019-10-04,Canada,Clothing,AWC Logo Cap,8,43.15
+SO55243 - 32,2019-10-04,Canada,Bikes,"Road-750 Black, 52",6,1943.96
+SO55243 - 33,2019-10-04,Canada,Accessories,"Sport-100 Helmet, Blue",7,146.96
+SO55243 - 34,2019-10-04,Canada,Accessories,Hitch Rack - 4-Bike,12,818.5
+SO55243 - 35,2019-10-04,Canada,Components,ML Road Pedal,5,186.27
+SO55243 - 36,2019-10-04,Canada,Clothing,"Classic Vest, S",6,228.6
+SO55243 - 37,2019-10-04,Canada,Accessories,Bike Wash - Dissolver,12,54.23
+SO55243 - 38,2019-10-04,Canada,Clothing,"Racing Socks, M",1,5.39
+SO55243 - 39,2019-10-04,Canada,Bikes,"Road-250 Black, 48",1,1466.01
+SO55243 - 4,2019-10-04,Canada,Components,"ML Road Frame-W - Yellow, 44",2,713.8
+SO55243 - 40,2019-10-04,Canada,Components,"HL Road Frame - Red, 44",2,1717.8
+SO55243 - 41,2019-10-04,Canada,Accessories,Patch Kit/8 Patches,5,6.87
+SO55243 - 42,2019-10-04,Canada,Accessories,"Sport-100 Helmet, Red",9,188.95
+SO55243 - 5,2019-10-04,Canada,Accessories,Water Bottle - 30 oz.,10,29.94
+SO55243 - 6,2019-10-04,Canada,Accessories,Hydration Pack - 70 oz.,11,343.82
+SO55243 - 7,2019-10-04,Canada,Components,"LL Road Frame - Black, 52",1,202.33
+SO55243 - 8,2019-10-04,Canada,Bikes,"Road-550-W Yellow, 40",3,2016.88
+SO55243 - 9,2019-10-04,Canada,Clothing,"Short-Sleeve Classic Jersey, L",15,423.15
+SO55244 - 1,2019-10-04,Australia,Bikes,"Touring-1000 Blue, 60",1,1430.44
+SO55244 - 2,2019-10-04,Australia,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55244 - 3,2019-10-04,Australia,Bikes,"Touring-3000 Yellow, 44",3,1336.23
+SO55244 - 4,2019-10-04,Australia,Bikes,"Touring-2000 Blue, 54",1,728.91
+SO55244 - 5,2019-10-04,Australia,Bikes,"Touring-1000 Yellow, 46",1,1430.44
+SO55245 - 1,2019-10-04,Canada,Bikes,"Road-550-W Yellow, 38",8,5378.35
+SO55245 - 10,2019-10-04,Canada,Components,HL Road Handlebars,2,144.32
+SO55245 - 11,2019-10-04,Canada,Components,"LL Road Frame - Black, 52",2,404.66
+SO55245 - 12,2019-10-04,Canada,Components,HL Road Pedal,1,48.59
+SO55245 - 13,2019-10-04,Canada,Bikes,"Road-750 Black, 58",3,971.98
+SO55245 - 14,2019-10-04,Canada,Bikes,"Road-550-W Yellow, 40",3,2016.88
+SO55245 - 15,2019-10-04,Canada,Components,"LL Road Frame - Black, 58",5,1011.66
+SO55245 - 16,2019-10-04,Canada,Components,"ML Road Frame-W - Yellow, 44",4,1427.59
+SO55245 - 17,2019-10-04,Canada,Components,"HL Road Frame - Red, 62",3,2576.7
+SO55245 - 18,2019-10-04,Canada,Clothing,"Racing Socks, L",3,16.18
+SO55245 - 19,2019-10-04,Canada,Components,"ML Road Frame-W - Yellow, 38",6,2141.39
+SO55245 - 2,2019-10-04,Canada,Components,"HL Road Frame - Black, 44",3,2576.7
+SO55245 - 20,2019-10-04,Canada,Bikes,"Road-750 Black, 48",12,3683.16
+SO55245 - 21,2019-10-04,Canada,Components,"HL Road Frame - Red, 44",2,1717.8
+SO55245 - 22,2019-10-04,Canada,Bikes,"Road-250 Black, 52",2,2932.02
+SO55245 - 23,2019-10-04,Canada,Components,"ML Road Frame-W - Yellow, 48",3,1070.69
+SO55245 - 24,2019-10-04,Canada,Bikes,"Road-250 Black, 48",5,7330.05
+SO55245 - 25,2019-10-04,Canada,Bikes,"Road-550-W Yellow, 42",3,2016.88
+SO55245 - 26,2019-10-04,Canada,Components,LL Road Pedal,6,145.76
+SO55245 - 27,2019-10-04,Canada,Bikes,"Road-250 Black, 44",6,8796.06
+SO55245 - 3,2019-10-04,Canada,Bikes,"Road-350-W Yellow, 48",3,3061.78
+SO55245 - 4,2019-10-04,Canada,Components,ML Road Pedal,1,37.25
+SO55245 - 5,2019-10-04, canada,Clothing,"Racing Socks, M",1,5.39
+SO55245 - 6,2019-10-04,Canada,Bikes,"Road-350-W Yellow, 40",11,10635.27
+SO55245 - 7,2019-10-04,Canada,Bikes,"Road-750 Black, 52",2,647.99
+SO55245 - 8,2019-10-04,Canada,Bikes,"Road-550-W Yellow, 48",11,7005.75
+SO55245 - 9,2019-10-04,Canada,Clothing,"Half-Finger Gloves, S",1,14.69
+SO55246 - 1,2019-10-05,Northwest,Components,LL Crankset,1,105.29
+SO55247 - 1,2019-10-05,Southwest,Bikes,"Touring-1000 Yellow, 60",1,1430.44
+SO55247 - 2,2019-10-05,Southwest,Bikes,"Touring-2000 Blue, 60",1,728.91
+SO55247 - 3,2019-10-05,Southwest,Bikes,"Touring-2000 Blue, 54",1,728.91
+SO55247 - 4,2019-10-05,Southwest,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55247 - 5,2019-10-05,Southwest,Bikes,"Touring-1000 Yellow, 46",1,1430.44
+SO55248 - 1,2019-10-05,Northeast,Bikes,"Road-750 Black, 52",2,647.99
+SO55248 - 10,2019-10-05,Northeast,Bikes,"Road-750 Black, 58",3,971.98
+SO55248 - 11,2019-10-05,Northeast,Clothing,"Short-Sleeve Classic Jersey, XL",4,129.58
+SO55248 - 12,2019-10-05,Northeast,Components,ML Road Pedal,4,149.02
+SO55248 - 13,2019-10-05,Northeast,Clothing,"Classic Vest, M",9,342.9
+SO55248 - 14,2019-10-05,Northeast,Clothing,"Racing Socks, M",2,10.79
+SO55248 - 15,2019-10-05,Northeast,Bikes,"Road-250 Black, 52",2,2932.02
+SO55248 - 16,2019-10-05,Northeast,Clothing,"Short-Sleeve Classic Jersey, L",5,161.97
+SO55248 - 17,2019-10-05,Northeast,Bikes,"Road-250 Red, 58",1,1466.01
+SO55248 - 18,2019-10-05,Northeast,Accessories,"Sport-100 Helmet, Blue",1,20.99
+SO55248 - 19,2019-10-05,Northeast,Bikes,"Road-750 Black, 48",2,647.99
+SO55248 - 2,2019-10-05,Northeast,Bikes,"Road-750 Black, 44",2,647.99
+SO55248 - 20,2019-10-05,Northeast,Accessories,Bike Wash - Dissolver,2,9.54
+SO55248 - 21,2019-10-05,Northeast,Bikes,"Road-550-W Yellow, 38",2,1344.59
+SO55248 - 22,2019-10-05,Northeast,Bikes,"Road-350-W Yellow, 42",4,4082.38
+SO55248 - 23,2019-10-05,Northeast,Clothing,"Racing Socks, L",7,37.76
+SO55248 - 24,2019-10-05,Northeast,Accessories,"Sport-100 Helmet, Red",7,146.96
+SO55248 - 25,2019-10-05,Northeast,Clothing,"Long-Sleeve Logo Jersey, L",2,59.99
+SO55248 - 26,2019-10-05,Northeast,Clothing,AWC Logo Cap,4,21.58
+SO55248 - 27,2019-10-05,Northeast,Components,HL Road Pedal,1,48.59
+SO55248 - 28,2019-10-05,Northeast,Accessories,Hydration Pack - 70 oz.,3,98.98
+SO55248 - 29,2019-10-05,Northeast,Clothing,"Classic Vest, S",13,469.21
+SO55248 - 3,2019-10-05,Northeast,Clothing,"Half-Finger Gloves, M",4,58.78
+SO55248 - 30,2019-10-05,Northeast,Bikes,"Road-550-W Yellow, 42",2,1344.59
+SO55248 - 31,2019-10-05,Northeast,Accessories,Hitch Rack - 4-Bike,6,432.0
+SO55248 - 32,2019-10-05,Northeast,Bikes,"Road-350-W Yellow, 40",1,1020.59
+SO55248 - 33,2019-10-05,Northeast,Clothing,"Short-Sleeve Classic Jersey, S",2,64.79
+SO55248 - 34,2019-10-05,Northeast,Bikes,"Road-250 Black, 44",5,7330.05
+SO55248 - 35,2019-10-05,Northeast,Bikes,"Road-550-W Yellow, 48",2,1344.59
+SO55248 - 36,2019-10-05,Northeast,Bikes,"Road-350-W Yellow, 48",2,2041.19
+SO55248 - 37,2019-10-05,Northeast,Accessories,"Sport-100 Helmet, Black",2,41.99
+SO55248 - 4,2019-10-05,Northeast,Accessories,Water Bottle - 30 oz.,5,14.97
+SO55248 - 5,2019-10-05,Northeast,Bikes,"Road-250 Black, 58",4,5864.04
+SO55248 - 6,2019-10-05,Northeast,Bikes,"Road-550-W Yellow, 40",1,672.29
+SO55248 - 7,2019-10-05,Northeast,Clothing,"Long-Sleeve Logo Jersey, M",3,89.98
+SO55248 - 8,2019-10-05,Northeast,Bikes,"Road-250 Black, 48",1,1466.01
+SO55248 - 9,2019-10-05,Northeast,Bikes,"Road-550-W Yellow, 44",5,3361.47
+SO55249 - 1,2019-10-05,Southwest,Accessories,Hitch Rack - 4-Bike,14,954.91
+SO55249 - 10,2019-10-05,Southwest,Components,LL Mountain Seat/Saddle,4,65.09
+SO55249 - 11,2019-10-05,Southwest,Components,Front Derailleur,4,219.58
+SO55249 - 12,2019-10-05,Southwest,Accessories,Patch Kit/8 Patches,6,8.24
+SO55249 - 13,2019-10-05,Southwest,Clothing,"Short-Sleeve Classic Jersey, XL",14,429.63
+SO55249 - 14,2019-10-05,Southwest,Accessories,Bike Wash - Dissolver,17,70.62
+SO55249 - 15,2019-10-05,Southwest,Components,"LL Mountain Frame - Black, 48",3,449.62
+SO55249 - 16,2019-10-05,Southwest,Bikes,"Mountain-200 Black, 46",5,6884.97
+SO55249 - 17,2019-10-05,Southwest,Clothing,AWC Logo Cap,10,53.94
+SO55249 - 18,2019-10-05,Southwest,Accessories,"Sport-100 Helmet, Red",13,258.55
+SO55249 - 19,2019-10-05,Southwest,Bikes,"Mountain-200 Silver, 38",3,4175.98
+SO55249 - 2,2019-10-05,Southwest,Clothing,"Women's Mountain Shorts, S",4,167.98
+SO55249 - 20,2019-10-05,Southwest,Clothing,"Classic Vest, M",9,342.9
+SO55249 - 21,2019-10-05,Southwest,Components,"HL Mountain Frame - Black, 42",3,2429.28
+SO55249 - 22,2019-10-05,Southwest,Clothing,"Half-Finger Gloves, M",7,102.86
+SO55249 - 23,2019-10-05,Southwest,Accessories,Hydration Pack - 70 oz.,7,230.96
+SO55249 - 24,2019-10-05,Southwest,Bikes,"Mountain-500 Silver, 44",1,338.99
+SO55249 - 25,2019-10-05, southwest,Bikes,"Mountain-200 Silver, 42",2,2783.99
+SO55249 - 26,2019-10-05,Southwest,Components,LL Crankset,3,315.88
+SO55249 - 27,2019-10-05,Southwest,Clothing,"Long-Sleeve Logo Jersey, M",3,89.98
+SO55249 - 28,2019-10-05,Southwest,Bikes,"Mountain-500 Silver, 40",1,338.99
+SO55249 - 29,2019-10-05,Southwest,Components,"LL Mountain Frame - Silver, 42",1,158.43
+SO55249 - 3,2019-10-05,Southwest,Components,Rear Brakes,2,127.8
+SO55249 - 30,2019-10-05,Southwest,Components,"ML Mountain Frame-W - Silver, 40",1,218.45
+SO55249 - 31,2019-10-05,Southwest,Components,"LL Mountain Frame - Silver, 52",1,158.43
+SO55249 - 32,2019-10-05,Southwest,Components,LL Bottom Bracket,5,161.97
+SO55249 - 33,2019-10-05,Southwest,Accessories,Water Bottle - 30 oz.,12,34.04
+SO55249 - 34,2019-10-05,Southwest,Accessories,"Sport-100 Helmet, Black",4,83.98
+SO55249 - 35,2019-10-05,Southwest,Components,HL Bottom Bracket,4,291.58
+SO55249 - 36,2019-10-05,Southwest,Components,"LL Mountain Frame - Silver, 44",4,633.72
+SO55249 - 37,2019-10-05,Southwest,Clothing,"Half-Finger Gloves, L",4,58.78
+SO55249 - 38,2019-10-05,Southwest,Components,"LL Mountain Frame - Silver, 40",1,158.43
+SO55249 - 39,2019-10-05,Southwest,Components,Front Brakes,4,255.6
+SO55249 - 4,2019-10-05,Southwest,Clothing,"Women's Mountain Shorts, L",3,125.98
+SO55249 - 40,2019-10-05,Southwest,Bikes,"Mountain-500 Silver, 52",1,338.99
+SO55249 - 41,2019-10-05,Southwest,Components,Rear Derailleur,4,291.5
+SO55249 - 42,2019-10-05,Southwest,Bikes,"Mountain-500 Black, 42",1,323.99
+SO55249 - 43,2019-10-05,Southwest,Components,LL Mountain Handlebars,2,53.45
+SO55249 - 44,2019-10-05,Southwest,Components,ML Mountain Pedal,2,74.51
+SO55249 - 45,2019-10-05,Southwest,Components,"LL Mountain Frame - Black, 42",1,149.87
+SO55249 - 46,2019-10-05,Southwest,Clothing,"Women's Mountain Shorts, M",3,125.98
+SO55249 - 47,2019-10-05, southwest,Clothing,"Half-Finger Gloves, S",2,29.39
+SO55249 - 48,2019-10-05,Southwest,Clothing,"Long-Sleeve Logo Jersey, XL",4,119.98
+SO55249 - 49,2019-10-05,Southwest,Components,LL Mountain Pedal,2,48.59
+SO55249 - 5,2019-10-05,Southwest,Components,ML Mountain Handlebars,5,185.76
+SO55249 - 50,2019-10-05,Southwest,Bikes,"Mountain-500 Silver, 48",2,677.99
+SO55249 - 51,2019-10-05,Southwest,Components,"HL Mountain Frame - Black, 38",1,809.76
+SO55249 - 52,2019-10-05,Southwest,Components,"HL Mountain Frame - Silver, 38",3,2456.1
+SO55249 - 53,2019-10-05,Southwest,Clothing,"Classic Vest, S",17,564.04
+SO55249 - 54,2019-10-05,Southwest,Bikes,"Mountain-400-W Silver, 40",5,2308.47
+SO55249 - 55,2019-10-05,Southwest,Bikes,"Mountain-200 Black, 38",10,13769.94
+SO55249 - 56,2019-10-05,Southwest,Clothing,"Short-Sleeve Classic Jersey, S",4,129.58
+SO55249 - 57,2019-10-05,Southwest,Components,"ML Mountain Frame-W - Silver, 42",2,436.91
+SO55249 - 58,2019-10-05,Southwest,Bikes,"Mountain-500 Silver, 42",3,1016.98
+SO55249 - 59,2019-10-05,Southwest,Components,"LL Mountain Frame - Black, 44",1,149.87
+SO55249 - 6,2019-10-05,Southwest,Clothing,"Long-Sleeve Logo Jersey, L",16,417.92
+SO55249 - 60,2019-10-05,SOUTHWEST ,Components,HL Mountain Pedal,4,194.38
+SO55249 - 61,2019-10-05,Southwest,Components,HL Mountain Seat/Saddle,3,94.75
+SO55249 - 7,2019-10-05,Southwest,Bikes,"Mountain-200 Silver, 46",2,2783.99
+SO55249 - 8,2019-10-05,Southwest,Clothing,"Short-Sleeve Classic Jersey, L",13,398.94
+SO55249 - 9,2019-10-05,Southwest,Accessories,"Sport-100 Helmet, Blue",10,209.94
+SO55250 - 1,2019-10-05,France,Bikes,"Mountain-200 Black, 38",2,2753.99
+SO55250 - 2,2019-10-05,France,Components,"LL Mountain Frame - Black, 42",3,449.62
+SO55250 - 3,2019-10-05,France,Bikes,"Mountain-500 Black, 52",1,323.99
+SO55250 - 4,2019-10-05,France,Components,"LL Mountain Frame - Silver, 40",1,158.43
+SO55250 - 5,2019-10-05,France,Components,"LL Mountain Frame - Silver, 52",2,316.86
+SO55251 - 1,2019-10-06,Southwest,Bikes,"Mountain-400-W Silver, 42",2,923.39
+SO55251 - 10,2019-10-06,Southwest,Components,"ML Mountain Frame-W - Silver, 40",3,655.36
+SO55251 - 11,2019-10-06,Southwest,Components,"HL Mountain Frame - Black, 42",4,3239.04
+SO55251 - 12,2019-10-06,Southwest,Components,ML Mountain Handlebars,2,74.3
+SO55251 - 13,2019-10-06,Southwest,Bikes,"Mountain-200 Black, 42",5,6884.97
+SO55251 - 14,2019-10-06,Southwest,Components,"LL Mountain Frame - Black, 48",2,299.75
+SO55251 - 15,2019-10-06,Southwest,Components,ML Mountain Pedal,1,37.25
+SO55251 - 16,2019-10-06,Southwest,Components,"HL Mountain Frame - Silver, 38",1,818.7
+SO55251 - 17,2019-10-06,Southwest,Bikes,"Mountain-200 Black, 38",2,2753.99
+SO55251 - 18,2019-10-06,Southwest,Bikes,"Mountain-500 Black, 42",4,1295.98
+SO55251 - 19,2019-10-06,Southwest,Components,HL Mountain Pedal,4,194.38
+SO55251 - 2,2019-10-06,Southwest,Bikes,"Mountain-500 Black, 40",1,323.99
+SO55251 - 20,2019-10-06,Southwest,Clothing,"Women's Mountain Shorts, L",18,658.26
+SO55251 - 21,2019-10-06,Southwest,Bikes,"Mountain-500 Silver, 48",1,338.99
+SO55251 - 22,2019-10-06,Southwest,Bikes,"Mountain-500 Silver, 44",1,338.99
+SO55251 - 23,2019-10-06,Southwest,,"Mountain-400-W Silver, 38",6,2770.16
+SO55251 - 24,2019-10-06,Southwest,Clothing,"Women's Mountain Shorts, S",13,517.17
+SO55251 - 25,2019-10-06,Southwest,Bikes,"Mountain-200 Silver, 38",7,9743.96
+SO55251 - 26,2019-10-06,Southwest,Components,"ML Mountain Frame-W - Silver, 42",1,218.45
+SO55251 - 27,2019-10-06,Southwest,Bikes,"Mountain-500 Black, 48",2,647.99
+SO55251 - 28,2019-10-06,Southwest,Bikes,"Mountain-500 Silver, 40",2,677.99
+SO55251 - 29,2019-10-06,Southwest,Components,"LL Mountain Frame - Silver, 44",3,475.29
+SO55251 - 3,2019-10-06,Southwest,Bikes,"Mountain-500 Black, 52",2,647.99
+SO55251 - 30,2019-10-06,Southwest,Components,HL Mountain Seat/Saddle,1,31.58
+SO55251 - 4,2019-10-06,Southwest,Bikes,"Mountain-200 Black, 46",4,5507.98
+SO55251 - 5,2019-10-06,Southwest,Components,HL Mountain Handlebars,1,72.16
+SO55251 - 6,2019-10-06,Southwest,Components,"LL Mountain Frame - Black, 44",2,299.75
+SO55251 - 7,2019-10-06,Southwest,Clothing,"Women's Mountain Shorts, M",1,41.99
+SO55251 - 8,2019-10-06,Southwest,Bikes,"Mountain-500 Silver, 42",3,1016.98
+SO55251 - 9,2019-10-06,Southwest,Bikes,"Mountain-500 Black, 44",1,323.99
+SO55252 - 1,2019-10-06,France,Accessories,Hydration Pack - 70 oz.,5,164.97
+SO55252 - 10,2019-10-06,France,Clothing,"Women's Mountain Shorts, S",7,293.96
+SO55252 - 11,2019-10-06,France,Components,LL Mountain Pedal,1,24.29
+SO55252 - 12,2019-10-06,France,Clothing,AWC Logo Cap,3,16.18
+SO55252 - 13,2019-10-06,France,Clothing,"Long-Sleeve Logo Jersey, L",3,89.98
+SO55252 - 14,2019-10-06,France,Clothing,"Long-Sleeve Logo Jersey, M",2,59.99
+SO55252 - 15,2019-10-06,France,Bikes,"Mountain-400-W Silver, 40",1,461.69
+SO55252 - 16,2019-10-06,France,Bikes,"Mountain-500 Silver, 42",1,338.99
+SO55252 - 17,2019-10-06,France,Components,"ML Mountain Frame-W - Silver, 42",2,436.91
+SO55252 - 18,2019-10-06,France,Accessories,"Sport-100 Helmet, Blue",6,125.96
+SO55252 - 19,2019-10-06,France,Bikes,"Mountain-200 Silver, 46",2,2783.99
+SO55252 - 2,2019-10-06,France,Components,"LL Mountain Frame - Silver, 42",4,633.72
+SO55252 - 20,2019-10-06,France,Bikes,"Mountain-500 Black, 42",1,323.99
+SO55252 - 21,2019-10-06,France,Components,"HL Mountain Frame - Black, 42",1,809.76
+SO55252 - 22,2019-10-06,France,Clothing,"Classic Vest, S",14,505.31
+SO55252 - 23,2019-10-06,France,Accessories,Bike Wash - Dissolver,6,28.62
+SO55252 - 24,2019-10-06,France,Components,ML Mountain Pedal,4,149.02
+SO55252 - 25,2019-10-06,France,Bikes,"Mountain-500 Black, 48",3,971.98
+SO55252 - 26,2019-10-06,France,Accessories,Water Bottle - 30 oz.,1,2.99
+SO55252 - 27,2019-10-06,France,Clothing,"Half-Finger Gloves, M",9,132.25
+SO55252 - 28,2019-10-06,France,Components,LL Mountain Seat/Saddle,1,16.27
+SO55252 - 29,2019-10-06,France,Components,"LL Mountain Frame - Silver, 40",1,158.43
+SO55252 - 3,2019-10-06,France,Bikes,"Mountain-500 Black, 44",2,647.99
+SO55252 - 30,2019-10-06,France,Bikes,"Mountain-500 Black, 40",4,1295.98
+SO55252 - 31,2019-10-06,France,Components,"ML Mountain Frame-W - Silver, 46",2,436.91
+SO55252 - 32,2019-10-06,France,Clothing,"Women's Mountain Shorts, M",3,125.98
+SO55252 - 33,2019-10-06,France,Components,HL Mountain Seat/Saddle,1,31.58
+SO55252 - 34,2019-10-06,France,Components,"HL Mountain Frame - Silver, 38",2,1637.4
+SO55252 - 35,2019-10-06,France,Clothing,"Women's Mountain Shorts, L",13,517.17
+SO55252 - 36,2019-10-06,France,Components,"LL Mountain Frame - Black, 44",2,299.75
+SO55252 - 37,2019-10-06,France,Bikes,"Mountain-200 Black, 38",3,4130.98
+SO55252 - 38,2019-10-06,France,Bikes,"Mountain-500 Silver, 52",4,1355.98
+SO55252 - 39,2019-10-06,France,Bikes,"Mountain-200 Black, 46",7,9638.96
+SO55252 - 4,2019-10-06,France,Accessories,Hitch Rack - 4-Bike,2,144.0
+SO55252 - 40,2019-10-06,France,Bikes,"Mountain-200 Black, 42",4,5507.98
+SO55252 - 41,2019-10-06,France,Accessories,"Sport-100 Helmet, Red",2,41.99
+SO55252 - 42,2019-10-06,France,Bikes,"Mountain-500 Silver, 40",3,1016.98
+SO55252 - 43,2019-10-06,France,Clothing,"Short-Sleeve Classic Jersey, S",4,129.58
+SO55252 - 44,2019-10-06,France,Bikes,"Mountain-500 Silver, 44",1,338.99
+SO55252 - 45,2019-10-06,France,Components,ML Mountain Handlebars,1,37.15
+SO55252 - 46,2019-10-06,France,Accessories,"Sport-100 Helmet, Black",4,83.98
+SO55252 - 47,2019-10-06,France,Clothing,"Short-Sleeve Classic Jersey, XL",7,226.76
+SO55252 - 48,2019-10-06,France,Bikes,"Mountain-500 Black, 52",2,647.99
+SO55252 - 5,2019-10-06,France,Clothing,"Half-Finger Gloves, S",2,29.39
+SO55252 - 6,2019-10-06,France,Bikes,"Mountain-400-W Silver, 46",1,461.69
+SO55252 - 7,2019-10-06,France,Components,"ML Mountain Frame-W - Silver, 40",1,218.45
+SO55252 - 8,2019-10-06,France,Clothing,"Classic Vest, M",4,152.4
+SO55252 - 9,2019-10-06,France,Clothing,"Short-Sleeve Classic Jersey, L",4,129.58
+SO55253 - 1,2019-10-07,Southeast,Bikes,"Mountain-500 Black, 48",2,647.99
+SO55253 - 10,2019-10-07,SOUTHEAST ,Clothing,"Short-Sleeve Classic Jersey, L",7,226.76
+SO55253 - 11,2019-10-07,Southeast,Bikes,"Mountain-500 Black, 44",3,971.98
+SO55253 - 12,2019-10-07,Southeast,Bikes,"Mountain-500 Silver, 40",1,338.99
+SO55253 - 13,2019-10-07,Southeast,Accessories,Water Bottle - 30 oz.,6,17.96
+SO55253 - 14,2019-10-07,Southeast,Clothing,"Women's Mountain Shorts, M",2,83.99
+SO55253 - 15,2019-10-07,Southeast,Bikes,"Mountain-200 Silver, 42",2,2783.99
+SO55253 - 16,2019-10-07,Southeast,Clothing,AWC Logo Cap,5,26.97
+SO55253 - 17,2019-10-07,Southeast,Bikes,"Mountain-500 Black, 52",3,971.98
+SO55253 - 18,2019-10-07,Southeast,Components,"LL Mountain Frame - Black, 42",1,149.87
+SO55253 - 19,2019-10-07,Southeast,Components,LL Mountain Pedal,4,97.18
+SO55253 - 2,2019-10-07,Southeast,Bikes,"Mountain-500 Silver, 42",1,338.99
+SO55253 - 20,2019-10-07,Southeast,Bikes,"Mountain-500 Silver, 48",3,1016.98
+SO55253 - 21,2019-10-07,Southeast,Bikes,"Mountain-500 Black, 40",1,323.99
+SO55253 - 22,2019-10-07,Southeast,Components,HL Mountain Pedal,1,48.59
+SO55253 - 23,2019-10-07,Southeast,Components,"ML Mountain Frame-W - Silver, 42",2,436.91
+SO55253 - 24,2019-10-07,Southeast,Components,"LL Mountain Frame - Silver, 44",2,316.86
+SO55253 - 25,2019-10-07,Southeast,Components,"LL Mountain Frame - Black, 48",4,599.5
+SO55253 - 26,2019-10-07,Southeast,Clothing,"Classic Vest, S",7,266.7
+SO55253 - 27,2019-10-07,Southeast,Bikes,"Mountain-400-W Silver, 38",1,461.69
+SO55253 - 28,2019-10-07,Southeast,Accessories,"Sport-100 Helmet, Black",3,62.98
+SO55253 - 29,2019-10-07,Southeast,Clothing,"Classic Vest, M",3,114.3
+SO55253 - 3,2019-10-07,Southeast,Clothing,"Short-Sleeve Classic Jersey, XL",7,226.76
+SO55253 - 30,2019-10-07,Southeast,Bikes,"Mountain-200 Silver, 46",2,2783.99
+SO55253 - 31,2019-10-07,Southeast,Clothing,"Half-Finger Gloves, M",8,117.55
+SO55253 - 32,2019-10-07,Southeast,Bikes,"Mountain-400-W Silver, 46",3,1385.08
+SO55253 - 33,2019-10-07,Southeast,Bikes,"Mountain-200 Black, 38",4,5507.98
+SO55253 - 34,2019-10-07,Southeast,Accessories,"Sport-100 Helmet, Blue",2,41.99
+SO55253 - 35,2019-10-07,Southeast,Components,"LL Mountain Frame - Silver, 40",3,475.29
+SO55253 - 36,2019-10-07,Southeast,Bikes,"Mountain-200 Black, 42",7,9638.96
+SO55253 - 37,2019-10-07,Southeast,Clothing,"Short-Sleeve Classic Jersey, S",4,129.58
+SO55253 - 38,2019-10-07,Southeast,Clothing,"Women's Mountain Shorts, S",17,621.69
+SO55253 - 39,2019-10-07,Southeast,Accessories,"Sport-100 Helmet, Red",4,83.98
+SO55253 - 4,2019-10-07,Southeast,Components,HL Mountain Seat/Saddle,3,94.75
+SO55253 - 40,2019-10-07,Southeast,Accessories,Hitch Rack - 4-Bike,7,504.0
+SO55253 - 41,2019-10-07,Southeast,Clothing,"Long-Sleeve Logo Jersey, L",4,119.98
+SO55253 - 42,2019-10-07,Southeast,Accessories,Bike Wash - Dissolver,2,9.54
+SO55253 - 43,2019-10-07,Southeast,Clothing,"Half-Finger Gloves, S",7,102.86
+SO55253 - 44,2019-10-07,Southeast,Clothing,"Long-Sleeve Logo Jersey, M",2,59.99
+SO55253 - 45,2019-10-07,Southeast,Components,"HL Mountain Frame - Silver, 38",1,818.7
+SO55253 - 46,2019-10-07,Southeast,Bikes,"Mountain-500 Black, 42",2,647.99
+SO55253 - 47,2019-10-07,Southeast,Components,LL Mountain Seat/Saddle,1,16.27
+SO55253 - 48,2019-10-07,Southeast,Accessories,Hydration Pack - 70 oz.,1,32.99
+SO55253 - 5,2019-10-07,Southeast,Bikes,"Mountain-400-W Silver, 42",1,461.69
+SO55253 - 6,2019-10-07,Southeast,Components,HL Mountain Handlebars,1,72.16
+SO55253 - 7,2019-10-07,Southeast,Components,"ML Mountain Frame-W - Silver, 40",2,436.91
+SO55253 - 8,2019-10-07,Southeast,Clothing,"Women's Mountain Shorts, L",26,818.88
+SO55253 - 9,2019-10-07,Southeast,Components,"ML Mountain Frame-W - Silver, 46",1,218.45
+SO55254 - 1,2019-10-07,Germany,Clothing,"Short-Sleeve Classic Jersey, L",8,259.15
+SO55254 - 10,2019-10-07,Germany,Bikes,"Touring-2000 Blue, 46",5,3644.55
+SO55254 - 11,2019-10-07,Germany,Components,"HL Touring Frame - Yellow, 54",8,4818.77
+SO55254 - 12,2019-10-07,Germany,Components,"HL Touring Frame - Blue, 60",4,2409.38
+SO55254 - 13,2019-10-07,Germany,Components,"LL Touring Frame - Blue, 50",2,400.1
+SO55254 - 14,2019-10-07,Germany,Components,"HL Touring Frame - Blue, 54",6,3614.08
+SO55254 - 15,2019-10-07,Germany,Clothing,"Long-Sleeve Logo Jersey, XL",5,149.97
+SO55254 - 16,2019-10-07,Germany,Clothing,"Half-Finger Gloves, L",5,73.47
+SO55254 - 17,2019-10-07,Germany,Bikes,"Touring-1000 Yellow, 60",16,19930.83
+SO55254 - 18,2019-10-07,Germany,Clothing,"Long-Sleeve Logo Jersey, L",13,369.39
+SO55254 - 19,2019-10-07,Germany,Accessories,"Sport-100 Helmet, Black",12,238.66
+SO55254 - 2,2019-10-07,Germany,Clothing,"Half-Finger Gloves, M",9,132.25
+SO55254 - 20,2019-10-07,Germany,Bikes,"Touring-1000 Yellow, 46",10,14304.42
+SO55254 - 21,2019-10-07,Germany,Components,"LL Touring Frame - Blue, 54",2,400.1
+SO55254 - 22,2019-10-07,Germany,Accessories,Hitch Rack - 4-Bike,4,288.0
+SO55254 - 23,2019-10-07,Germany,Accessories,Water Bottle - 30 oz.,14,39.71
+SO55254 - 24,2019-10-07,Germany,Components,"LL Touring Frame - Yellow, 50",1,200.05
+SO55254 - 25,2019-10-07,Germany,Clothing,"Short-Sleeve Classic Jersey, XL",10,323.94
+SO55254 - 26,2019-10-07,Germany,Bikes,"Touring-3000 Yellow, 44",10,4454.1
+SO55254 - 27,2019-10-07,Germany,Accessories,"Sport-100 Helmet, Blue",14,278.44
+SO55254 - 28,2019-10-07,Germany,Bikes,"Touring-1000 Blue, 60",3,4291.33
+SO55254 - 29,2019-10-07,Germany,Bikes,"Touring-1000 Yellow, 50",5,7152.21
+SO55254 - 3,2019-10-07,Germany,Accessories,"Sport-100 Helmet, Red",4,83.98
+SO55254 - 30,2019-10-07,Germany,Bikes,"Touring-2000 Blue, 54",10,7289.1
+SO55254 - 31,2019-10-07,Germany,Clothing,"Half-Finger Gloves, S",5,73.47
+SO55254 - 32,2019-10-07,Germany,Components,"HL Touring Frame - Yellow, 60",5,3011.73
+SO55254 - 33,2019-10-07,Germany,Clothing,"Short-Sleeve Classic Jersey, S",5,161.97
+SO55254 - 34,2019-10-07,Germany,Clothing,AWC Logo Cap,12,61.32
+SO55254 - 35,2019-10-07,Germany,Accessories,Bike Wash - Dissolver,6,28.62
+SO55254 - 36,2019-10-07,Germany,Bikes,"Touring-3000 Blue, 54",4,1781.64
+SO55254 - 37,2019-10-07,Germany,Bikes,"Touring-1000 Blue, 46",2,2860.88
+SO55254 - 38,2019-10-07,Germany,Bikes,"Touring-3000 Yellow, 54",8,3563.28
+SO55254 - 39,2019-10-07,Germany,Bikes,"Touring-2000 Blue, 60",3,2186.73
+SO55254 - 4,2019-10-07,Germany,Bikes,"Touring-3000 Yellow, 50",6,2672.46
+SO55254 - 40,2019-10-07,Germany,Clothing,"Classic Vest, M",12,433.12
+SO55254 - 41,2019-10-07,Germany,Bikes,"Touring-1000 Blue, 50",2,2860.88
+SO55254 - 42,2019-10-07,Germany,Bikes,"Touring-3000 Yellow, 62",8,3563.28
+SO55254 - 43,2019-10-07,Germany,Bikes,"Touring-3000 Blue, 50",6,2672.46
+SO55254 - 5,2019-10-07,Germany,Clothing,"Classic Vest, S",11,397.03
+SO55254 - 6,2019-10-07,Germany,Bikes,"Touring-3000 Blue, 58",5,2227.05
+SO55254 - 7,2019-10-07,Germany,Clothing,"Long-Sleeve Logo Jersey, M",3,89.98
+SO55254 - 8,2019-10-07,Germany,Components,HL Touring Seat/Saddle,1,31.58
+SO55254 - 9,2019-10-07,Germany,Accessories,Hydration Pack - 70 oz.,10,329.94
+SO55255 - 1,2019-10-07,Southeast,Clothing,"Half-Finger Gloves, M",1,14.69
+SO55255 - 2,2019-10-07,Southeast,Bikes,"Mountain-500 Black, 48",1,323.99
+SO55255 - 3,2019-10-07,Southeast,Bikes,"Mountain-500 Silver, 48",1,338.99
+SO55256 - 1,2019-10-07,Southwest,Bikes,"Touring-3000 Blue, 54",3,1336.23
+SO55256 - 10,2019-10-07,Southwest,Bikes,"Touring-1000 Blue, 54",1,1430.44
+SO55256 - 11,2019-10-07,Southwest,Bikes,"Touring-3000 Yellow, 58",1,445.41
+SO55256 - 12,2019-10-07,Southwest,Components,Chain,3,36.43
+SO55256 - 13,2019-10-07,Southwest,Bikes,"Touring-2000 Blue, 54",3,2186.73
+SO55256 - 14,2019-10-07,Southwest,Components,Front Derailleur,3,164.68
+SO55256 - 15,2019-10-07, southwest,Bikes,"Touring-1000 Blue, 50",2,2860.88
+SO55256 - 16,2019-10-07,Southwest,Bikes,"Touring-3000 Blue, 58",3,1336.23
+SO55256 - 17,2019-10-07,Southwest,Bikes,"Touring-1000 Blue, 46",2,2860.88
+SO55256 - 18,2019-10-07,Southwest,Bikes,"Touring-1000 Yellow, 50",4,5721.77
+SO55256 - 19,2019-10-07,Southwest,Components,LL Crankset,6,631.76
+SO55256 - 2,2019-10-07,Southwest,Bikes,"Touring-1000 Yellow, 60",1,1430.44
+SO55256 - 20,2019-10-07,Southwest,Bikes,"Touring-3000 Blue, 62",3,1336.23
+SO55256 - 21,2019-10-07,Southwest,Bikes,"Touring-1000 Blue, 60",2,2860.88
+SO55256 - 22,2019-10-07,Southwest,Components,HL Crankset,4,971.98
+SO55256 - 23,2019-10-07,Southwest,Bikes,"Touring-1000 Yellow, 54",4,5721.77
+SO55256 - 24,2019-10-07,Southwest,Bikes,"Touring-3000 Blue, 44",2,890.82
+SO55256 - 25,2019-10-07,Southwest,Bikes,"Touring-3000 Yellow, 50",1,445.41
+SO55256 - 26,2019-10-07,Southwest,Bikes,"Touring-2000 Blue, 60",3,2186.73
+SO55256 - 27,2019-10-07,Southwest,Bikes,"Touring-3000 Yellow, 44",2,890.82
+SO55256 - 28,2019-10-07,Southwest,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55256 - 29,2019-10-07,Southwest,Bikes,"Touring-3000 Yellow, 54",2,890.82
+SO55256 - 3,2019-10-07,Southwest,Bikes,"Touring-1000 Yellow, 46",3,4291.33
+SO55256 - 4,2019-10-07,Southwest,Bikes,"Touring-3000 Blue, 50",2,890.82
+SO55256 - 5,2019-10-07,Southwest,Components,Front Brakes,1,63.9
+SO55256 - 6,2019-10-07,Southwest,Components,HL Bottom Bracket,4,291.58
+SO55256 - 7,2019-10-07, southwest,Bikes,"Touring-2000 Blue, 50",2,1457.82
+SO55256 - 8,2019-10-07,Southwest,Components,LL Bottom Bracket,3,97.18
+SO55256 - 9,2019-10-07,Southwest,Bikes,"Touring-2000 Blue, 46",2,1457.82
+SO55257 - 1,2019-10-08,Central,Bikes,"Road-350-W Yellow, 48",3,3061.78
+SO55257 - 10,2019-10-08,Central,Bikes,"Road-750 Black, 52",3,971.98
+SO55257 - 11,2019-10-08,Central,Bikes,"Road-350-W Yellow, 40",2,2041.19
+SO55257 - 12,2019-10-08,Central,Bikes,"Road-250 Black, 48",5,7330.05
+SO55257 - 13,2019-10-08,Central,Bikes,"Road-550-W Yellow, 44",5,3361.47
+SO55257 - 14,2019-10-08,Central,Bikes,"Road-750 Black, 48",5,1619.97
+SO55257 - 15,2019-10-08,Central,Bikes,"Road-550-W Yellow, 40",7,4706.06
+SO55257 - 16,2019-10-08,Central,Bikes,"Road-250 Red, 58",3,4398.03
+SO55257 - 17,2019-10-08,Central,Clothing,"Racing Socks, L",13,66.43
+SO55257 - 18,2019-10-08,Central,Components,HL Road Pedal,1,48.59
+SO55257 - 19,2019-10-08,Central,Bikes,"Road-550-W Yellow, 38",7,4706.06
+SO55257 - 2,2019-10-08,Central,Bikes,"Road-750 Black, 44",5,1619.97
+SO55257 - 20,2019-10-08,Central,Clothing,"Racing Socks, M",2,10.79
+SO55257 - 21,2019-10-08,Central,Bikes,"Road-550-W Yellow, 48",4,2689.18
+SO55257 - 22,2019-10-08,Central,Bikes,"Road-550-W Yellow, 42",3,2016.88
+SO55257 - 23,2019-10-08,Central,Bikes,"Road-250 Black, 44",6,8796.06
+SO55257 - 24,2019-10-08,Central,Components,ML Road Pedal,2,74.51
+SO55257 - 3,2019-10-08,Central,Clothing,"Half-Finger Gloves, M",1,14.69
+SO55257 - 4,2019-10-08,Central,Bikes,"Road-350-W Yellow, 42",7,7144.16
+SO55257 - 5,2019-10-08,Central,Bikes,"Road-750 Black, 58",3,971.98
+SO55257 - 6,2019-10-08,Central,Components,LL Road Pedal,2,48.59
+SO55257 - 7,2019-10-08,Central,Bikes,"Road-250 Black, 58",3,4398.03
+SO55257 - 8,2019-10-08,Central,Bikes,"Road-250 Black, 52",1,1466.01
+SO55257 - 9,2019-10-08,Central,Bikes,"Road-350-W Yellow, 44",6,6123.56
+SO55258 - 1,2019-10-08,Australia,Components,Front Derailleur,1,54.89
+SO55258 - 2,2019-10-08,Australia,Clothing,"Short-Sleeve Classic Jersey, L",1,32.39
+SO55258 - 3,2019-10-08,Australia,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55258 - 4,2019-10-08,Australia,Bikes,"Touring-3000 Blue, 50",1,445.41
+SO55258 - 5,2019-10-08,Australia,Bikes,"Touring-3000 Yellow, 44",1,445.41
+SO55258 - 6,2019-10-08,Australia,Accessories,Water Bottle - 30 oz.,3,8.98
+SO55258 - 7,2019-10-08,Australia,Bikes,"Touring-1000 Yellow, 46",1,1430.44
+SO55258 - 8,2019-10-08,AUSTRALIA ,Bikes,"Touring-1000 Blue, 60",2,2860.88
+SO55258 - 9,2019-10-08,Australia,Bikes,"Touring-1000 Blue, 46",1,1430.44
+SO55259 - 1,2019-10-08,Northeast,Bikes,"Touring-3000 Blue, 54",2,890.82
+SO55259 - 10,2019-10-08,Northeast,Bikes,"Touring-3000 Yellow, 58",1,445.41
+SO55259 - 11,2019-10-08,Northeast,Bikes,"Touring-1000 Blue, 54",1,1430.44
+SO55259 - 12,2019-10-08,NORTHEAST ,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55259 - 13,2019-10-08,Northeast,Components,HL Crankset,3,728.98
+SO55259 - 14,2019-10-08,Northeast,Bikes,"Touring-3000 Blue, 62",1,445.41
+SO55259 - 15,2019-10-08,Northeast,Bikes,"Touring-2000 Blue, 60",1,728.91
+SO55259 - 16,2019-10-08,Northeast,Bikes,"Touring-1000 Yellow, 60",4,5721.77
+SO55259 - 17,2019-10-08,Northeast,Bikes,"Touring-1000 Yellow, 54",3,4291.33
+SO55259 - 18,2019-10-08,Northeast,Components,LL Bottom Bracket,1,32.39
+SO55259 - 19,2019-10-08,Northeast,Bikes,"Touring-3000 Blue, 44",2,890.82
+SO55259 - 2,2019-10-08,Northeast,Bikes,"Touring-2000 Blue, 46",2,1457.82
+SO55259 - 20,2019-10-08,Northeast,Components,HL Touring Seat/Saddle,1,31.58
+SO55259 - 21,2019-10-08,Northeast,Components,HL Bottom Bracket,1,72.89
+SO55259 - 22,2019-10-08,Northeast,Bikes,"Touring-1000 Blue, 60",3,4291.33
+SO55259 - 23,2019-10-08,Northeast,Bikes,"Touring-2000 Blue, 54",1,728.91
+SO55259 - 24,2019-10-08,Northeast,Bikes,"Touring-2000 Blue, 50",1,728.91
+SO55259 - 3,2019-10-08,Northeast,Bikes,"Touring-3000 Yellow, 44",1,445.41
+SO55259 - 4,2019-10-08,Northeast,Bikes,"Touring-1000 Yellow, 46",1,1430.44
+SO55259 - 5,2019-10-08,Northeast,Bikes,"Touring-3000 Blue, 50",1,445.41
+SO55259 - 6,2019-10-08,Northeast,Bikes,"Touring-3000 Yellow, 54",2,890.82
+SO55259 - 7,2019-10-08,Northeast,Bikes,"Touring-1000 Blue, 50",2,2860.88
+SO55259 - 8,2019-10-08,Northeast,Components,Front Derailleur,1,54.89
+SO55259 - 9,2019-10-08,Northeast,Components,Chain,1,12.14
+SO55260 - 1,2019-10-08,Southeast,Clothing,"Long-Sleeve Logo Jersey, L",1,29.99
+SO55260 - 2,2019-10-08,Southeast,Clothing,"Women's Mountain Shorts, L",2,83.99
+SO55260 - 3,2019-10-08,Southeast,Clothing,"Classic Vest, S",6,228.6
+SO55260 - 4,2019-10-08,Southeast,Clothing,AWC Logo Cap,3,16.18
+SO55260 - 5,2019-10-08,Southeast,Accessories,Hitch Rack - 4-Bike,7,504.0
+SO55260 - 6,2019-10-08,Southeast,Bikes,"Mountain-200 Black, 42",5,6884.97
+SO55260 - 7,2019-10-08,Southeast,Clothing,"Short-Sleeve Classic Jersey, XL",1,32.39
+SO55260 - 8,2019-10-08,Southeast,Clothing,"Women's Mountain Shorts, S",12,477.39
+SO55261 - 1,2019-10-09,Northeast,Components,LL Mountain Pedal,1,24.29
+SO55261 - 10,2019-10-09,Northeast,Bikes,"Mountain-200 Black, 46",2,2753.99
+SO55261 - 11,2019-10-09,Northeast,Bikes,"Mountain-500 Black, 40",3,971.98
+SO55261 - 12,2019-10-09,Northeast,Clothing,"Women's Mountain Shorts, L",27,850.38
+SO55261 - 13,2019-10-09,Northeast,Clothing,"Short-Sleeve Classic Jersey, XL",1,32.39
+SO55261 - 14,2019-10-09,Northeast,Bikes,"Mountain-500 Silver, 48",1,338.99
+SO55261 - 15,2019-10-09,Northeast,Components,HL Mountain Seat/Saddle,4,126.34
+SO55261 - 16,2019-10-09,Northeast,Components,LL Mountain Seat/Saddle,2,32.54
+SO55261 - 17,2019-10-09,Northeast,Components,"ML Mountain Frame-W - Silver, 40",2,436.91
+SO55261 - 18,2019-10-09,Northeast,Bikes,"Mountain-200 Silver, 46",2,2783.99
+SO55261 - 19,2019-10-09,Northeast,Components,"HL Mountain Frame - Silver, 38",1,818.7
+SO55261 - 2,2019-10-09,Northeast,Bikes,"Mountain-400-W Silver, 40",3,1385.08
+SO55261 - 20,2019-10-09,Northeast,Components,"HL Mountain Frame - Black, 42",1,809.76
+SO55261 - 21,2019-10-09,Northeast,Clothing,"Women's Mountain Shorts, M",2,83.99
+SO55261 - 22,2019-10-09,Northeast,Components,ML Mountain Pedal,1,37.25
+SO55261 - 23,2019-10-09,Northeast,Components,ML Mountain Handlebars,4,148.61
+SO55261 - 24,2019-10-09,Northeast,Components,"LL Mountain Frame - Silver, 52",3,475.29
+SO55261 - 25,2019-10-09,Northeast,Clothing,"Women's Mountain Shorts, S",25,787.39
+SO55261 - 26,2019-10-09,Northeast,Bikes,"Mountain-500 Black, 52",1,323.99
+SO55261 - 27,2019-10-09,Northeast,Bikes,"Mountain-200 Silver, 42",4,5567.98
+SO55261 - 28,2019-10-09,Northeast,Clothing,"Half-Finger Gloves, S",3,44.08
+SO55261 - 29,2019-10-09,Northeast,Bikes,"Mountain-400-W Silver, 42",2,923.39
+SO55261 - 3,2019-10-09,Northeast,Components,HL Mountain Pedal,3,145.78
+SO55261 - 30,2019-10-09,Northeast,Bikes,"Mountain-200 Silver, 38",2,2783.99
+SO55261 - 31,2019-10-09,Northeast,Bikes,"Mountain-400-W Silver, 46",4,1846.78
+SO55261 - 32,2019-10-09,Northeast,Bikes,"Mountain-500 Silver, 42",4,1355.98
+SO55261 - 4,2019-10-09,Northeast,Bikes,"Mountain-500 Black, 42",2,647.99
+SO55261 - 5,2019-10-09,Northeast,Components,"ML Mountain Frame-W - Silver, 46",2,436.91
+SO55261 - 6,2019-10-09,Northeast,Components,"LL Mountain Frame - Black, 48",2,299.75
+SO55261 - 7,2019-10-09,Northeast,Bikes,"Mountain-500 Black, 44",3,971.98
+SO55261 - 8,2019-10-09,Northeast,Components,"LL Mountain Frame - Silver, 42",2,316.86
+SO55261 - 9,2019-10-09,Northeast,Bikes,"Mountain-400-W Silver, 38",1,461.69
+SO55262 - 1,2019-10-09,Canada,Components,"ML Road Frame-W - Yellow, 38",1,356.9
+SO55262 - 2,2019-10-09,Canada,Clothing,"Racing Socks, L",3,16.18
+SO55263 - 1,2019-10-09, canada,Bikes,"Touring-2000 Blue, 60",2,1457.82
+SO55263 - 10,2019-10-09,Canada,Bikes,"Touring-1000 Blue, 46",1,1430.44
+SO55263 - 11,2019-10-09,Canada,Accessories,Water Bottle - 30 oz.,5,14.97
+SO55263 - 12,2019-10-09,Canada,Bikes,"Touring-3000 Blue, 54",3,1336.23
+SO55263 - 13,2019-10-09,Canada,Bikes,"Touring-3000 Yellow, 50",1,445.41
+SO55263 - 14,2019-10-09,Canada,Components,Front Derailleur,2,109.79
+SO55263 - 2,2019-10-09,Canada,Components,Chain,2,24.29
+SO55263 - 3,2019-10-09,Canada,Bikes,"Touring-1000 Yellow, 60",1,1430.44
+SO55263 - 4,2019-10-09,Canada,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55263 - 5,2019-10-09,Canada,Accessories,Bike Wash - Dissolver,4,19.08
+SO55263 - 6,2019-10-09,Canada,Bikes,"Touring-2000 Blue, 54",2,1457.82
+SO55263 - 7,2019-10-09,Canada,Bikes,"Touring-3000 Blue, 50",1,445.41
+SO55263 - 8,2019-10-09, canada,Bikes,"Touring-3000 Yellow, 44",2,890.82
+SO55263 - 9,2019-10-09,Canada,Components,Front Brakes,3,191.7
+SO55264 - 1,2019-10-11,Southwest,Accessories,Water Bottle - 30 oz.,4,11.98
+SO55264 - 10,2019-10-11,Southwest,Bikes,"Road-250 Black, 52",3,4398.03
+SO55264 - 11,2019-10-11,Southwest,Clothing,"Short-Sleeve Classic Jersey, L",9,291.55
+SO55264 - 12,2019-10-11,Southwest,Bikes,"Road-350-W Yellow, 48",4,4082.38
+SO55264 - 13,2019-10-11,Southwest,Accessories,Hitch Rack - 4-Bike,9,648.0
+SO55264 - 14,2019-10-11,Southwest,Accessories,Bike Wash - Dissolver,5,23.85
+SO55264 - 15,2019-10-11, southwest,Clothing,"Half-Finger Gloves, M",2,29.39
+SO55264 - 16,2019-10-11,Southwest,Clothing,"Long-Sleeve Logo Jersey, M",6,179.96
+SO55264 - 17,2019-10-11,Southwest,Bikes,"Road-250 Red, 58",3,4398.03
+SO55264 - 18,2019-10-11,Southwest,Components,ML Road Pedal,2,74.51
+SO55264 - 19,2019-10-11,SOUTHWEST ,Components,"LL Road Frame - Black, 52",4,809.33
+SO55264 - 2,2019-10-11,Southwest,Clothing,"Half-Finger Gloves, S",4,58.78
+SO55264 - 20,2019-10-11,Southwest,Bikes,"Road-750 Black, 52",3,971.98
+SO55264 - 21,2019-10-11,Southwest,Bikes,"Road-350-W Yellow, 42",5,5102.97
+SO55264 - 22,2019-10-11,Southwest,Bikes,"Road-750 Black, 58",5,1619.97
+SO55264 - 23,2019-10-11,Southwest,Clothing,"Racing Socks, M",4,21.58
+SO55264 - 24,2019-10-11,Southwest,Accessories,"Sport-100 Helmet, Black",5,104.97
+SO55264 - 25,2019-10-11,Southwest,Accessories,"Sport-100 Helmet, Blue",3,62.98
+SO55264 - 26,2019-10-11,Southwest,Accessories,Hydration Pack - 70 oz.,2,65.99
+SO55264 - 27,2019-10-11,Southwest,Bikes,"Road-550-W Yellow, 48",3,2016.88
+SO55264 - 28,2019-10-11,Southwest,Components,"ML Road Frame-W - Yellow, 44",5,1784.49
+SO55264 - 29,2019-10-11,Southwest,Bikes,"Road-350-W Yellow, 40",6,6123.56
+SO55264 - 3,2019-10-11,Southwest,Bikes,"Road-750 Black, 48",7,2267.96
+SO55264 - 30,2019-10-11,Southwest,Bikes,"Road-250 Black, 44",4,5864.04
+SO55264 - 31,2019-10-11,Southwest,Clothing,"Racing Socks, L",3,16.18
+SO55264 - 32,2019-10-11,Southwest,Bikes,"Road-550-W Yellow, 42",7,4706.06
+SO55264 - 33,2019-10-11,Southwest,Bikes,"Road-250 Black, 58",1,1466.01
+SO55264 - 34,2019-10-11,Southwest,Accessories,"Sport-100 Helmet, Red",12,238.66
+SO55264 - 35,2019-10-11,Southwest,Clothing,"Classic Vest, M",2,76.2
+SO55264 - 36,2019-10-11,Southwest,Components,LL Road Pedal,5,121.47
+SO55264 - 37,2019-10-11,Southwest,Components,HL Road Pedal,3,145.78
+SO55264 - 38,2019-10-11,Southwest,Bikes,"Road-550-W Yellow, 40",2,1344.59
+SO55264 - 39,2019-10-11,Southwest,Bikes,"Road-350-W Yellow, 44",1,1020.59
+SO55264 - 4,2019-10-11,Southwest,Bikes,"Road-550-W Yellow, 38",4,2689.18
+SO55264 - 40,2019-10-11,Southwest,Components,HL Road Handlebars,2,144.32
+SO55264 - 41,2019-10-11,Southwest,Bikes,"Road-750 Black, 44",7,2267.96
+SO55264 - 42,2019-10-11,Southwest,Components,"ML Road Frame-W - Yellow, 48",2,713.8
+SO55264 - 43,2019-10-11,Southwest,Clothing,"Long-Sleeve Logo Jersey, L",4,119.98
+SO55264 - 44,2019-10-11,Southwest,Clothing,"Short-Sleeve Classic Jersey, XL",2,64.79
+SO55264 - 45,2019-10-11,Southwest,Components,"ML Road Frame-W - Yellow, 38",1,356.9
+SO55264 - 5,2019-10-11,Southwest,Clothing,"Classic Vest, S",10,381.0
+SO55264 - 6,2019-10-11,Southwest,Clothing,"Short-Sleeve Classic Jersey, S",3,97.18
+SO55264 - 7,2019-10-11,Southwest,Bikes,"Road-550-W Yellow, 44",6,4033.76
+SO55264 - 8,2019-10-11,Southwest,Clothing,AWC Logo Cap,6,32.36
+SO55264 - 9,2019-10-11,Southwest,Bikes,"Road-250 Black, 48",2,2932.02
+SO55265 - 1,2019-10-11,Southwest,Clothing,"Racing Socks, M",9,48.55
+SO55265 - 10,2019-10-11,Southwest,Clothing,AWC Logo Cap,5,26.97
+SO55265 - 11,2019-10-11,Southwest,Clothing,"Short-Sleeve Classic Jersey, L",1,32.39
+SO55265 - 12,2019-10-11,Southwest,Clothing,"Short-Sleeve Classic Jersey, XL",6,194.36
+SO55265 - 13,2019-10-11,Southwest,Bikes,"Road-750 Black, 48",4,1295.98
+SO55265 - 2,2019-10-11,Southwest,Accessories,Water Bottle - 30 oz.,1,2.99
+SO55265 - 3,2019-10-11,Southwest,Components,LL Road Pedal,1,24.29
+SO55265 - 4,2019-10-11,Southwest,Clothing,"Classic Vest, S",4,152.4
+SO55265 - 5,2019-10-11,Southwest,Clothing,"Long-Sleeve Logo Jersey, L",1,29.99
+SO55265 - 6,2019-10-11,Southwest,Clothing,"Racing Socks, L",27,109.23
+SO55265 - 7,2019-10-11,Southwest,Accessories,Hitch Rack - 4-Bike,5,360.0
+SO55265 - 8,2019-10-11,Southwest,Bikes,"Road-350-W Yellow, 40",4,4082.38
+SO55265 - 9,2019-10-11,Southwest,Bikes,"Road-750 Black, 52",1,323.99
+SO55266 - 1,2019-10-11,Canada,Bikes,"Road-350-W Yellow, 48",2,2041.19
+SO55266 - 10,2019-10-11,Canada,Clothing,"Racing Socks, M",4,21.58
+SO55266 - 11,2019-10-11,Canada,Clothing,"Racing Socks, L",7,37.76
+SO55266 - 12,2019-10-11,CANADA ,Clothing,"Long-Sleeve Logo Jersey, L",4,119.98
+SO55266 - 13,2019-10-11,Canada,Accessories,Water Bottle - 30 oz.,5,14.97
+SO55266 - 2,2019-10-11,Canada,Bikes,"Road-750 Black, 52",1,323.99
+SO55266 - 3,2019-10-11,Canada,Accessories,Bike Wash - Dissolver,2,9.54
+SO55266 - 4,2019-10-11,Canada,Clothing,AWC Logo Cap,3,16.18
+SO55266 - 5,2019-10-11,Canada,Bikes,"Road-750 Black, 48",1,323.99
+SO55266 - 6,2019-10-11,Canada,Clothing,"Short-Sleeve Classic Jersey, XL",3,97.18
+SO55266 - 7,2019-10-11,Canada,Components,ML Road Pedal,1,37.25
+SO55266 - 8,2019-10-11,Canada,Accessories,Hitch Rack - 4-Bike,1,72.0
+SO55266 - 9,2019-10-11,Canada,Clothing,"Classic Vest, S",6,228.6
+SO55267 - 1,2019-10-12,Southeast,Components,Front Derailleur,2,109.79
+SO55268 - 1,2019-10-12,United Kingdom,Accessories,Hydration Pack - 70 oz.,12,375.08
+SO55268 - 10,2019-10-12,United Kingdom,Accessories,Hitch Rack - 4-Bike,12,818.5
+SO55268 - 11,2019-10-12,United Kingdom,Components,"LL Mountain Frame - Silver, 52",4,633.72
+SO55268 - 12,2019-10-12,United Kingdom,Clothing,"Classic Vest, S",14,505.31
+SO55268 - 13,2019-10-12,United Kingdom,Components,HL Mountain Pedal,4,194.38
+SO55268 - 14,2019-10-12,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, S",4,129.58
+SO55268 - 15,2019-10-12,United Kingdom,Components,HL Crankset,2,485.99
+SO55268 - 16,2019-10-12,United Kingdom,Clothing,AWC Logo Cap,16,75.16
+SO55268 - 17,2019-10-12,United Kingdom,Components,ML Mountain Seat/Saddle,7,164.39
+SO55268 - 18,2019-10-12,United Kingdom,Components,Chain,1,12.14
+SO55268 - 19,2019-10-12,United Kingdom,Clothing,"Classic Vest, M",15,497.68
+SO55268 - 2,2019-10-12,United Kingdom,Components,"HL Mountain Frame - Black, 38",2,1619.52
+SO55268 - 20,2019-10-12,United Kingdom,Components,LL Bottom Bracket,2,64.79
+SO55268 - 21,2019-10-12,United Kingdom,Bikes,"Mountain-200 Silver, 38",4,5567.98
+SO55268 - 22,2019-10-12,United Kingdom,Clothing,"Long-Sleeve Logo Jersey, XL",4,119.98
+SO55268 - 23,2019-10-12,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, XL",20,564.2
+SO55268 - 24,2019-10-12,UNITED KINGDOM ,Components,"ML Mountain Frame-W - Silver, 42",1,218.45
+SO55268 - 25,2019-10-12,United Kingdom,Components,Rear Derailleur,2,145.75
+SO55268 - 26,2019-10-12,United Kingdom,Components,Front Brakes,7,447.3
+SO55268 - 27,2019-10-12,United Kingdom,Bikes,"Mountain-400-W Silver, 40",2,923.39
+SO55268 - 28,2019-10-12,United Kingdom,Components,LL Crankset,3,315.88
+SO55268 - 29,2019-10-12,United Kingdom,Components,"LL Mountain Frame - Black, 44",1,149.87
+SO55268 - 3,2019-10-12,United Kingdom,Components,HL Bottom Bracket,1,72.89
+SO55268 - 30,2019-10-12,United Kingdom,Components,"HL Mountain Frame - Black, 42",2,1619.52
+SO55268 - 31,2019-10-12,United Kingdom,Bikes,"Mountain-200 Black, 42",6,8261.96
+SO55268 - 32,2019-10-12,United Kingdom,Components,"LL Mountain Frame - Black, 42",1,149.87
+SO55268 - 33,2019-10-12,United Kingdom,Accessories,Water Bottle - 30 oz.,4,11.98
+SO55268 - 34,2019-10-12,United Kingdom,Accessories,Bike Wash - Dissolver,19,78.92
+SO55268 - 35,2019-10-12,United Kingdom,Bikes,"Mountain-500 Black, 48",1,323.99
+SO55268 - 36,2019-10-12,United Kingdom,Components,"LL Mountain Frame - Silver, 44",1,158.43
+SO55268 - 37,2019-10-12,United Kingdom,Clothing,"Half-Finger Gloves, L",6,88.16
+SO55268 - 38,2019-10-12,United Kingdom,Bikes,"Mountain-200 Silver, 42",2,2783.99
+SO55268 - 39,2019-10-12,UNITED KINGDOM ,Clothing,"Women's Mountain Shorts, L",8,335.95
+SO55268 - 4,2019-10-12,United Kingdom,Components,ML Mountain Handlebars,5,185.76
+SO55268 - 40,2019-10-12,United Kingdom,Accessories,"Sport-100 Helmet, Blue",6,125.96
+SO55268 - 41,2019-10-12,United Kingdom,Accessories,Patch Kit/8 Patches,3,4.12
+SO55268 - 42,2019-10-12,United Kingdom,Bikes,"Mountain-500 Silver, 44",1,338.99
+SO55268 - 43,2019-10-12,United Kingdom,Bikes,"Mountain-200 Silver, 46",1,1391.99
+SO55268 - 44,2019-10-12,United Kingdom,Accessories,"Sport-100 Helmet, Black",4,83.98
+SO55268 - 45,2019-10-12,United Kingdom,Clothing,"Long-Sleeve Logo Jersey, M",5,149.97
+SO55268 - 46,2019-10-12,United Kingdom,Clothing,"Women's Mountain Shorts, S",3,125.98
+SO55268 - 47,2019-10-12,United Kingdom,Accessories,"Sport-100 Helmet, Red",7,146.96
+SO55268 - 48,2019-10-12,United Kingdom,Bikes,"Mountain-500 Silver, 42",4,1355.98
+SO55268 - 49,2019-10-12,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, L",4,129.58
+SO55268 - 5,2019-10-12,United Kingdom,Components,"HL Mountain Frame - Silver, 46",4,3274.8
+SO55268 - 50,2019-10-12,United Kingdom,Clothing,"Long-Sleeve Logo Jersey, L",8,239.95
+SO55268 - 51,2019-10-12,United Kingdom,Components,HL Mountain Seat/Saddle,2,63.17
+SO55268 - 52,2019-10-12,United Kingdom,Components,LL Mountain Handlebars,1,26.72
+SO55268 - 53,2019-10-12,United Kingdom,Clothing,"Half-Finger Gloves, M",12,167.04
+SO55268 - 54,2019-10-12,United Kingdom,Components,"HL Mountain Frame - Silver, 38",2,1637.4
+SO55268 - 55,2019-10-12,United Kingdom,Components,LL Mountain Seat/Saddle,1,16.27
+SO55268 - 56,2019-10-12,United Kingdom,Components,ML Mountain Pedal,3,111.76
+SO55268 - 57,2019-10-12,United Kingdom,Components,LL Mountain Pedal,2,48.59
+SO55268 - 58,2019-10-12,United Kingdom,Components,"LL Mountain Frame - Black, 48",2,299.75
+SO55268 - 59,2019-10-12,United Kingdom,Bikes,"Mountain-500 Silver, 40",4,1355.98
+SO55268 - 6,2019-10-12,United Kingdom,Clothing,"Half-Finger Gloves, S",4,58.78
+SO55268 - 7,2019-10-12,United Kingdom,Components,"ML Mountain Frame-W - Silver, 40",2,436.91
+SO55268 - 8,2019-10-12,United Kingdom,,"Women's Mountain Shorts, M",2,83.99
+SO55268 - 9,2019-10-12,United Kingdom,Components,Front Derailleur,1,54.89
+SO55269 - 1,2019-10-13,Northwest,Bikes,"Road-550-W Yellow, 40",2,1344.59
+SO55269 - 10,2019-10-13,Northwest,Clothing,"Short-Sleeve Classic Jersey, L",2,64.79
+SO55269 - 11,2019-10-13,Northwest,Accessories,Hitch Rack - 4-Bike,12,818.5
+SO55269 - 12,2019-10-13,Northwest,Components,LL Road Pedal,5,121.47
+SO55269 - 13,2019-10-13,Northwest,Components,"ML Road Frame-W - Yellow, 38",3,1070.69
+SO55269 - 14,2019-10-13,Northwest,Accessories,"Sport-100 Helmet, Black",2,41.99
+SO55269 - 15,2019-10-13,Northwest,Clothing,"Classic Vest, S",8,304.8
+SO55269 - 16,2019-10-13,Northwest,Accessories,Hydration Pack - 70 oz.,5,164.97
+SO55269 - 17,2019-10-13,Northwest,Bikes,"Road-750 Black, 52",6,1943.96
+SO55269 - 18,2019-10-13,Northwest,Components,"ML Road Frame-W - Yellow, 44",4,1427.59
+SO55269 - 19,2019-10-13,Northwest,Accessories,Water Bottle - 30 oz.,10,29.94
+SO55269 - 2,2019-10-13,Northwest,Components,"LL Road Frame - Black, 52",6,1213.99
+SO55269 - 20,2019-10-13,Northwest,Bikes,"Road-750 Black, 48",8,2591.95
+SO55269 - 21,2019-10-13,Northwest,Clothing,"Racing Socks, L",3,16.18
+SO55269 - 22,2019-10-13,Northwest,Clothing,"Half-Finger Gloves, S",2,29.39
+SO55269 - 23,2019-10-13,Northwest,Bikes,"Road-350-W Yellow, 48",12,11602.11
+SO55269 - 24,2019-10-13,Northwest,Components,ML Road Pedal,3,111.76
+SO55269 - 25,2019-10-13,Northwest,Accessories,"Sport-100 Helmet, Red",13,258.55
+SO55269 - 26,2019-10-13,Northwest,Bikes,"Road-350-W Yellow, 40",3,3061.78
+SO55269 - 27,2019-10-13,Northwest,Bikes,"Road-750 Black, 58",1,323.99
+SO55269 - 28,2019-10-13,Northwest,Clothing,"Long-Sleeve Logo Jersey, L",8,239.95
+SO55269 - 29,2019-10-13,Northwest,Clothing,AWC Logo Cap,6,32.36
+SO55269 - 3,2019-10-13,Northwest,Clothing,"Short-Sleeve Classic Jersey, XL",12,368.26
+SO55269 - 30,2019-10-13,Northwest,Accessories,"Sport-100 Helmet, Blue",10,209.94
+SO55269 - 31,2019-10-13,Northwest,Clothing,"Classic Vest, M",4,152.4
+SO55269 - 32,2019-10-13,Northwest,Accessories,Bike Wash - Dissolver,6,28.62
+SO55269 - 33,2019-10-13,Northwest,Clothing,"Half-Finger Gloves, L",7,102.86
+SO55269 - 34,2019-10-13,Northwest,Components,HL Road Pedal,5,242.97
+SO55269 - 35,2019-10-13,Northwest,Clothing,"Long-Sleeve Logo Jersey, XL",5,149.97
+SO55269 - 36,2019-10-13,Northwest,Components,"ML Road Frame-W - Yellow, 48",4,1427.59
+SO55269 - 37,2019-10-13,Northwest,Clothing,"Half-Finger Gloves, M",9,132.25
+SO55269 - 38,2019-10-13,Northwest,Accessories,Patch Kit/8 Patches,4,5.5
+SO55269 - 4,2019-10-13, northwest,Bikes,"Road-250 Black, 48",4,5864.04
+SO55269 - 5,2019-10-13,Northwest,Bikes,"Road-250 Black, 44",4,5864.04
+SO55269 - 6,2019-10-13,Northwest,Bikes,"Road-550-W Yellow, 48",4,2689.18
+SO55269 - 7,2019-10-13,Northwest,Bikes,"Road-350-W Yellow, 42",5,5102.97
+SO55269 - 8,2019-10-13,Northwest,Clothing,"Short-Sleeve Classic Jersey, S",9,291.55
+SO55269 - 9,2019-10-13,Northwest,Clothing,"Long-Sleeve Logo Jersey, M",5,149.97
+SO55270 - 1,2019-10-13,United Kingdom,Bikes,"Touring-2000 Blue, 54",1,728.91
+SO55270 - 2,2019-10-13,United Kingdom,Clothing,AWC Logo Cap,7,37.76
+SO55270 - 3,2019-10-13,United Kingdom,Bikes,"Touring-1000 Blue, 60",2,2860.88
+SO55270 - 4,2019-10-13,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, XL",2,64.79
+SO55270 - 5,2019-10-13,United Kingdom,Accessories,Hitch Rack - 4-Bike,1,72.0
+SO55270 - 6,2019-10-13,United Kingdom,Clothing,"Classic Vest, S",2,76.2
+SO55270 - 7,2019-10-13,United Kingdom,Clothing,"Long-Sleeve Logo Jersey, L",3,89.98
+SO55270 - 8,2019-10-13,United Kingdom,Accessories,Water Bottle - 30 oz.,5,14.97
+SO55270 - 9,2019-10-13,United Kingdom,Bikes,"Touring-1000 Yellow, 60",2,2860.88
+SO55271 - 1,2019-10-13,Northwest,Components,"ML Mountain Frame-W - Silver, 46",1,218.45
+SO55271 - 2,2019-10-13,Northwest,Bikes,"Mountain-200 Silver, 38",1,1391.99
+SO55271 - 3,2019-10-13,Northwest,Components,"LL Mountain Frame - Silver, 40",1,158.43
+SO55272 - 2,2019-10-13,Germany,Clothing,"Long-Sleeve Logo Jersey, M",1,29.99
+SO55272 - 3,2019-10-13,Germany,Clothing,"Half-Finger Gloves, L",1,14.69
+SO55273 - 1,2019-10-14,Northwest,Clothing,"Women's Mountain Shorts, L",6,251.96
+SO55274 - 1,2019-10-14,Germany,Bikes,"Road-750 Black, 52",1,323.99
+SO55275 - 1,2019-10-15,Canada,Components,"LL Mountain Frame - Silver, 40",2,316.86
+SO55275 - 10,2019-10-15,Canada,Components,Front Derailleur,4,219.58
+SO55275 - 11,2019-10-15,Canada,Bikes,"Mountain-200 Silver, 46",1,1391.99
+SO55275 - 12,2019-10-15,Canada,Components,LL Bottom Bracket,5,161.97
+SO55275 - 13,2019-10-15,Canada,Components,ML Mountain Seat/Saddle,8,187.87
+SO55275 - 14,2019-10-15,Canada,Components,HL Crankset,5,1214.97
+SO55275 - 15,2019-10-15,Canada,Clothing,"Women's Mountain Shorts, L",14,556.95
+SO55275 - 16,2019-10-15,Canada,Bikes,"Mountain-200 Black, 42",5,6884.97
+SO55275 - 17,2019-10-15,Canada,Components,ML Mountain Handlebars,9,334.37
+SO55275 - 18,2019-10-15,Canada,Clothing,"Women's Mountain Shorts, M",3,125.98
+SO55275 - 19,2019-10-15,Canada,Components,Chain,2,24.29
+SO55275 - 2,2019-10-15,Canada,Components,"LL Mountain Frame - Black, 48",3,449.62
+SO55275 - 20,2019-10-15,Canada,Components,"HL Mountain Frame - Silver, 46",4,3274.8
+SO55275 - 21,2019-10-15,Canada,Components,"LL Mountain Frame - Silver, 42",1,158.43
+SO55275 - 22,2019-10-15,Canada,Components,"LL Mountain Frame - Black, 42",2,299.75
+SO55275 - 23,2019-10-15,Canada,Components,"ML Mountain Frame-W - Silver, 42",4,873.82
+SO55275 - 24,2019-10-15,Canada,Components,"LL Mountain Frame - Black, 44",4,599.5
+SO55275 - 25,2019-10-15,Canada,Components,Front Brakes,5,319.5
+SO55275 - 26,2019-10-15,Canada,Clothing,"Women's Mountain Shorts, S",2,83.99
+SO55275 - 27,2019-10-15,Canada,Components,HL Bottom Bracket,5,364.47
+SO55275 - 28,2019-10-15,Canada,Bikes,"Mountain-200 Black, 46",4,5507.98
+SO55275 - 29,2019-10-15,Canada,Components,HL Mountain Pedal,6,291.56
+SO55275 - 3,2019-10-15,Canada,Components,"ML Mountain Frame-W - Silver, 40",12,2483.39
+SO55275 - 30,2019-10-15,Canada,Bikes,"Mountain-500 Silver, 52",4,1355.98
+SO55275 - 31,2019-10-15,Canada,Components,"HL Mountain Frame - Black, 38",3,2429.28
+SO55275 - 32,2019-10-15,Canada,Components,"HL Mountain Frame - Black, 42",2,1619.52
+SO55275 - 33,2019-10-15,Canada,Bikes,"Mountain-200 Silver, 42",5,6959.97
+SO55275 - 34,2019-10-15,Canada,Components,LL Crankset,3,315.88
+SO55275 - 35,2019-10-15,Canada,Bikes,"Mountain-200 Black, 38",7,9638.96
+SO55275 - 36,2019-10-15,Canada,Components,HL Mountain Seat/Saddle,4,126.34
+SO55275 - 4,2019-10-15,Canada,Bikes,"Mountain-200 Silver, 38",9,12527.95
+SO55275 - 5,2019-10-15,Canada,Components,Rear Derailleur,4,291.5
+SO55275 - 6,2019-10-15,Canada,Components,LL Mountain Pedal,6,145.76
+SO55275 - 7,2019-10-15,Canada,Components,"HL Mountain Frame - Silver, 38",3,2456.1
+SO55275 - 8,2019-10-15,Canada,Components,"LL Mountain Frame - Silver, 52",4,633.72
+SO55275 - 9,2019-10-15,Canada,Components,LL Mountain Handlebars,1,26.72
+SO55276 - 1,2019-10-15,Southwest,Bikes,"Touring-3000 Blue, 54",2,890.82
+SO55276 - 10,2019-10-15,Southwest,Components,"HL Touring Frame - Blue, 50",2,1204.69
+SO55276 - 11,2019-10-15,Southwest,Bikes,"Touring-3000 Blue, 58",1,445.41
+SO55276 - 12,2019-10-15,Southwest,Bikes,"Touring-3000 Yellow, 50",2,890.82
+SO55276 - 13,2019-10-15,Southwest,Components,HL Touring Handlebars,1,54.94
+SO55276 - 14,2019-10-15,Southwest,Components,"HL Touring Frame - Blue, 54",8,4818.77
+SO55276 - 15,2019-10-15,Southwest,Components,"HL Touring Frame - Blue, 60",11,6276.85
+SO55276 - 16,2019-10-15,Southwest,Components,"HL Touring Frame - Yellow, 60",2,1204.69
+SO55276 - 17,2019-10-15,Southwest,Bikes,"Touring-1000 Yellow, 60",4,5721.77
+SO55276 - 18,2019-10-15,Southwest,Components,HL Touring Seat/Saddle,3,94.75
+SO55276 - 19,2019-10-15,Southwest,Bikes,"Touring-2000 Blue, 46",6,4373.46
+SO55276 - 2,2019-10-15,Southwest,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55276 - 20,2019-10-15,Southwest,Bikes,"Touring-1000 Yellow, 46",4,5721.77
+SO55276 - 21,2019-10-15,Southwest,Bikes,"Touring-3000 Yellow, 44",3,1336.23
+SO55276 - 22,2019-10-15,Southwest,Components,"LL Touring Frame - Yellow, 50",3,600.16
+SO55276 - 23,2019-10-15,Southwest,Components,"LL Touring Frame - Yellow, 62",5,1000.26
+SO55276 - 24,2019-10-15,Southwest,Bikes,"Touring-1000 Blue, 46",5,7152.21
+SO55276 - 25,2019-10-15,Southwest,Bikes,"Touring-2000 Blue, 60",6,4373.46
+SO55276 - 26,2019-10-15,Southwest,Components,"LL Touring Frame - Blue, 54",1,200.05
+SO55276 - 27,2019-10-15,Southwest,Components,"HL Touring Frame - Blue, 46",4,2409.38
+SO55276 - 3,2019-10-15,Southwest,Components,ML Touring Seat/Saddle,3,70.45
+SO55276 - 4,2019-10-15,Southwest,Bikes,"Touring-2000 Blue, 54",16,10156.15
+SO55276 - 5,2019-10-15,Southwest,Components,"HL Touring Frame - Yellow, 54",2,1204.69
+SO55276 - 6,2019-10-15,Southwest,Bikes,"Touring-1000 Yellow, 50",3,4291.33
+SO55276 - 7,2019-10-15,Southwest,Bikes,"Touring-1000 Blue, 60",5,7152.21
+SO55276 - 8,2019-10-15,Southwest,Components,"LL Touring Frame - Yellow, 44",4,800.21
+SO55276 - 9,2019-10-15,Southwest,Bikes,"Touring-1000 Blue, 50",1,1430.44
+SO55277 - 1,2019-10-15,Northwest,Bikes,"Mountain-500 Black, 52",3,971.98
+SO55277 - 10,2019-10-15,Northwest,Components,HL Mountain Handlebars,6,432.97
+SO55277 - 11,2019-10-15,Northwest,Components,"LL Mountain Frame - Silver, 42",3,475.29
+SO55277 - 12,2019-10-15,Northwest,Components,"ML Mountain Frame-W - Silver, 42",1,218.45
+SO55277 - 13,2019-10-15,Northwest,Components,ML Mountain Handlebars,7,260.06
+SO55277 - 14,2019-10-15,Northwest,Components,"LL Mountain Frame - Silver, 44",3,475.29
+SO55277 - 15,2019-10-15,Northwest,Components,LL Mountain Pedal,4,97.18
+SO55277 - 16,2019-10-15,Northwest,Bikes,"Mountain-200 Silver, 42",7,9743.96
+SO55277 - 17,2019-10-15,Northwest,Bikes,"Mountain-500 Black, 44",1,323.99
+SO55277 - 18,2019-10-15,Northwest,Bikes,"Mountain-400-W Silver, 38",2,923.39
+SO55277 - 19,2019-10-15,Northwest,Components,"HL Mountain Frame - Silver, 38",3,2456.1
+SO55277 - 2,2019-10-15,Northwest,Clothing,"Women's Mountain Shorts, S",14,556.95
+SO55277 - 20,2019-10-15,Northwest,Bikes,"Mountain-200 Silver, 46",8,11135.95
+SO55277 - 21,2019-10-15,Northwest,Bikes,"Mountain-400-W Silver, 42",2,923.39
+SO55277 - 22,2019-10-15,Northwest,Components,ML Mountain Pedal,5,186.27
+SO55277 - 23,2019-10-15,Northwest,Bikes,"Mountain-500 Black, 40",3,971.98
+SO55277 - 24,2019-10-15,Northwest,Components,"LL Mountain Frame - Black, 48",2,299.75
+SO55277 - 25,2019-10-15,Northwest,Bikes,"Mountain-200 Black, 46",7,9638.96
+SO55277 - 26,2019-10-15,Northwest,Components,HL Mountain Seat/Saddle,4,126.34
+SO55277 - 27,2019-10-15,Northwest,Components,HL Mountain Pedal,2,97.19
+SO55277 - 28,2019-10-15,Northwest,Clothing,"Women's Mountain Shorts, M",2,83.99
+SO55277 - 3,2019-10-15,Northwest,Bikes,"Mountain-400-W Silver, 46",1,461.69
+SO55277 - 4,2019-10-15,Northwest,Bikes,"Mountain-200 Silver, 38",4,5567.98
+SO55277 - 5,2019-10-15,Northwest,Bikes,"Mountain-200 Black, 42",4,5507.98
+SO55277 - 6,2019-10-15,Northwest,Components,"HL Mountain Frame - Black, 42",3,2429.28
+SO55277 - 7,2019-10-15,Northwest,Clothing,"Women's Mountain Shorts, L",20,731.4
+SO55277 - 8,2019-10-15,Northwest,Bikes,"Mountain-400-W Silver, 40",2,923.39
+SO55277 - 9,2019-10-15,Northwest,Components,"ML Mountain Frame-W - Silver, 40",7,1529.18
+SO55278 - 1,2019-10-15,Northwest,Clothing,"Women's Mountain Shorts, S",5,209.97
+SO55278 - 2,2019-10-15,Northwest,Clothing,"Women's Mountain Shorts, L",4,167.98
+SO55278 - 3,2019-10-15,Northwest,Bikes,"Mountain-200 Black, 42",1,1376.99
+SO55278 - 4,2019-10-15,Northwest,Clothing,"Women's Mountain Shorts, M",3,125.98
+SO55278 - 5,2019-10-15,Northwest,Bikes,"Mountain-200 Black, 38",1,1376.99
+SO55279 - 1,2019-10-16,Southeast,Bikes,"Road-750 Black, 48",1,323.99
+SO55280 - 1,2019-10-16,Canada,Components,ML Road Pedal,3,111.76
+SO55280 - 10,2019-10-16,Canada,Components,"ML Road Frame-W - Yellow, 44",5,1784.49
+SO55280 - 11,2019-10-16,CANADA ,Components,"LL Road Frame - Black, 58",5,1011.66
+SO55280 - 12,2019-10-16,Canada,Bikes,"Road-350-W Yellow, 48",6,6123.56
+SO55280 - 13,2019-10-16,Canada,Components,LL Road Pedal,2,48.59
+SO55280 - 14,2019-10-16,Canada,Components,HL Road Handlebars,4,288.65
+SO55280 - 15,2019-10-16,Canada,Bikes,"Road-350-W Yellow, 40",10,10205.94
+SO55280 - 16,2019-10-16,Canada,Bikes,"Road-550-W Yellow, 38",4,2689.18
+SO55280 - 17,2019-10-16,Canada,Bikes,"Road-550-W Yellow, 48",4,2689.18
+SO55280 - 18,2019-10-16,Canada,Components,"ML Road Frame-W - Yellow, 38",5,1784.49
+SO55280 - 19,2019-10-16,Canada,Bikes,"Road-750 Black, 48",5,1619.97
+SO55280 - 2,2019-10-16,Canada,Bikes,"Road-250 Black, 44",3,4398.03
+SO55280 - 20,2019-10-16,Canada,Bikes,"Road-550-W Yellow, 40",3,2016.88
+SO55280 - 21,2019-10-16,Canada,Clothing,"Racing Socks, L",3,16.18
+SO55280 - 22,2019-10-16,Canada,Bikes,"Road-750 Black, 58",2,647.99
+SO55280 - 23,2019-10-16,CANADA ,Clothing,"Racing Socks, M",3,16.18
+SO55280 - 24,2019-10-16,Canada,Components,"LL Road Frame - Black, 52",3,607.0
+SO55280 - 25,2019-10-16,Canada,Components,"ML Road Frame-W - Yellow, 48",2,713.8
+SO55280 - 26,2019-10-16,Canada,Components,"LL Road Frame - Black, 44",2,404.66
+SO55280 - 27,2019-10-16,Canada,Components,"HL Road Frame - Red, 44",3,2576.7
+SO55280 - 28,2019-10-16,Canada,Components,HL Road Pedal,3,145.78
+SO55280 - 29,2019-10-16,Canada,Clothing,"Short-Sleeve Classic Jersey, S",1,32.39
+SO55280 - 3,2019-10-16,Canada,Bikes,"Road-550-W Yellow, 42",3,2016.88
+SO55280 - 4,2019-10-16,Canada,Bikes,"Road-250 Black, 52",3,4398.03
+SO55280 - 5,2019-10-16,Canada,Bikes,"Road-250 Black, 48",5,7330.05
+SO55280 - 6,2019-10-16,Canada,Components,"HL Road Frame - Black, 44",1,858.9
+SO55280 - 7,2019-10-16,Canada,Components,"HL Road Frame - Red, 62",2,1717.8
+SO55280 - 8,2019-10-16,Canada,Bikes,"Road-350-W Yellow, 42",10,10205.94
+SO55280 - 9,2019-10-16,Canada,Bikes,"Road-750 Black, 52",6,1943.96
+SO55281 - 1,2019-10-16,Southeast,Bikes,"Road-750 Black, 48",1,323.99
+SO55281 - 2,2019-10-16,Southeast,Components,HL Road Pedal,4,194.38
+SO55282 - 1,2019-10-16,Southwest,Bikes,"Touring-1000 Yellow, 50",8,11443.54
+SO55282 - 10,2019-10-16,Southwest,Bikes,"Touring-2000 Blue, 54",9,6560.19
+SO55282 - 11,2019-10-16,Southwest,Accessories,Hitch Rack - 4-Bike,10,720.0
+SO55282 - 12,2019-10-16,Southwest,Accessories,"Sport-100 Helmet, Red",12,238.66
+SO55282 - 13,2019-10-16,Southwest,Components,ML Touring Seat/Saddle,3,70.45
+SO55282 - 14,2019-10-16,Southwest,Components,"HL Touring Frame - Blue, 60",2,1204.69
+SO55282 - 15,2019-10-16,Southwest,Bikes,"Touring-3000 Yellow, 50",6,2672.46
+SO55282 - 16,2019-10-16,Southwest,Bikes,"Touring-1000 Blue, 46",18,22422.18
+SO55282 - 17,2019-10-16,Southwest,Components,"LL Touring Frame - Blue, 54",4,800.21
+SO55282 - 18,2019-10-16,Southwest,Components,"LL Touring Frame - Yellow, 62",6,1200.31
+SO55282 - 19,2019-10-16,Southwest,Accessories,Water Bottle - 30 oz.,7,20.96
+SO55282 - 2,2019-10-16,Southwest,Bikes,"Touring-2000 Blue, 60",4,2915.64
+SO55282 - 20,2019-10-16,Southwest,Bikes,"Touring-3000 Yellow, 54",2,890.82
+SO55282 - 21,2019-10-16,Southwest,Clothing,AWC Logo Cap,4,21.58
+SO55282 - 22,2019-10-16,Southwest,Components,"HL Touring Frame - Yellow, 54",2,1204.69
+SO55282 - 23,2019-10-16,Southwest,Clothing,"Short-Sleeve Classic Jersey, L",6,194.36
+SO55282 - 24,2019-10-16,Southwest,Clothing,"Short-Sleeve Classic Jersey, XL",7,226.76
+SO55282 - 25,2019-10-16,Southwest,Accessories,"Sport-100 Helmet, Blue",10,209.94
+SO55282 - 26,2019-10-16,Southwest,Clothing,"Half-Finger Gloves, S",5,73.47
+SO55282 - 27,2019-10-16,Southwest,Bikes,"Touring-3000 Blue, 54",3,1336.23
+SO55282 - 28,2019-10-16,Southwest,Components,"HL Touring Frame - Yellow, 60",4,2409.38
+SO55282 - 29,2019-10-16,Southwest,Clothing,"Short-Sleeve Classic Jersey, S",4,129.58
+SO55282 - 3,2019-10-16,Southwest,Components,"HL Touring Frame - Blue, 54",4,2409.38
+SO55282 - 30,2019-10-16,Southwest,Components,"HL Touring Frame - Blue, 46",3,1807.04
+SO55282 - 31,2019-10-16,Southwest,Accessories,Patch Kit/8 Patches,6,8.24
+SO55282 - 32,2019-10-16,Southwest,Bikes,"Touring-2000 Blue, 46",4,2915.64
+SO55282 - 33,2019-10-16,Southwest,Components,"LL Touring Frame - Blue, 50",2,400.1
+SO55282 - 34,2019-10-16,Southwest,Accessories,Hydration Pack - 70 oz.,7,230.96
+SO55282 - 35,2019-10-16,Southwest,Components,"HL Touring Frame - Yellow, 50",2,1204.69
+SO55282 - 36,2019-10-16,Southwest,Bikes,"Touring-1000 Yellow, 60",17,21176.5
+SO55282 - 37,2019-10-16,Southwest,Clothing,"Half-Finger Gloves, L",3,44.08
+SO55282 - 38,2019-10-16,Southwest,Components,"LL Touring Frame - Yellow, 50",6,1200.31
+SO55282 - 39,2019-10-16,Southwest,Bikes,"Touring-1000 Yellow, 46",26,27893.62
+SO55282 - 4,2019-10-16,Southwest,Components,HL Touring Handlebars,6,329.65
+SO55282 - 40,2019-10-16,Southwest,Bikes,"Touring-3000 Yellow, 62",6,2672.46
+SO55282 - 41,2019-10-16,Southwest,Accessories,"Sport-100 Helmet, Black",12,238.66
+SO55282 - 42,2019-10-16,Southwest,Clothing,"Classic Vest, M",2,76.2
+SO55282 - 43,2019-10-16,Southwest,Bikes,"Touring-3000 Yellow, 44",4,1781.64
+SO55282 - 44,2019-10-16,Southwest,Clothing,"Half-Finger Gloves, M",10,146.94
+SO55282 - 45,2019-10-16,Southwest,Components,"LL Touring Frame - Yellow, 44",3,600.16
+SO55282 - 46,2019-10-16,Southwest,Components,"HL Touring Frame - Blue, 50",3,1807.04
+SO55282 - 47,2019-10-16,Southwest,Clothing,"Classic Vest, S",28,800.1
+SO55282 - 48,2019-10-16,Southwest,Bikes,"Touring-1000 Blue, 60",15,18685.15
+SO55282 - 49,2019-10-16,Southwest,Clothing,"Long-Sleeve Logo Jersey, L",8,239.95
+SO55282 - 5,2019-10-16,Southwest,Bikes,"Touring-3000 Blue, 50",5,2227.05
+SO55282 - 50,2019-10-16,Southwest,Bikes,"Touring-3000 Blue, 58",3,1336.23
+SO55282 - 51,2019-10-16,Southwest,Accessories,Bike Wash - Dissolver,7,33.39
+SO55282 - 6,2019-10-16,Southwest,Components,HL Touring Seat/Saddle,2,63.17
+SO55282 - 7,2019-10-16,Southwest,Bikes,"Touring-1000 Blue, 50",9,12873.98
+SO55282 - 8,2019-10-16,Southwest,Clothing,"Long-Sleeve Logo Jersey, M",4,119.98
+SO55282 - 9,2019-10-16, southwest,Clothing,"Long-Sleeve Logo Jersey, XL",3,89.98
+SO55283 - 1,2019-10-17,Canada,Bikes,"Mountain-500 Black, 42",2,647.99
+SO55283 - 10,2019-10-17,Canada,Bikes,"Mountain-200 Silver, 38",2,2783.99
+SO55283 - 11,2019-10-17,Canada,Components,"HL Mountain Frame - Silver, 38",3,2456.1
+SO55283 - 12,2019-10-17,Canada,Components,"LL Mountain Frame - Black, 48",2,299.75
+SO55283 - 13,2019-10-17,Canada,Clothing,"Women's Mountain Shorts, S",5,209.97
+SO55283 - 14,2019-10-17,Canada,Components,HL Bottom Bracket,3,218.68
+SO55283 - 15,2019-10-17,Canada,Clothing,"Women's Mountain Shorts, M",2,83.99
+SO55283 - 16,2019-10-17,Canada,Components,LL Crankset,2,210.59
+SO55283 - 17,2019-10-17,Canada,Components,Front Derailleur,11,572.03
+SO55283 - 18,2019-10-17,Canada,Components,ML Mountain Handlebars,3,111.46
+SO55283 - 19,2019-10-17,Canada,Components,Rear Brakes,2,127.8
+SO55283 - 2,2019-10-17,Canada,Bikes,"Mountain-500 Silver, 42",1,338.99
+SO55283 - 20,2019-10-17,Canada,Bikes,"Mountain-200 Silver, 46",1,1391.99
+SO55283 - 21,2019-10-17,Canada,Components,"HL Mountain Frame - Black, 38",2,1619.52
+SO55283 - 22,2019-10-17,Canada,Bikes,"Mountain-200 Black, 46",3,4130.98
+SO55283 - 23,2019-10-17,Canada,Components,ML Mountain Pedal,3,111.76
+SO55283 - 24,2019-10-17,CANADA ,Components,HL Mountain Seat/Saddle,1,31.58
+SO55283 - 25,2019-10-17,Canada,Components,HL Crankset,1,242.99
+SO55283 - 26,2019-10-17,Canada,Components,"HL Mountain Frame - Silver, 46",3,2456.1
+SO55283 - 27,2019-10-17,Canada,Components,"LL Mountain Frame - Silver, 44",2,316.86
+SO55283 - 28,2019-10-17,Canada,Components,LL Bottom Bracket,1,32.39
+SO55283 - 29,2019-10-17,Canada,Clothing,"Women's Mountain Shorts, L",5,209.97
+SO55283 - 3,2019-10-17,Canada,Components,Rear Derailleur,2,145.75
+SO55283 - 30,2019-10-17,Canada,Components,"LL Mountain Frame - Black, 44",2,299.75
+SO55283 - 31,2019-10-17,Canada,Bikes,"Mountain-500 Silver, 52",4,1355.98
+SO55283 - 32,2019-10-17,Canada,Components,"ML Mountain Frame-W - Silver, 40",2,436.91
+SO55283 - 33,2019-10-17,Canada,Components,LL Mountain Seat/Saddle,1,16.27
+SO55283 - 34,2019-10-17,Canada,Bikes,"Mountain-500 Black, 48",2,647.99
+SO55283 - 35,2019-10-17,Canada,Bikes,"Mountain-200 Silver, 42",2,2783.99
+SO55283 - 36,2019-10-17,Canada,Components,"LL Mountain Frame - Black, 42",3,449.62
+SO55283 - 37,2019-10-17,Canada,Bikes,"Mountain-500 Silver, 48",3,1016.98
+SO55283 - 38,2019-10-17,Canada,Components,"LL Mountain Frame - Silver, 42",1,158.43
+SO55283 - 4,2019-10-17,Canada,Components,"LL Mountain Frame - Silver, 52",3,475.29
+SO55283 - 5,2019-10-17,Canada,Components,"ML Mountain Frame-W - Silver, 42",4,873.82
+SO55283 - 6,2019-10-17,Canada,Bikes,"Mountain-500 Silver, 40",4,1355.98
+SO55283 - 7,2019-10-17,Canada,Bikes,"Mountain-200 Black, 42",4,5507.98
+SO55283 - 8,2019-10-17,Canada,Components,"HL Mountain Frame - Silver, 42",2,1637.4
+SO55283 - 9,2019-10-17,Canada,Components,Chain,2,24.29
+SO55284 - 1,2019-10-17,Northwest,Bikes,"Road-350-W Yellow, 42",2,2041.19
+SO55284 - 2,2019-10-17,Northwest,Bikes,"Road-550-W Yellow, 48",2,1344.59
+SO55284 - 3,2019-10-17,Northwest,Accessories,"Sport-100 Helmet, Black",1,20.99
+SO55285 - 1,2019-10-17,Southwest,Bikes,"Road-750 Black, 52",1,323.99
+SO55285 - 2,2019-10-17,Southwest,Components,ML Road Pedal,2,74.51
+SO55286 - 1,2019-10-17,Northwest,Bikes,"Road-750 Black, 52",2,647.99
+SO55286 - 2,2019-10-17,Northwest,Accessories,"Sport-100 Helmet, Black",3,62.98
+SO55286 - 3,2019-10-17,Northwest,Components,ML Road Pedal,3,111.76
+SO55286 - 4,2019-10-17,Northwest,Components,"ML Road Frame-W - Yellow, 44",2,713.8
+SO55286 - 5,2019-10-17,Northwest,Components,HL Road Pedal,2,97.19
+SO55286 - 6,2019-10-17,Northwest,Bikes,"Road-550-W Yellow, 38",3,2016.88
+SO55287 - 1,2019-10-18,Canada,Bikes,"Mountain-400-W Silver, 38",1,461.69
+SO55287 - 10,2019-10-18,Canada,Components,"LL Mountain Frame - Silver, 42",2,316.86
+SO55287 - 11,2019-10-18,Canada,Bikes,"Mountain-200 Silver, 42",4,5567.98
+SO55287 - 12,2019-10-18,Canada,Bikes,"Mountain-500 Silver, 42",3,1016.98
+SO55287 - 13,2019-10-18,Canada,Bikes,"Mountain-500 Black, 42",1,323.99
+SO55287 - 14,2019-10-18,Canada,Bikes,"Mountain-500 Black, 48",4,1295.98
+SO55287 - 15,2019-10-18,Canada,Components,HL Mountain Seat/Saddle,3,94.75
+SO55287 - 16,2019-10-18,Canada,Components,ML Mountain Pedal,1,37.25
+SO55287 - 17,2019-10-18,Canada,Bikes,"Mountain-400-W Silver, 42",5,2308.47
+SO55287 - 18,2019-10-18,Canada,Bikes,"Mountain-200 Black, 46",2,2753.99
+SO55287 - 19,2019-10-18,Canada,Bikes,"Mountain-500 Silver, 40",2,677.99
+SO55287 - 2,2019-10-18,Canada,Components,"LL Mountain Frame - Black, 44",2,299.75
+SO55287 - 20,2019-10-18,Canada,Components,"ML Mountain Frame-W - Silver, 40",1,218.45
+SO55287 - 21,2019-10-18,Canada,Clothing,"Women's Mountain Shorts, S",6,251.96
+SO55287 - 22,2019-10-18,Canada,Components,"ML Mountain Frame-W - Silver, 42",3,655.36
+SO55287 - 23,2019-10-18,Canada,Bikes,"Mountain-200 Silver, 46",7,9743.96
+SO55287 - 24,2019-10-18,Canada,Components,HL Mountain Handlebars,1,72.16
+SO55287 - 25,2019-10-18,Canada,Components,LL Mountain Seat/Saddle,1,16.27
+SO55287 - 26,2019-10-18,Canada,Bikes,"Mountain-500 Black, 52",1,323.99
+SO55287 - 27,2019-10-18,Canada,Bikes,"Mountain-500 Silver, 44",2,677.99
+SO55287 - 28,2019-10-18,Canada,Components,"ML Mountain Frame-W - Silver, 46",1,218.45
+SO55287 - 29,2019-10-18,Canada,Components,LL Mountain Pedal,2,48.59
+SO55287 - 3,2019-10-18,Canada,Bikes,"Mountain-500 Silver, 52",1,338.99
+SO55287 - 30,2019-10-18,Canada,Components,"LL Mountain Frame - Silver, 44",1,158.43
+SO55287 - 31,2019-10-18,Canada,Components,ML Mountain Handlebars,1,37.15
+SO55287 - 32,2019-10-18,Canada,Components,"LL Mountain Frame - Black, 48",1,149.87
+SO55287 - 4,2019-10-18,Canada,Bikes,"Mountain-200 Silver, 38",5,6959.97
+SO55287 - 5,2019-10-18,Canada,Bikes,"Mountain-200 Black, 38",2,2753.99
+SO55287 - 6,2019-10-18,Canada,Clothing,"Women's Mountain Shorts, L",13,517.17
+SO55287 - 7,2019-10-18,Canada,Bikes,"Mountain-500 Black, 44",1,323.99
+SO55287 - 8,2019-10-18,Canada,Bikes,"Mountain-500 Black, 40",3,971.98
+SO55287 - 9,2019-10-18,Canada,Bikes,"Mountain-500 Silver, 48",3,1016.98
+SO55288 - 1,2019-10-18,United Kingdom,Bikes,"Road-350-W Yellow, 40",1,1020.59
+SO55288 - 2,2019-10-18,United Kingdom,Bikes,"Road-550-W Yellow, 48",1,672.29
+SO55288 - 3,2019-10-18,United Kingdom,Components,ML Road Pedal,1,37.25
+SO55288 - 4,2019-10-18,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, L",2,64.79
+SO55288 - 5,2019-10-18,UNITED KINGDOM ,Bikes,"Road-750 Black, 48",1,323.99
+SO55288 - 6,2019-10-18,United Kingdom,Components,HL Road Pedal,2,97.19
+SO55288 - 7,2019-10-18,United Kingdom,Bikes,"Road-350-W Yellow, 48",3,3061.78
+SO55289 - 1,2019-10-18,Northwest,Components,"LL Mountain Frame - Silver, 44",1,158.43
+SO55290 - 1,2019-10-19,Southwest,Clothing,"Racing Socks, L",7,37.76
+SO55290 - 2,2019-10-19,Southwest,Clothing,"Racing Socks, M",7,37.76
+SO55291 - 1,2019-10-19,Northwest,Bikes,"Touring-3000 Blue, 54",4,1781.64
+SO55291 - 10,2019-10-19,Northwest,Components,"LL Touring Frame - Yellow, 44",2,400.1
+SO55291 - 11,2019-10-19,Northwest,Components,"LL Touring Frame - Blue, 54",1,200.05
+SO55291 - 12,2019-10-19,Northwest,Components,"HL Touring Frame - Blue, 50",2,1204.69
+SO55291 - 13,2019-10-19,Northwest,Components,"HL Touring Frame - Blue, 46",1,602.35
+SO55291 - 14,2019-10-19,Northwest,Bikes,"Touring-1000 Yellow, 60",13,17616.37
+SO55291 - 15,2019-10-19,Northwest,Bikes,"Touring-3000 Blue, 58",1,445.41
+SO55291 - 16,2019-10-19,Northwest,Components,"HL Touring Frame - Blue, 54",2,1204.69
+SO55291 - 17,2019-10-19,Northwest,Bikes,"Touring-3000 Yellow, 44",6,2672.46
+SO55291 - 18,2019-10-19,Northwest,Bikes,"Touring-1000 Blue, 50",2,2860.88
+SO55291 - 2,2019-10-19,Northwest,Components,"HL Touring Frame - Blue, 60",1,602.35
+SO55291 - 3,2019-10-19,Northwest,Bikes,"Touring-2000 Blue, 60",2,1457.82
+SO55291 - 4,2019-10-19,Northwest,Bikes,"Touring-1000 Yellow, 50",1,1430.44
+SO55291 - 5,2019-10-19,Northwest,Components,HL Touring Handlebars,1,54.94
+SO55291 - 6,2019-10-19,Northwest,Components,"HL Touring Frame - Yellow, 60",6,3614.08
+SO55291 - 7,2019-10-19,Northwest,Bikes,"Touring-3000 Yellow, 50",2,890.82
+SO55291 - 8,2019-10-19,Northwest,Components,HL Touring Seat/Saddle,1,31.58
+SO55291 - 9,2019-10-19,Northwest,Components,ML Touring Seat/Saddle,2,46.97
+SO55292 - 1,2019-10-19,Southeast,Components,LL Road Pedal,1,24.29
+SO55293 - 1,2019-10-19,Germany,Bikes,"Touring-3000 Blue, 50",2,890.82
+SO55293 - 10,2019-10-19,Germany,Bikes,"Touring-1000 Yellow, 46",2,2860.88
+SO55293 - 11,2019-10-19,Germany,Accessories,Water Bottle - 30 oz.,3,8.98
+SO55293 - 2,2019-10-19,Germany,Bikes,"Touring-2000 Blue, 60",1,728.91
+SO55293 - 3,2019-10-19,Germany,Bikes,"Touring-1000 Yellow, 60",1,1430.44
+SO55293 - 4,2019-10-19,Germany,Bikes,"Touring-3000 Blue, 54",1,445.41
+SO55293 - 5,2019-10-19,Germany,Components,Chain,1,12.14
+SO55293 - 6,2019-10-19,Germany,Bikes,"Touring-1000 Blue, 60",1,1430.44
+SO55293 - 7,2019-10-19,Germany,Components,Front Derailleur,1,54.89
+SO55293 - 8,2019-10-19,Germany,Bikes,"Touring-3000 Yellow, 62",3,1336.23
+SO55293 - 9,2019-10-19,Germany,Accessories,Bike Wash - Dissolver,2,9.54
+SO55294 - 1,2019-10-20,Central,Clothing,"Half-Finger Gloves, L",8,117.55
+SO55294 - 10,2019-10-20,Central,Bikes,"Road-250 Black, 44",1,1466.01
+SO55294 - 11,2019-10-20,Central,Components,"ML Road Frame-W - Yellow, 48",4,1427.59
+SO55294 - 12,2019-10-20,Central,Clothing,"Short-Sleeve Classic Jersey, XL",9,291.55
+SO55294 - 13,2019-10-20,Central,Clothing,"Long-Sleeve Logo Jersey, XL",8,239.95
+SO55294 - 14,2019-10-20,Central,Clothing,"Half-Finger Gloves, S",3,44.08
+SO55294 - 15,2019-10-20,Central,Accessories,Hydration Pack - 70 oz.,9,296.95
+SO55294 - 16,2019-10-20,Central,Bikes,"Road-550-W Yellow, 48",4,2689.18
+SO55294 - 17,2019-10-20,Central,Bikes,"Road-350-W Yellow, 42",5,5102.97
+SO55294 - 18,2019-10-20,Central,Clothing,AWC Logo Cap,10,53.94
+SO55294 - 19,2019-10-20,Central,Accessories,"Sport-100 Helmet, Blue",10,209.94
+SO55294 - 2,2019-10-20,Central,Bikes,"Road-250 Black, 52",1,1466.01
+SO55294 - 20,2019-10-20,Central,Components,HL Road Handlebars,1,72.16
+SO55294 - 21,2019-10-20,Central,Accessories,Water Bottle - 30 oz.,8,23.95
+SO55294 - 22,2019-10-20,Central,Bikes,"Road-750 Black, 52",4,1295.98
+SO55294 - 23,2019-10-20,Central,Clothing,"Short-Sleeve Classic Jersey, S",12,368.26
+SO55294 - 24,2019-10-20,Central,Components,ML Road Pedal,1,37.25
+SO55294 - 25,2019-10-20,Central,Accessories,Hitch Rack - 4-Bike,12,818.5
+SO55294 - 26,2019-10-20,Central,Components,"ML Road Frame-W - Yellow, 38",2,713.8
+SO55294 - 27,2019-10-20,Central,Components,"ML Road Frame-W - Yellow, 40",2,713.8
+SO55294 - 28,2019-10-20,Central,Accessories,Patch Kit/8 Patches,8,10.99
+SO55294 - 29,2019-10-20,Central,Bikes,"Road-550-W Yellow, 42",2,1344.59
+SO55294 - 3,2019-10-20,Central,Components,"LL Road Frame - Black, 44",1,202.33
+SO55294 - 30,2019-10-20,Central,Bikes,"Road-550-W Yellow, 38",3,2016.88
+SO55294 - 31,2019-10-20,Central,Clothing,"Long-Sleeve Logo Jersey, L",10,299.94
+SO55294 - 32,2019-10-20,Central,Accessories,Bike Wash - Dissolver,4,19.08
+SO55294 - 33,2019-10-20,Central,Accessories,"Sport-100 Helmet, Black",13,258.55
+SO55294 - 34,2019-10-20,Central,Clothing,"Classic Vest, M",4,152.4
+SO55294 - 35,2019-10-20,Central,Bikes,"Road-250 Black, 48",1,1466.01
+SO55294 - 36,2019-10-20,Central,Components,HL Road Pedal,1,48.59
+SO55294 - 37,2019-10-20,Central,Clothing,"Half-Finger Gloves, M",13,180.96
+SO55294 - 38,2019-10-20,Central,Bikes,"Road-350-W Yellow, 48",7,7144.16
+SO55294 - 39,2019-10-20,Central,Bikes,"Road-550-W Yellow, 40",1,672.29
+SO55294 - 4,2019-10-20,Central,Clothing,"Short-Sleeve Classic Jersey, L",14,429.63
+SO55294 - 40,2019-10-20,Central,Accessories,"Sport-100 Helmet, Red",8,167.95
+SO55294 - 41,2019-10-20,Central,Clothing,"Classic Vest, S",14,505.31
+SO55294 - 5,2019-10-20,Central,Clothing,"Racing Socks, L",2,10.79
+SO55294 - 6,2019-10-20,Central,Clothing,"Long-Sleeve Logo Jersey, M",5,149.97
+SO55294 - 7,2019-10-20,Central,Components,"HL Road Frame - Black, 44",1,858.9
+SO55294 - 8,2019-10-20,Central,Bikes,"Road-750 Black, 58",1,323.99
+SO55294 - 9,2019-10-20,Central,Components,"LL Road Frame - Black, 58",2,404.66
+SO55295 - 1,2019-10-20,Northwest,Components,LL Road Pedal,7,170.06
+SO55295 - 10,2019-10-20,Northwest,Clothing,"Racing Socks, M",7,37.76
+SO55295 - 11,2019-10-20,Northwest,Clothing,"Racing Socks, L",13,66.43
+SO55295 - 12,2019-10-20,Northwest,Bikes,"Road-750 Black, 52",1,323.99
+SO55295 - 2,2019-10-20,Northwest,Bikes,"Road-750 Black, 48",3,971.98
+SO55295 - 3,2019-10-20,Northwest,Components,ML Road Pedal,5,186.27
+SO55295 - 4,2019-10-20,Northwest,Bikes,"Road-350-W Yellow, 48",3,3061.78
+SO55295 - 5,2019-10-20,Northwest,Components,HL Road Pedal,4,194.38
+SO55295 - 6,2019-10-20,Northwest,Clothing,"Short-Sleeve Classic Jersey, L",8,259.15
+SO55295 - 7,2019-10-20,Northwest,Bikes,"Road-350-W Yellow, 40",4,4082.38
+SO55295 - 8,2019-10-20,Northwest,Accessories,Water Bottle - 30 oz.,3,8.98
+SO55295 - 9,2019-10-20,Northwest,Accessories,Bike Wash - Dissolver,3,14.31
+SO55296 - 1,2019-10-20,Southwest,Bikes,"Touring-1000 Blue, 54",1,1430.44
+SO55296 - 2,2019-10-20,Southwest,Components,"HL Touring Frame - Yellow, 54",1,602.35
+SO55296 - 3,2019-10-20,Southwest,Components,Rear Derailleur,2,145.75
+SO55297 - 1,2019-10-20,Canada,Bikes,"Mountain-500 Silver, 42",2,677.99
+SO55297 - 10,2019-10-20,Canada,Accessories,Patch Kit/8 Patches,4,5.5
+SO55297 - 11,2019-10-20,Canada,Clothing,"Women's Mountain Shorts, S",12,477.39
+SO55297 - 12,2019-10-20,Canada,Clothing,"Long-Sleeve Logo Jersey, XL",3,89.98
+SO55297 - 13,2019-10-20,Canada,Components,"ML Mountain Frame-W - Silver, 40",6,1310.72
+SO55297 - 14,2019-10-20,Canada,Accessories,Bike Wash - Dissolver,5,23.85
+SO55297 - 15,2019-10-20,Canada,Accessories,"Sport-100 Helmet, Black",5,104.97
+SO55297 - 16,2019-10-20,Canada,Bikes,"Mountain-500 Black, 48",3,971.98
+SO55297 - 17,2019-10-20,Canada,Components,ML Mountain Seat/Saddle,11,244.72
+SO55297 - 18,2019-10-20,Canada,Bikes,"Mountain-200 Silver, 38",7,9743.96
+SO55297 - 19,2019-10-20,Canada,Clothing,"Classic Vest, S",12,433.12
+SO55297 - 2,2019-10-20,Canada,Components,Front Brakes,7,447.3
+SO55297 - 20,2019-10-20,Canada,Components,"LL Mountain Frame - Silver, 42",2,316.86
+SO55297 - 21,2019-10-20,Canada,Bikes,"Mountain-400-W Silver, 40",2,923.39
+SO55297 - 22,2019-10-20,Canada,Bikes,"Mountain-200 Black, 38",8,11015.95
+SO55297 - 23,2019-10-20,Canada,Components,"HL Mountain Frame - Black, 38",2,1619.52
+SO55297 - 24,2019-10-20,Canada,Clothing,AWC Logo Cap,8,43.15
+SO55297 - 25,2019-10-20,Canada,Clothing,"Half-Finger Gloves, S",2,29.39
+SO55297 - 26,2019-10-20,Canada,Bikes,"Mountain-500 Silver, 48",4,1355.98
+SO55297 - 27,2019-10-20,Canada,Components,LL Bottom Bracket,6,194.36
+SO55297 - 28,2019-10-20,Canada,Components,"LL Mountain Frame - Silver, 40",1,158.43
+SO55297 - 29,2019-10-20,Canada,Bikes,"Mountain-200 Silver, 46",6,8351.96
+SO55297 - 3,2019-10-20,Canada,Clothing,"Half-Finger Gloves, L",5,73.47
+SO55297 - 30,2019-10-20,Canada,Components,"LL Mountain Frame - Black, 48",4,599.5
+SO55297 - 31,2019-10-20,Canada,Components,Rear Brakes,2,127.8
+SO55297 - 32,2019-10-20,Canada,Components,LL Mountain Pedal,2,48.59
+SO55297 - 33,2019-10-20,Canada,Components,"LL Mountain Frame - Silver, 52",4,633.72
+SO55297 - 34,2019-10-20,Canada,Bikes,"Mountain-500 Silver, 40",1,338.99
+SO55297 - 35,2019-10-20,Canada,Clothing,"Half-Finger Gloves, M",8,117.55
+SO55297 - 36,2019-10-20,Canada,Components,LL Crankset,4,421.18
+SO55297 - 37,2019-10-20,Canada,Components,HL Mountain Seat/Saddle,3,94.75
+SO55297 - 38,2019-10-20,Canada,Bikes,"Mountain-200 Black, 46",5,6884.97
+SO55297 - 39,2019-10-20,Canada,Components,"HL Mountain Frame - Silver, 46",1,818.7
+SO55297 - 4,2019-10-20,Canada,Components,ML Mountain Pedal,2,74.51
+SO55297 - 40,2019-10-20,Canada,Clothing,"Women's Mountain Shorts, M",6,251.96
+SO55297 - 41,2019-10-20,Canada,Components,"ML Mountain Frame-W - Silver, 42",5,1092.27
+SO55297 - 42,2019-10-20,Canada,Clothing,"Classic Vest, M",13,469.21
+SO55297 - 43,2019-10-20,Canada,Accessories,Hydration Pack - 70 oz.,10,329.94
+SO55297 - 44,2019-10-20,Canada,Components,Chain,6,72.86
+SO55297 - 45,2019-10-20,Canada,Clothing,"Women's Mountain Shorts, L",14,556.95
+SO55297 - 46,2019-10-20,Canada,Components,"LL Mountain Frame - Silver, 44",3,475.29
+SO55297 - 47,2019-10-20,Canada,Accessories,Water Bottle - 30 oz.,4,11.98
+SO55297 - 48,2019-10-20,Canada,Bikes,"Mountain-500 Silver, 52",1,338.99
+SO55297 - 49,2019-10-20,Canada,Components,HL Bottom Bracket,7,510.26
+SO55297 - 5,2019-10-20,Canada,Components,"HL Mountain Frame - Black, 42",3,2429.28
+SO55297 - 50,2019-10-20,Canada,Components,HL Mountain Pedal,5,242.97
+SO55297 - 51,2019-10-20,Canada,Components,"LL Mountain Frame - Black, 44",2,299.75
+SO55297 - 52,2019-10-20,Canada,Clothing,"Long-Sleeve Logo Jersey, M",8,239.95
+SO55297 - 53,2019-10-20,Canada,Components,HL Crankset,3,728.98
+SO55297 - 54,2019-10-20,Canada,Components,"LL Mountain Frame - Black, 42",2,299.75
+SO55297 - 55,2019-10-20,Canada,Clothing,"Short-Sleeve Classic Jersey, L",2,64.79
+SO55297 - 56,2019-10-20,Canada,Components,LL Mountain Seat/Saddle,4,65.09
+SO55297 - 57,2019-10-20,Canada,Components,Front Derailleur,8,439.15
+SO55297 - 58,2019-10-20,Canada,Bikes,"Mountain-500 Black, 42",2,647.99
+SO55297 - 59,2019-10-20,Canada,Accessories,"Sport-100 Helmet, Red",5,104.97
+SO55297 - 6,2019-10-20,Canada,Bikes,"Mountain-200 Silver, 42",4,5567.98
+SO55297 - 60,2019-10-20, canada,Components,LL Mountain Handlebars,5,133.62
+SO55297 - 61,2019-10-20,Canada,Components,ML Mountain Handlebars,5,185.76
+SO55297 - 62,2019-10-20,Canada,Accessories,Hitch Rack - 4-Bike,4,288.0
+SO55297 - 63,2019-10-20,Canada,Accessories,"Sport-100 Helmet, Blue",13,258.55
+SO55297 - 64,2019-10-20,Canada,Clothing,"Long-Sleeve Logo Jersey, L",8,239.95
+SO55297 - 65,2019-10-20,Canada,Components,Rear Derailleur,2,145.75
+SO55297 - 66,2019-10-20,Canada,Clothing,"Short-Sleeve Classic Jersey, XL",14,429.63
+SO55297 - 7,2019-10-20,Canada,Clothing,"Short-Sleeve Classic Jersey, S",5,161.97
+SO55297 - 8,2019-10-20,Canada,Bikes,"Mountain-200 Black, 42",6,8261.96
+SO55297 - 9,2019-10-20,Canada,Components,"HL Mountain Frame - Silver, 38",4,3274.8
+SO55298 - 1,2019-10-20,Southwest,Components,HL Touring Handlebars,1,54.94
+SO55298 - 2,2019-10-20,Southwest,Components,"LL Touring Frame - Blue, 54",5,1000.26
+SO55298 - 3,2019-10-20,Southwest,Bikes,"Touring-3000 Blue, 50",2,890.82
+SO55299 - 1,2019-10-21,Northwest,Bikes,"Touring-1000 Yellow, 50",2,2860.88
+SO55299 - 10,2019-10-21,NORTHWEST ,Bikes,"Touring-1000 Blue, 54",1,1430.44
+SO55299 - 11,2019-10-21,Northwest,Components,Rear Derailleur,3,218.63
+SO55299 - 12,2019-10-21,Northwest,Bikes,"Touring-3000 Yellow, 54",4,1781.64
+SO55299 - 13,2019-10-21,Northwest,Bikes,"Touring-3000 Yellow, 50",3,1336.23
+SO55299 - 14,2019-10-21,Northwest,Components,Chain,4,48.58
+SO55299 - 15,2019-10-21,Northwest,Accessories,Hitch Rack - 4-Bike,1,72.0
+SO55299 - 16,2019-10-21,Northwest,Components,HL Touring Seat/Saddle,3,94.75
+SO55299 - 17,2019-10-21,Northwest,Bikes,"Touring-1000 Yellow, 46",2,2860.88
+SO55299 - 18,2019-10-21,Northwest,Components,LL Bottom Bracket,3,97.18
+SO55299 - 19,2019-10-21,Northwest,Bikes,"Touring-1000 Blue, 46",3,4291.33
+SO55299 - 2,2019-10-21,Northwest,Bikes,"Touring-1000 Blue, 50",3,4291.33
+SO55299 - 20,2019-10-21,Northwest,Components,Rear Brakes,1,63.9
+SO55299 - 21,2019-10-21,Northwest,Bikes,"Touring-2000 Blue, 54",4,2915.64
+SO55299 - 22,2019-10-21,Northwest,Bikes,"Touring-3000 Blue, 54",2,890.82
+SO55299 - 23,2019-10-21,Northwest,Bikes,"Touring-1000 Yellow, 54",3,4291.33
+SO55299 - 24,2019-10-21,Northwest,Components,Touring Pedal,3,145.78
+SO55299 - 25,2019-10-21,Northwest,Bikes,"Touring-2000 Blue, 60",1,728.91
+SO55299 - 26,2019-10-21,Northwest,Bikes,"Touring-1000 Yellow, 60",6,8582.65
+SO55299 - 27,2019-10-21,Northwest,Components,Front Brakes,1,63.9
+SO55299 - 28,2019-10-21,Northwest,Bikes,"Touring-3000 Yellow, 62",1,445.41
+SO55299 - 29,2019-10-21,Northwest,Bikes,"Touring-3000 Blue, 62",1,445.41
+SO55299 - 3,2019-10-21,Northwest,Bikes,"Touring-1000 Blue, 60",1,1430.44
+SO55299 - 30,2019-10-21,Northwest,Components,HL Crankset,5,1214.97
+SO55299 - 31,2019-10-21,Northwest,Components,HL Touring Handlebars,3,164.83
+SO55299 - 32,2019-10-21,Northwest,Components,Front Derailleur,3,164.68
+SO55299 - 33,2019-10-21,Northwest,Bikes,"Touring-2000 Blue, 50",6,4373.46
+SO55299 - 34,2019-10-21,Northwest,Bikes,"Touring-3000 Yellow, 44",2,890.82
+SO55299 - 35,2019-10-21,Northwest,Bikes,"Touring-3000 Blue, 44",3,1336.23
+SO55299 - 36,2019-10-21,Northwest,Bikes,"Touring-3000 Blue, 58",2,890.82
+SO55299 - 4,2019-10-21,Northwest,Components,HL Bottom Bracket,2,145.79
+SO55299 - 5,2019-10-21,Northwest,Components,LL Crankset,5,526.47
+SO55299 - 6,2019-10-21,Northwest,Bikes,"Touring-3000 Yellow, 58",4,1781.64
+SO55299 - 7,2019-10-21,Northwest,Clothing,"Half-Finger Gloves, S",4,58.78
+SO55299 - 8,2019-10-21,Northwest,Bikes,"Touring-3000 Blue, 50",3,1336.23
+SO55299 - 9,2019-10-21,Northwest,Bikes,"Touring-2000 Blue, 46",3,2186.73
+SO55300 - 1,2019-10-22,Australia,Bikes,"Touring-3000 Yellow, 44",1,445.41
+SO55300 - 10,2019-10-22,Australia,Bikes,"Touring-3000 Blue, 54",2,890.82
+SO55300 - 11,2019-10-22,Australia,Components,Rear Brakes,3,191.7
+SO55300 - 12,2019-10-22,Australia,Components,Front Derailleur,3,164.68
+SO55300 - 13,2019-10-22,Australia,Bikes,"Touring-3000 Blue, 44",1,445.41
+SO55300 - 14,2019-10-22,Australia,Bikes,"Touring-3000 Blue, 58",1,445.41
+SO55300 - 15,2019-10-22,Australia,Bikes,"Touring-3000 Yellow, 58",1,445.41
+SO55300 - 16,2019-10-22,Australia,Components,LL Crankset,2,210.59
+SO55300 - 17,2019-10-22,Australia,Bikes,"Touring-3000 Blue, 62",1,445.41
+SO55300 - 18,2019-10-22,Australia,Components,"HL Touring Frame - Blue, 54",1,602.35
+SO55300 - 19,2019-10-22,Australia,Bikes,"Touring-3000 Yellow, 50",1,445.41
+SO55300 - 2,2019-10-22,Australia,Components,"HL Touring Frame - Yellow, 54",1,602.35
+SO55300 - 20,2019-10-22,Australia,Components,Front Brakes,3,191.7
+SO55300 - 21,2019-10-22,Australia,Bikes,"Touring-3000 Blue, 50",1,445.41
+SO55300 - 22,2019-10-22,Australia,Bikes,"Touring-2000 Blue, 60",1,728.91
+SO55300 - 23,2019-10-22, australia,Bikes,"Touring-1000 Blue, 54",3,4291.33
+SO55300 - 24,2019-10-22,Australia,Components,Rear Derailleur,1,72.88
+SO55300 - 25,2019-10-22, australia,Bikes,"Touring-3000 Yellow, 54",1,445.41
+SO55300 - 26,2019-10-22,Australia,Bikes,"Touring-1000 Blue, 50",3,4291.33
+SO55300 - 27,2019-10-22,Australia,Bikes,"Touring-1000 Blue, 60",1,1430.44
+SO55300 - 28,2019-10-22,Australia,Bikes,"Touring-2000 Blue, 50",1,728.91
+SO55300 - 3,2019-10-22,Australia,,"Touring-2000 Blue, 54",3,2186.73
+SO55300 - 4,2019-10-22,Australia,Bikes,"Touring-1000 Yellow, 50",3,4291.33
+SO55300 - 5,2019-10-22,Australia,Bikes,"Touring-1000 Yellow, 60",1,1430.44
+SO55300 - 6,2019-10-22,Australia,Components,HL Bottom Bracket,1,72.89
+SO55300 - 7,2019-10-22,Australia,Components,HL Touring Seat/Saddle,1,31.58
+SO55300 - 8,2019-10-22,Australia,Bikes,"Touring-2000 Blue, 46",2,1457.82
+SO55300 - 9,2019-10-22,Australia,Components,HL Touring Handlebars,1,54.94
+SO55301 - 1,2019-10-22,Northeast,Clothing,"Women's Mountain Shorts, S",8,335.95
+SO55301 - 10,2019-10-22,Northeast,Components,HL Crankset,4,971.98
+SO55301 - 11,2019-10-22,Northeast,Components,HL Mountain Pedal,4,194.38
+SO55301 - 12,2019-10-22,Northeast,Bikes,"Mountain-500 Silver, 42",3,1016.98
+SO55301 - 13,2019-10-22,Northeast,Components,Rear Brakes,1,63.9
+SO55301 - 14,2019-10-22,Northeast,Components,"HL Mountain Frame - Silver, 38",3,2456.1
+SO55301 - 15,2019-10-22,Northeast,Components,"LL Mountain Frame - Black, 44",2,299.75
+SO55301 - 16,2019-10-22,Northeast,Accessories,Hitch Rack - 4-Bike,6,432.0
+SO55301 - 17,2019-10-22,Northeast,Bikes,"Mountain-500 Silver, 52",2,677.99
+SO55301 - 18,2019-10-22,Northeast,Clothing,"Long-Sleeve Logo Jersey, L",6,179.96
+SO55301 - 19,2019-10-22,Northeast,Accessories,Patch Kit/8 Patches,7,9.62
+SO55301 - 2,2019-10-22,Northeast,Components,LL Crankset,1,105.29
+SO55301 - 20,2019-10-22,Northeast,Clothing,"Classic Vest, S",18,597.22
+SO55301 - 21,2019-10-22,Northeast,Components,ML Mountain Handlebars,2,74.3
+SO55301 - 22,2019-10-22, northeast,Clothing,"Classic Vest, M",9,342.9
+SO55301 - 23,2019-10-22,Northeast,Bikes,"Mountain-500 Silver, 40",2,677.99
+SO55301 - 24,2019-10-22,Northeast,Components,LL Mountain Handlebars,2,53.45
+SO55301 - 25,2019-10-22,Northeast,Clothing,"Women's Mountain Shorts, M",2,83.99
+SO55301 - 26,2019-10-22,Northeast,Clothing,"Long-Sleeve Logo Jersey, XL",4,119.98
+SO55301 - 27,2019-10-22,Northeast,Clothing,"Women's Mountain Shorts, L",3,125.98
+SO55301 - 28,2019-10-22,Northeast,Components,"LL Mountain Frame - Black, 42",2,299.75
+SO55301 - 29,2019-10-22,Northeast,Clothing,"Half-Finger Gloves, M",9,132.25
+SO55301 - 3,2019-10-22,Northeast,Components,Front Brakes,1,63.9
+SO55301 - 30,2019-10-22,Northeast,Accessories,Bike Wash - Dissolver,6,28.62
+SO55301 - 31,2019-10-22,Northeast,Components,"HL Mountain Frame - Silver, 46",2,1637.4
+SO55301 - 32,2019-10-22, northeast,Clothing,AWC Logo Cap,11,56.21
+SO55301 - 33,2019-10-22,Northeast,Bikes,"Mountain-500 Black, 42",1,323.99
+SO55301 - 34,2019-10-22,Northeast,Components,LL Mountain Pedal,1,24.29
+SO55301 - 35,2019-10-22,Northeast,Components,LL Bottom Bracket,2,64.79
+SO55301 - 36,2019-10-22,Northeast,Clothing,"Short-Sleeve Classic Jersey, L",12,368.26
+SO55301 - 37,2019-10-22,Northeast,Clothing,"Half-Finger Gloves, S",5,73.47
+SO55301 - 38,2019-10-22,Northeast,Bikes,"Mountain-200 Silver, 42",3,4175.98
+SO55301 - 39,2019-10-22,Northeast,Components,"HL Mountain Frame - Black, 38",2,1619.52
+SO55301 - 4,2019-10-22,Northeast,Bikes,"Mountain-400-W Silver, 40",2,923.39
+SO55301 - 40,2019-10-22,Northeast,Clothing,"Half-Finger Gloves, L",4,58.78
+SO55301 - 41,2019-10-22,Northeast,Components,"LL Mountain Frame - Silver, 52",3,475.29
+SO55301 - 42,2019-10-22,Northeast,Bikes,"Mountain-200 Black, 42",6,8261.96
+SO55301 - 43,2019-10-22,Northeast,Components,ML Mountain Seat/Saddle,4,93.94
+SO55301 - 44,2019-10-22,Northeast,Components,"LL Mountain Frame - Silver, 40",2,316.86
+SO55301 - 45,2019-10-22,Northeast,Accessories,"Sport-100 Helmet, Blue",4,83.98
+SO55301 - 46,2019-10-22,Northeast,Clothing,"Short-Sleeve Classic Jersey, XL",19,535.99
+SO55301 - 47,2019-10-22,Northeast,Components,HL Bottom Bracket,1,72.89
+SO55301 - 48,2019-10-22,Northeast,Bikes,"Mountain-200 Silver, 46",1,1391.99
+SO55301 - 49,2019-10-22,Northeast,Bikes,"Mountain-200 Black, 38",3,4130.98
+SO55301 - 5,2019-10-22,Northeast,Bikes,"Mountain-200 Silver, 38",6,8351.96
+SO55301 - 50,2019-10-22,Northeast,Clothing,"Short-Sleeve Classic Jersey, S",2,64.79
+SO55301 - 51,2019-10-22,Northeast,Components,"ML Mountain Frame-W - Silver, 40",4,873.82
+SO55301 - 52,2019-10-22,Northeast,Components,Rear Derailleur,4,291.5
+SO55301 - 53,2019-10-22,Northeast,Accessories,"Sport-100 Helmet, Red",4,83.98
+SO55301 - 54,2019-10-22,Northeast,Accessories,"Sport-100 Helmet, Black",9,188.95
+SO55301 - 55,2019-10-22,Northeast,Bikes,"Mountain-200 Black, 46",1,1376.99
+SO55301 - 56,2019-10-22,Northeast,Accessories,Water Bottle - 30 oz.,9,26.95
+SO55301 - 57,2019-10-22,Northeast,Components,Chain,4,48.58
+SO55301 - 6,2019-10-22,Northeast,Components,"ML Mountain Frame-W - Silver, 42",1,218.45
+SO55301 - 7,2019-10-22,Northeast,Accessories,Hydration Pack - 70 oz.,3,98.98
+SO55301 - 8,2019-10-22,Northeast,Clothing,"Long-Sleeve Logo Jersey, M",4,119.98
+SO55301 - 9,2019-10-22,Northeast,Components,"LL Mountain Frame - Silver, 42",4,633.72
+SO55302 - 1,2019-10-22,Central,Clothing,"Short-Sleeve Classic Jersey, L",2,64.79
+SO55302 - 10,2019-10-22,Central,Accessories,Bike Wash - Dissolver,1,4.77
+SO55302 - 11,2019-10-22,Central,Clothing,"Racing Socks, M",4,21.58
+SO55302 - 12,2019-10-22,Central,Bikes,"Road-550-W Yellow, 48",2,1344.59
+SO55302 - 13,2019-10-22,Central,Clothing,"Long-Sleeve Logo Jersey, L",4,119.98
+SO55302 - 14,2019-10-22,Central,Clothing,AWC Logo Cap,4,21.58
+SO55302 - 2,2019-10-22,Central,Components,ML Road Pedal,1,37.25
+SO55302 - 3,2019-10-22,Central,Bikes,"Road-350-W Yellow, 40",5,5102.97
+SO55302 - 4,2019-10-22,Central,Components,HL Road Pedal,1,48.59
+SO55302 - 5,2019-10-22,Central,Bikes,"Road-750 Black, 52",1,323.99
+SO55302 - 6,2019-10-22,Central,Bikes,"Road-350-W Yellow, 48",3,3061.78
+SO55302 - 7,2019-10-22,Central,Components,LL Road Pedal,3,72.88
+SO55302 - 8,2019-10-22,Central,Accessories,Water Bottle - 30 oz.,4,11.98
+SO55302 - 9,2019-10-22,Central,Bikes,"Road-750 Black, 48",4,1295.98
+SO55303 - 1,2019-10-22,Southwest,Components,LL Road Pedal,2,48.59
+SO55303 - 10,2019-10-22,Southwest,Bikes,"Road-250 Black, 48",4,5864.04
+SO55303 - 11,2019-10-22,Southwest,Components,"HL Road Frame - Red, 62",2,1717.8
+SO55303 - 12,2019-10-22,Southwest,Components,HL Road Pedal,1,48.59
+SO55303 - 13,2019-10-22,Southwest,Components,"HL Road Frame - Red, 44",1,858.9
+SO55303 - 14,2019-10-22,Southwest,Bikes,"Road-350-W Yellow, 48",6,6123.56
+SO55303 - 15,2019-10-22,Southwest,Components,"LL Road Frame - Black, 52",3,607.0
+SO55303 - 16,2019-10-22,Southwest,Components,"ML Road Frame-W - Yellow, 48",4,1427.59
+SO55303 - 17,2019-10-22,Southwest,Bikes,"Road-550-W Yellow, 42",2,1344.59
+SO55303 - 18,2019-10-22,Southwest,Clothing,"Racing Socks, M",3,16.18
+SO55303 - 19,2019-10-22,Southwest,Components,"ML Road Frame-W - Yellow, 38",1,356.9
+SO55303 - 2,2019-10-22,Southwest,Components,ML Road Pedal,1,37.25
+SO55303 - 20,2019-10-22,Southwest,Bikes,"Road-350-W Yellow, 40",14,13535.8
+SO55303 - 21,2019-10-22,Southwest,Bikes,"Road-350-W Yellow, 42",6,6123.56
+SO55303 - 22,2019-10-22,Southwest,Bikes,"Road-250 Black, 44",4,5864.04
+SO55303 - 23,2019-10-22,Southwest,Bikes,"Road-750 Black, 48",10,3239.94
+SO55303 - 24,2019-10-22,Southwest,Components,"ML Road Frame-W - Yellow, 44",8,2855.18
+SO55303 - 25,2019-10-22,Southwest,Bikes,"Road-550-W Yellow, 48",5,3361.47
+SO55303 - 3,2019-10-22,Southwest,Bikes,"Road-750 Black, 52",7,2267.96
+SO55303 - 4,2019-10-22,Southwest,Bikes,"Road-550-W Yellow, 38",4,2689.18
+SO55303 - 5,2019-10-22,Southwest,Components,"LL Road Frame - Black, 58",3,607.0
+SO55303 - 6,2019-10-22,Southwest,Components,HL Road Handlebars,1,72.16
+SO55303 - 7,2019-10-22,Southwest,Bikes,"Road-550-W Yellow, 40",4,2689.18
+SO55303 - 8,2019-10-22,Southwest,Bikes,"Road-750 Black, 58",3,971.98
+SO55303 - 9,2019-10-22,Southwest,Clothing,"Racing Socks, L",3,16.18
+SO55304 - 1,2019-10-22,Southeast,Bikes,"Road-550-W Yellow, 40",1,672.29
+SO55305 - 1,2019-10-23,Germany,Bikes,"Road-750 Black, 58",1,323.99
+SO55305 - 10,2019-10-23,Germany,Bikes,"Road-550-W Yellow, 44",3,2016.88
+SO55305 - 11,2019-10-23,Germany,Bikes,"Road-350-W Yellow, 48",1,1020.59
+SO55305 - 12,2019-10-23,Germany,Bikes,"Road-550-W Yellow, 40",3,2016.88
+SO55305 - 13,2019-10-23,Germany,Clothing,"Short-Sleeve Classic Jersey, S",8,259.15
+SO55305 - 14,2019-10-23,Germany,Bikes,"Road-350-W Yellow, 40",1,1020.59
+SO55305 - 15,2019-10-23,Germany,Clothing,"Racing Socks, M",6,32.36
+SO55305 - 16,2019-10-23,Germany,Clothing,"Racing Socks, L",7,37.76
+SO55305 - 17,2019-10-23,Germany,Bikes,"Road-750 Black, 44",4,1295.98
+SO55305 - 18,2019-10-23,Germany,Bikes,"Road-250 Black, 58",5,7330.05
+SO55305 - 19,2019-10-23,Germany,Bikes,"Road-350-W Yellow, 44",5,5102.97
+SO55305 - 2,2019-10-23,Germany,Accessories,"Sport-100 Helmet, Black",1,20.99
+SO55305 - 3,2019-10-23,Germany,Bikes,"Road-750 Black, 52",2,647.99
+SO55305 - 4,2019-10-23,Germany,Bikes,"Road-550-W Yellow, 48",3,2016.88
+SO55305 - 5,2019-10-23,Germany,Components,LL Road Pedal,2,48.59
+SO55305 - 6,2019-10-23,Germany,Bikes,"Road-250 Black, 44",1,1466.01
+SO55305 - 7,2019-10-23,Germany,Bikes,"Road-250 Black, 52",1,1466.01
+SO55305 - 8,2019-10-23,Germany,Components,"ML Road Frame-W - Yellow, 44",1,356.9
+SO55305 - 9,2019-10-23,Germany,Components,ML Road Pedal,1,37.25
+SO55306 - 1,2019-10-23,Germany,Clothing,"Half-Finger Gloves, S",3,44.08
+SO55306 - 2,2019-10-23,Germany,Components,"LL Road Frame - Black, 52",2,404.66
+SO55306 - 3,2019-10-23,Germany,Components,HL Road Handlebars,3,216.49
+SO55306 - 4,2019-10-23,Germany,Components,"ML Road Frame-W - Yellow, 44",1,356.9
+SO55307 - 1,2019-10-23,Australia,Bikes,"Touring-3000 Yellow, 50",1,445.41
+SO55307 - 10,2019-10-23,Australia,Bikes,"Touring-2000 Blue, 60",5,3644.55
+SO55307 - 11,2019-10-23,Australia,Bikes,"Touring-1000 Yellow, 60",1,1430.44
+SO55307 - 2,2019-10-23,Australia,Bikes,"Touring-1000 Blue, 60",1,1430.44
+SO55307 - 3,2019-10-23,Australia,Bikes,"Touring-1000 Yellow, 46",1,1430.44
+SO55307 - 4,2019-10-23,Australia,Components,Front Derailleur,4,219.58
+SO55307 - 5,2019-10-23,Australia,Components,Front Brakes,1,63.9
+SO55307 - 6,2019-10-23,Australia,Components,Chain,1,12.14
+SO55307 - 7,2019-10-23,Australia,Bikes,"Touring-1000 Blue, 46",1,1430.44
+SO55307 - 8,2019-10-23,Australia,Bikes,"Touring-3000 Yellow, 44",2,890.82
+SO55307 - 9,2019-10-23,Australia,Bikes,"Touring-3000 Blue, 50",2,890.82
+SO55308 - 1,2019-10-23,Canada,Bikes,"Mountain-200 Black, 42",1,1376.99
+SO55308 - 2,2019-10-23,Canada,Clothing,"Women's Mountain Shorts, S",3,125.98
+SO55308 - 3,2019-10-23,Canada,Clothing,"Women's Mountain Shorts, M",1,41.99
+SO55308 - 4,2019-10-23,Canada,Clothing,"Women's Mountain Shorts, L",2,83.99
+SO55309 - 1,2019-10-24,Germany,Accessories,Hitch Rack - 4-Bike,8,576.0
+SO55309 - 10,2019-10-24,Germany,Clothing,"Long-Sleeve Logo Jersey, M",10,299.94
+SO55309 - 11,2019-10-24,GERMANY ,Bikes,"Touring-1000 Yellow, 60",8,11443.54
+SO55309 - 12,2019-10-24,Germany,Components,HL Touring Seat/Saddle,1,31.58
+SO55309 - 13,2019-10-24,Germany,Components,"HL Touring Frame - Blue, 60",4,2409.38
+SO55309 - 14,2019-10-24,Germany,Bikes,"Touring-3000 Blue, 54",5,2227.05
+SO55309 - 15,2019-10-24,Germany,Bikes,"Touring-1000 Yellow, 46",10,14304.42
+SO55309 - 16,2019-10-24,Germany,Accessories,"Sport-100 Helmet, Blue",4,83.98
+SO55309 - 17,2019-10-24,Germany,Components,"LL Touring Frame - Yellow, 50",2,400.1
+SO55309 - 18,2019-10-24,Germany,Clothing,"Short-Sleeve Classic Jersey, L",6,194.36
+SO55309 - 19,2019-10-24,Germany,Components,"HL Touring Frame - Blue, 54",2,1204.69
+SO55309 - 2,2019-10-24,Germany,Clothing,"Classic Vest, M",9,342.9
+SO55309 - 20,2019-10-24,Germany,Bikes,"Touring-2000 Blue, 46",1,728.91
+SO55309 - 21,2019-10-24,Germany,Accessories,"Sport-100 Helmet, Black",5,104.97
+SO55309 - 22,2019-10-24,Germany,Bikes,"Touring-3000 Blue, 50",3,1336.23
+SO55309 - 23,2019-10-24,Germany,Bikes,"Touring-3000 Blue, 58",1,445.41
+SO55309 - 24,2019-10-24,Germany,Clothing,"Half-Finger Gloves, M",7,102.86
+SO55309 - 25,2019-10-24,GERMANY ,Bikes,"Touring-3000 Yellow, 44",7,3117.87
+SO55309 - 26,2019-10-24,Germany,Components,"LL Touring Frame - Yellow, 62",4,800.21
+SO55309 - 27,2019-10-24,Germany,Accessories,Water Bottle - 30 oz.,10,29.94
+SO55309 - 28,2019-10-24,Germany,Accessories,Patch Kit/8 Patches,6,8.24
+SO55309 - 29,2019-10-24,Germany,Accessories,Bike Wash - Dissolver,13,58.74
+SO55309 - 3,2019-10-24,Germany,Clothing,"Half-Finger Gloves, S",9,132.25
+SO55309 - 30,2019-10-24,Germany,Clothing,"Half-Finger Gloves, L",2,29.39
+SO55309 - 31,2019-10-24,Germany,Clothing,AWC Logo Cap,8,43.15
+SO55309 - 32,2019-10-24,Germany,Accessories,Hydration Pack - 70 oz.,15,430.98
+SO55309 - 33,2019-10-24,Germany,Clothing,"Long-Sleeve Logo Jersey, L",16,417.92
+SO55309 - 34,2019-10-24,Germany,Clothing,"Classic Vest, S",14,505.31
+SO55309 - 35,2019-10-24,Germany,Accessories,"Sport-100 Helmet, Red",3,62.98
+SO55309 - 36,2019-10-24,Germany,Components,"LL Touring Frame - Blue, 50",2,400.1
+SO55309 - 4,2019-10-24,Germany,,"Short-Sleeve Classic Jersey, S",4,129.58
+SO55309 - 5,2019-10-24,Germany,Components,"HL Touring Frame - Yellow, 60",2,1204.69
+SO55309 - 6,2019-10-24,Germany,Bikes,"Touring-1000 Yellow, 50",1,1430.44
+SO55309 - 7,2019-10-24,Germany,Clothing,"Short-Sleeve Classic Jersey, XL",10,323.94
+SO55309 - 8,2019-10-24,Germany,Clothing,"Long-Sleeve Logo Jersey, XL",7,209.96
+SO55309 - 9,2019-10-24,Germany,Bikes,"Touring-2000 Blue, 60",3,2186.73
+SO55310 - 1,2019-10-25,Southwest,Clothing,"Racing Socks, L",6,32.36
+SO55310 - 10,2019-10-25,Southwest,Bikes,"Road-750 Black, 52",3,971.98
+SO55310 - 2,2019-10-25,Southwest,Clothing,AWC Logo Cap,4,21.58
+SO55310 - 3,2019-10-25,Southwest,Bikes,"Road-350-W Yellow, 40",1,1020.59
+SO55310 - 4,2019-10-25,Southwest,Clothing,"Racing Socks, M",6,32.36
+SO55310 - 5,2019-10-25,Southwest,Accessories,Hitch Rack - 4-Bike,3,216.0
+SO55310 - 6,2019-10-25,Southwest,Components,LL Road Pedal,3,72.88
+SO55310 - 7,2019-10-25,Southwest,Clothing,"Classic Vest, S",1,38.1
+SO55310 - 8,2019-10-25,Southwest,Clothing,"Short-Sleeve Classic Jersey, XL",4,129.58
+SO55310 - 9,2019-10-25,Southwest,Bikes,"Road-350-W Yellow, 48",7,7144.16
+SO55311 - 1,2019-10-25,France,Clothing,"Short-Sleeve Classic Jersey, S",6,194.36
+SO55311 - 10,2019-10-25,France,Bikes,"Road-350-W Yellow, 40",2,2041.19
+SO55311 - 11,2019-10-25,France,Accessories,"Sport-100 Helmet, Black",8,167.95
+SO55311 - 12,2019-10-25,France,Accessories,"Sport-100 Helmet, Blue",5,104.97
+SO55311 - 13,2019-10-25,France,Bikes,"Road-750 Black, 48",9,2915.95
+SO55311 - 14,2019-10-25,France,Accessories,Bike Wash - Dissolver,5,23.85
+SO55311 - 15,2019-10-25,France,Components,LL Road Pedal,4,97.18
+SO55311 - 16,2019-10-25,France,Clothing,"Half-Finger Gloves, M",8,117.55
+SO55311 - 17,2019-10-25,France,Clothing,"Half-Finger Gloves, S",5,73.47
+SO55311 - 18,2019-10-25,France,Components,"ML Road Frame-W - Yellow, 44",2,713.8
+SO55311 - 19,2019-10-25,France,Clothing,"Racing Socks, L",1,5.39
+SO55311 - 2,2019-10-25, france,Accessories,Hitch Rack - 4-Bike,6,432.0
+SO55311 - 20,2019-10-25,France,Components,"LL Road Frame - Black, 58",2,404.66
+SO55311 - 21,2019-10-25,France,Accessories,Water Bottle - 30 oz.,12,34.04
+SO55311 - 22,2019-10-25,France,Clothing,"Short-Sleeve Classic Jersey, XL",13,398.94
+SO55311 - 23,2019-10-25,France,Components,ML Road Pedal,2,74.51
+SO55311 - 24,2019-10-25,France,Components,"LL Road Frame - Black, 52",1,202.33
+SO55311 - 25,2019-10-25,France,Clothing,"Half-Finger Gloves, L",8,117.55
+SO55311 - 26,2019-10-25,France,Clothing,AWC Logo Cap,4,21.58
+SO55311 - 27,2019-10-25,France,Components,"ML Road Frame-W - Yellow, 48",3,1070.69
+SO55311 - 28,2019-10-25,France,Accessories,Patch Kit/8 Patches,2,2.75
+SO55311 - 29,2019-10-25,France,Clothing,"Long-Sleeve Logo Jersey, L",9,269.95
+SO55311 - 3,2019-10-25,France,Clothing,"Long-Sleeve Logo Jersey, M",3,89.98
+SO55311 - 30,2019-10-25,France,Clothing,"Short-Sleeve Classic Jersey, L",16,451.36
+SO55311 - 4,2019-10-25,France,Accessories,Hydration Pack - 70 oz.,9,296.95
+SO55311 - 5,2019-10-25,France,Clothing,"Classic Vest, S",14,505.31
+SO55311 - 6,2019-10-25,France,Components,HL Road Pedal,3,145.78
+SO55311 - 7,2019-10-25,France,Clothing,"Classic Vest, M",11,397.03
+SO55311 - 8,2019-10-25,France,Clothing,"Long-Sleeve Logo Jersey, XL",1,29.99
+SO55311 - 9,2019-10-25,France,Accessories,"Sport-100 Helmet, Red",7,146.96
+SO55312 - 1,2019-10-25,Germany,Clothing,"Short-Sleeve Classic Jersey, L",1,32.39
+SO55312 - 2,2019-10-25,Germany,Bikes,"Road-550-W Yellow, 48",1,672.29
+SO55313 - 1,2019-10-26,Southeast,Bikes,"Road-350-W Yellow, 48",1,1020.59
+SO55313 - 2,2019-10-26,Southeast,Components,LL Road Pedal,1,24.29
+SO55313 - 3,2019-10-26,Southeast,Clothing,"Racing Socks, L",11,56.21
+SO55313 - 4,2019-10-26,Southeast,Accessories,"Sport-100 Helmet, Black",1,20.99
+SO55313 - 5,2019-10-26,Southeast,Components,"ML Road Frame-W - Yellow, 44",1,356.9
+SO55313 - 6,2019-10-26,Southeast,Bikes,"Road-750 Black, 48",1,323.99
+SO55313 - 7,2019-10-26,Southeast,Bikes,"Road-350-W Yellow, 40",2,2041.19
+SO55314 - 1,2019-10-26,Central,Clothing,"Women's Mountain Shorts, S",6,251.96
+SO55314 - 2,2019-10-26,Central,Bikes,"Mountain-200 Black, 42",2,2753.99
+SO55314 - 3,2019-10-26,Central,Clothing,"Women's Mountain Shorts, L",8,335.95
+SO55314 - 4,2019-10-26,Central,Clothing,"Women's Mountain Shorts, M",2,83.99
+SO55314 - 5,2019-10-26,Central,Bikes,"Mountain-200 Black, 38",3,4130.98
+SO55315 - 1,2019-10-27,Southwest,Bikes,"Touring-2000 Blue, 54",1,728.91
+SO55315 - 2,2019-10-27,Southwest,Bikes,"Touring-1000 Blue, 60",2,2860.88
+SO55316 - 1,2019-10-27,Germany,Accessories,Hitch Rack - 4-Bike,2,144.0
+SO55317 - 1,2019-10-27,France,Components,ML Road Pedal,3,111.76
+SO55317 - 2,2019-10-27,France,Components,"ML Road Frame-W - Yellow, 44",1,356.9
+SO55318 - 1,2019-10-27,Northwest,Bikes,"Road-750 Black, 52",2,647.99
+SO55318 - 2,2019-10-27,Northwest,Components,HL Road Pedal,1,48.59
+SO55319 - 1,2019-10-28,Southwest,Components,"LL Mountain Frame - Silver, 52",3,475.29
+SO55320 - 1,2019-10-28,Germany,Components,"LL Road Frame - Black, 58",2,404.66
+SO55320 - 4,2019-10-28,Germany,Components,HL Road Handlebars,1,72.16
+SO55320 - 5,2019-10-28,Germany,Components,"ML Road Frame-W - Yellow, 48",1,356.9
+SO55321 - 1,2019-10-29,Germany,Components,"ML Road Frame-W - Yellow, 44",4,1427.59
+SO55322 - 1,2019-10-29,Southwest,Bikes,"Road-550-W Yellow, 48",2,1344.59
+SO55322 - 10,2019-10-29,Southwest,Accessories,Patch Kit/8 Patches,4,5.5
+SO55322 - 11,2019-10-29,Southwest,Accessories,"Sport-100 Helmet, Black",11,218.77
+SO55322 - 12,2019-10-29,Southwest,Accessories,Hydration Pack - 70 oz.,10,329.94
+SO55322 - 13,2019-10-29,Southwest,Accessories,"Sport-100 Helmet, Red",9,188.95
+SO55322 - 14,2019-10-29,Southwest,Clothing,"Long-Sleeve Logo Jersey, L",4,119.98
+SO55322 - 15,2019-10-29,Southwest,Components,ML Road Pedal,1,37.25
+SO55322 - 16,2019-10-29,Southwest,Clothing,"Short-Sleeve Classic Jersey, S",4,129.58
+SO55322 - 17,2019-10-29,Southwest,Clothing,"Racing Socks, L",3,16.18
+SO55322 - 18,2019-10-29,Southwest,Components,HL Road Pedal,2,97.19
+SO55322 - 19,2019-10-29,Southwest,Bikes,"Road-750 Black, 48",6,1943.96
+SO55322 - 2,2019-10-29,Southwest,Bikes,"Road-750 Black, 58",1,323.99
+SO55322 - 20,2019-10-29,Southwest,Clothing,AWC Logo Cap,19,89.25
+SO55322 - 21,2019-10-29,Southwest,Components,LL Road Pedal,2,48.59
+SO55322 - 22,2019-10-29,Southwest,Clothing,"Half-Finger Gloves, M",4,58.78
+SO55322 - 23,2019-10-29,Southwest,Bikes,"Road-350-W Yellow, 42",6,6123.56
+SO55322 - 24,2019-10-29,Southwest,Accessories,Hitch Rack - 4-Bike,8,576.0
+SO55322 - 25,2019-10-29,Southwest,Components,"LL Road Frame - Black, 58",2,404.66
+SO55322 - 26,2019-10-29,Southwest,Accessories,"Sport-100 Helmet, Blue",10,209.94
+SO55322 - 27,2019-10-29,Southwest,Bikes,"Road-250 Black, 48",3,4398.03
+SO55322 - 28,2019-10-29,Southwest,Accessories,Bike Wash - Dissolver,16,66.46
+SO55322 - 29,2019-10-29,Southwest,Components,"ML Road Frame-W - Yellow, 44",1,356.9
+SO55322 - 3,2019-10-29,Southwest,Clothing,"Classic Vest, M",11,397.03
+SO55322 - 30,2019-10-29,Southwest,Clothing,"Long-Sleeve Logo Jersey, M",9,269.95
+SO55322 - 31,2019-10-29,Southwest,Bikes,"Road-550-W Yellow, 40",2,1344.59
+SO55322 - 32,2019-10-29,Southwest,Clothing,"Racing Socks, M",4,21.58
+SO55322 - 33,2019-10-29,Southwest,Clothing,"Long-Sleeve Logo Jersey, XL",7,209.96
+SO55322 - 34,2019-10-29,Southwest,Clothing,"Short-Sleeve Classic Jersey, XL",21,592.41
+SO55322 - 4,2019-10-29,Southwest,Clothing,"Half-Finger Gloves, S",7,102.86
+SO55322 - 5,2019-10-29,Southwest,Clothing,"Classic Vest, S",11,397.03
+SO55322 - 6,2019-10-29,Southwest,Accessories,Water Bottle - 30 oz.,4,11.98
+SO55322 - 7,2019-10-29,Southwest,Clothing,"Half-Finger Gloves, L",3,44.08
+SO55322 - 8,2019-10-29,Southwest,Bikes,"Road-350-W Yellow, 48",7,7144.16
+SO55322 - 9,2019-10-29,Southwest,Clothing,"Short-Sleeve Classic Jersey, L",10,323.94
+SO55323 - 1,2019-10-29,United Kingdom,Bikes,"Road-750 Black, 52",5,1619.97
+SO55323 - 10,2019-10-29,United Kingdom,Accessories,Hydration Pack - 70 oz.,17,488.45
+SO55323 - 11,2019-10-29,United Kingdom,Clothing,AWC Logo Cap,12,61.32
+SO55323 - 12,2019-10-29,United Kingdom,Components,"LL Road Frame - Black, 52",2,404.66
+SO55323 - 13,2019-10-29,United Kingdom,Components,"HL Road Frame - Red, 62",2,1717.8
+SO55323 - 14,2019-10-29,United Kingdom,Bikes,"Road-250 Black, 44",3,4398.03
+SO55323 - 15,2019-10-29,United Kingdom,Clothing,"Half-Finger Gloves, M",14,194.88
+SO55323 - 16,2019-10-29,United Kingdom,Clothing,"Classic Vest, M",6,228.6
+SO55323 - 17,2019-10-29,United Kingdom,Accessories,Bike Wash - Dissolver,8,38.16
+SO55323 - 18,2019-10-29,United Kingdom,Components,HL Road Pedal,1,48.59
+SO55323 - 19,2019-10-29,United Kingdom,Accessories,"Sport-100 Helmet, Red",14,278.44
+SO55323 - 2,2019-10-29,United Kingdom,Accessories,Water Bottle - 30 oz.,10,29.94
+SO55323 - 20,2019-10-29,United Kingdom,Bikes,"Road-550-W Yellow, 42",2,1344.59
+SO55323 - 21,2019-10-29,United Kingdom,Clothing,"Long-Sleeve Logo Jersey, XL",2,59.99
+SO55323 - 22,2019-10-29,United Kingdom,Components,"HL Road Frame - Red, 44",2,1717.8
+SO55323 - 23,2019-10-29,United Kingdom,Components,"ML Road Frame-W - Yellow, 38",2,713.8
+SO55323 - 24,2019-10-29,United Kingdom,,"Classic Vest, S",9,342.9
+SO55323 - 25,2019-10-29,United Kingdom,Components,"ML Road Frame-W - Yellow, 44",2,713.8
+SO55323 - 26,2019-10-29,United Kingdom,Clothing,"Half-Finger Gloves, S",8,117.55
+SO55323 - 27,2019-10-29,United Kingdom,Components,LL Road Pedal,1,24.29
+SO55323 - 28,2019-10-29,United Kingdom,Accessories,Hitch Rack - 4-Bike,11,750.29
+SO55323 - 29,2019-10-29,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, L",10,323.94
+SO55323 - 3,2019-10-29,United Kingdom,Clothing,"Racing Socks, M",5,26.97
+SO55323 - 30,2019-10-29,United Kingdom,Accessories,Patch Kit/8 Patches,2,2.75
+SO55323 - 31,2019-10-29,United Kingdom,Accessories,"Sport-100 Helmet, Black",8,167.95
+SO55323 - 32,2019-10-29,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, XL",12,368.26
+SO55323 - 33,2019-10-29,United Kingdom,Clothing,"Half-Finger Gloves, L",2,29.39
+SO55323 - 34,2019-10-29,United Kingdom,Bikes,"Road-350-W Yellow, 48",9,9185.35
+SO55323 - 35,2019-10-29,United Kingdom,Clothing,"Short-Sleeve Classic Jersey, S",10,323.94
+SO55323 - 36,2019-10-29,United Kingdom,Bikes,"Road-750 Black, 48",3,971.98
+SO55323 - 37,2019-10-29,United Kingdom,Bikes,"Road-250 Black, 52",3,4398.03
+SO55323 - 38,2019-10-29,United Kingdom,Bikes,"Road-550-W Yellow, 38",2,1344.59
+SO55323 - 39,2019-10-29,United Kingdom,Clothing,"Racing Socks, L",5,26.97
+SO55323 - 4,2019-10-29,United Kingdom,Clothing,"Long-Sleeve Logo Jersey, M",8,239.95
+SO55323 - 5,2019-10-29,United Kingdom,Components,ML Road Pedal,2,74.51
+SO55323 - 6,2019-10-29,United Kingdom,Bikes,"Road-350-W Yellow, 40",5,5102.97
+SO55323 - 7,2019-10-29,United Kingdom,Accessories,"Sport-100 Helmet, Blue",8,167.95
+SO55323 - 8,2019-10-29,United Kingdom,Clothing,"Long-Sleeve Logo Jersey, L",12,340.97
+SO55323 - 9,2019-10-29,United Kingdom,Components,HL Road Handlebars,2,144.32
+SO55324 - 1,2019-10-29,Central,Bikes,"Road-250 Black, 44",3,4398.03
+SO55324 - 10,2019-10-29,Central,Bikes,"Road-550-W Yellow, 40",1,672.29
+SO55324 - 11,2019-10-29,Central,Accessories,Hitch Rack - 4-Bike,8,576.0
+SO55324 - 12,2019-10-29,Central,Clothing,"Long-Sleeve Logo Jersey, M",2,59.99
+SO55324 - 13,2019-10-29,Central,Components,"LL Road Frame - Black, 58",2,404.66
+SO55324 - 14,2019-10-29,Central,Clothing,"Half-Finger Gloves, S",8,117.55
+SO55324 - 15,2019-10-29,Central,Clothing,"Short-Sleeve Classic Jersey, XL",13,398.94
+SO55324 - 16,2019-10-29,Central,Accessories,Hydration Pack - 70 oz.,11,343.82
+SO55324 - 17,2019-10-29,Central,Clothing,"Half-Finger Gloves, M",14,194.88
+SO55324 - 18,2019-10-29,Central,Clothing,AWC Logo Cap,7,37.76
+SO55324 - 19,2019-10-29,Central,Clothing,"Long-Sleeve Logo Jersey, XL",6,179.96
+SO55324 - 2,2019-10-29,Central,Bikes,"Road-550-W Yellow, 38",1,672.29
+SO55324 - 20,2019-10-29,Central,Clothing,"Long-Sleeve Logo Jersey, L",15,391.8
+SO55324 - 21,2019-10-29,Central,Accessories,"Sport-100 Helmet, Black",15,274.23
+SO55324 - 22,2019-10-29,Central,Bikes,"Road-550-W Yellow, 48",6,4033.76
+SO55324 - 23,2019-10-29,Central,Clothing,"Short-Sleeve Classic Jersey, L",14,429.63
+SO55324 - 24,2019-10-29,Central,Bikes,"Road-350-W Yellow, 40",3,3061.78
+SO55324 - 25,2019-10-29,Central,Components,"ML Road Frame-W - Yellow, 48",2,713.8
+SO55324 - 26,2019-10-29,Central,Components,"ML Road Frame-W - Yellow, 38",4,1427.59
+SO55324 - 27,2019-10-29,Central,Components,ML Road Pedal,1,37.25
+SO55324 - 28,2019-10-29,Central,Bikes,"Road-750 Black, 58",2,647.99
+SO55324 - 29,2019-10-29,Central,Clothing,"Half-Finger Gloves, L",7,102.86
+SO55324 - 3,2019-10-29,Central,Accessories,"Sport-100 Helmet, Blue",4,83.98
+SO55324 - 30,2019-10-29,Central,Accessories,Bike Wash - Dissolver,11,49.71
+SO55324 - 31,2019-10-29,Central,Clothing,"Short-Sleeve Classic Jersey, S",2,64.79
+SO55324 - 32,2019-10-29,Central,Bikes,"Road-250 Black, 48",2,2932.02
+SO55324 - 33,2019-10-29,Central,Accessories,"Sport-100 Helmet, Red",6,125.96
+SO55324 - 34,2019-10-29,Central,Components,"LL Road Frame - Black, 52",1,202.33
+SO55324 - 35,2019-10-29,Central,Bikes,"Road-750 Black, 48",9,2915.95
+SO55324 - 36,2019-10-29,Central,Clothing,"Racing Socks, L",4,21.58
+SO55324 - 37,2019-10-29,Central,Bikes,"Road-350-W Yellow, 42",4,4082.38
+SO55324 - 38,2019-10-29,Central,Clothing,"Classic Vest, M",6,228.6
+SO55324 - 4,2019-10-29,Central,Components,HL Road Pedal,2,97.19
+SO55324 - 5,2019-10-29,Central,Bikes,"Road-750 Black, 52",2,647.99
+SO55324 - 6,2019-10-29,Central,Accessories,Water Bottle - 30 oz.,20,52.15
+SO55324 - 7,2019-10-29,Central,Clothing,"Classic Vest, S",6,228.6
+SO55324 - 8,2019-10-29,Central,Accessories,Patch Kit/8 Patches,5,6.87
+SO55324 - 9,2019-10-29,Central,Clothing,"Racing Socks, M",1,5.39
+SO55325 - 1,2019-10-29,Northwest,Bikes,"Touring-1000 Blue, 46",6,8582.65
+SO55325 - 10,2019-10-29,Northwest,Bikes,"Touring-3000 Blue, 58",4,1781.64
+SO55325 - 11,2019-10-29,Northwest,Components,"LL Touring Frame - Yellow, 62",2,400.1
+SO55325 - 12,2019-10-29,Northwest,Bikes,"Touring-1000 Blue, 60",9,12873.98
+SO55325 - 13,2019-10-29,Northwest,Bikes,"Touring-2000 Blue, 60",2,1457.82
+SO55325 - 14,2019-10-29,Northwest,Components,"LL Touring Frame - Yellow, 44",1,200.05
+SO55325 - 15,2019-10-29,Northwest,Bikes,"Touring-2000 Blue, 54",6,4373.46
+SO55325 - 16,2019-10-29,Northwest,Bikes,"Touring-1000 Blue, 50",3,4291.33
+SO55325 - 17,2019-10-29,Northwest,Components,"HL Touring Frame - Yellow, 54",2,1204.69
+SO55325 - 2,2019-10-29,Northwest,Components,"LL Touring Frame - Yellow, 50",1,200.05
+SO55325 - 3,2019-10-29,Northwest,Bikes,"Touring-3000 Yellow, 54",1,445.41
+SO55325 - 4,2019-10-29,Northwest,Bikes,"Touring-3000 Yellow, 44",8,3563.28
+SO55325 - 5,2019-10-29,Northwest,Components,"HL Touring Frame - Blue, 54",7,4216.42
+SO55325 - 6,2019-10-29,Northwest,Components,"HL Touring Frame - Blue, 60",2,1204.69
+SO55325 - 7,2019-10-29,Northwest,Components,HL Touring Handlebars,1,54.94
+SO55325 - 8,2019-10-29,Northwest,Bikes,"Touring-3000 Blue, 50",4,1781.64
+SO55325 - 9,2019-10-29,Northwest,Bikes,"Touring-3000 Yellow, 50",2,890.82
+SO55326 - 1,2019-10-30,Australia,Components,Rear Derailleur,3,218.63
+SO55326 - 2,2019-10-30,Australia,Components,Rear Brakes,2,127.8
+SO55326 - 3,2019-10-30,Australia,Components,HL Crankset,1,242.99
+SO55326 - 4,2019-10-30,Australia,Clothing,"Long-Sleeve Logo Jersey, M",9,269.95
+SO55326 - 5,2019-10-30,Australia,Clothing,"Short-Sleeve Classic Jersey, S",8,259.15
+SO55327 - 1,2019-10-30,Australia,Bikes,"Touring-1000 Yellow, 54",1,1430.44
+SO55328 - 1,2019-10-31,Southeast,Components,"ML Road Frame-W - Yellow, 38",3,1070.69
+SO55328 - 10,2019-10-31,Southeast,Components,"ML Road Frame-W - Yellow, 44",1,356.9
+SO55328 - 11,2019-10-31,Southeast,Bikes,"Road-250 Black, 52",2,2932.02
+SO55328 - 12,2019-10-31,Southeast,Bikes,"Road-250 Black, 44",2,2932.02
+SO55328 - 13,2019-10-31,Southeast,Components,"LL Road Frame - Black, 58",2,404.66
+SO55328 - 14,2019-10-31,Southeast,Clothing,"Classic Vest, S",23,763.11
+SO55328 - 15,2019-10-31,Southeast,Bikes,"Road-350-W Yellow, 42",4,4082.38
+SO55328 - 16,2019-10-31,Southeast,Clothing,"Half-Finger Gloves, L",8,117.55
+SO55328 - 17,2019-10-31,Southeast,Clothing,"Long-Sleeve Logo Jersey, XL",2,59.99
+SO55328 - 18,2019-10-31,Southeast,Clothing,"Classic Vest, M",14,505.31
+SO55328 - 19,2019-10-31,Southeast,Clothing,"Short-Sleeve Classic Jersey, L",12,368.26
+SO55328 - 2,2019-10-31,SOUTHEAST ,Clothing,"Half-Finger Gloves, M",9,132.25
+SO55328 - 20,2019-10-31,Southeast,Accessories,Water Bottle - 30 oz.,8,23.95
+SO55328 - 21,2019-10-31,Southeast,Bikes,"Road-750 Black, 52",6,1943.96
+SO55328 - 22,2019-10-31,Southeast,Clothing,"Half-Finger Gloves, S",6,88.16
+SO55328 - 23,2019-10-31,Southeast,Clothing,"Short-Sleeve Classic Jersey, XL",4,129.58
+SO55328 - 24,2019-10-31,Southeast,Accessories,"Sport-100 Helmet, Blue",17,310.8
+SO55328 - 25,2019-10-31,Southeast,Accessories,Bike Wash - Dissolver,4,19.08
+SO55328 - 26,2019-10-31,Southeast,Bikes,"Road-550-W Yellow, 40",2,1344.59
+SO55328 - 27,2019-10-31,Southeast,Clothing,"Long-Sleeve Logo Jersey, L",6,179.96
+SO55328 - 28,2019-10-31,Southeast,Bikes,"Road-550-W Yellow, 48",2,1344.59
+SO55328 - 29,2019-10-31,Southeast,Accessories,Hydration Pack - 70 oz.,6,197.96
+SO55328 - 3,2019-10-31,Southeast,Bikes,"Road-350-W Yellow, 40",1,1020.59
+SO55328 - 30,2019-10-31,Southeast,Components,"LL Road Frame - Black, 52",1,202.33
+SO55328 - 31,2019-10-31,Southeast,Components,HL Road Handlebars,1,72.16
+SO55328 - 32,2019-10-31,Southeast,Clothing,"Racing Socks, L",4,21.58
+SO55328 - 33,2019-10-31,Southeast,Accessories,Hitch Rack - 4-Bike,10,720.0
+SO55328 - 34,2019-10-31,Southeast,Bikes,"Road-750 Black, 58",4,1295.98
+SO55328 - 35,2019-10-31,Southeast,Clothing,"Short-Sleeve Classic Jersey, S",10,323.94
+SO55328 - 36,2019-10-31,Southeast,Components,"HL Road Frame - Red, 44",2,1717.8
+SO55328 - 37,2019-10-31,Southeast,Bikes,"Road-750 Black, 48",4,1295.98
+SO55328 - 38,2019-10-31,Southeast,Bikes,"Road-350-W Yellow, 48",3,3061.78
+SO55328 - 39,2019-10-31,Southeast,Clothing,AWC Logo Cap,4,21.58
+SO55328 - 4,2019-10-31,Southeast,Components,ML Road Pedal,3,111.76
+SO55328 - 40,2019-10-31,Southeast,Accessories,"Sport-100 Helmet, Black",11,218.77
+SO55328 - 41,2019-10-31,Southeast,Bikes,"Road-550-W Yellow, 38",2,1344.59
+SO55328 - 5,2019-10-31,Southeast,Components,"ML Road Frame-W - Yellow, 48",2,713.8
+SO55328 - 6,2019-10-31,Southeast,Accessories,Patch Kit/8 Patches,6,8.24
+SO55328 - 7,2019-10-31,Southeast,Clothing,"Long-Sleeve Logo Jersey, M",6,179.96
+SO55328 - 8,2019-10-31,Southeast,Accessories,"Sport-100 Helmet, Red",6,125.96
+SO55328 - 9,2019-10-31,Southeast,Components,LL Road Pedal,3,72.88
+SO55329 - 1,2019-10-31,Northeast,Bikes,"Touring-3000 Yellow, 62",3,1336.23
+SO55330 - 1,2019-10-31,Northeast,Components,"LL Mountain Frame - Silver, 40",1,158.43
+SO55330 - 2,2019-10-31,Northeast,Components,"LL Mountain Frame - Black, 42",2,299.75
+SO55330 - 3,2019-10-31,Northeast,Bikes,"Mountain-200 Black, 38",2,2753.99
+SO55330 - 4,2019-10-31,Northeast,Components,"ML Mountain Frame-W - Silver, 42",1,218.45
+SO55331 - 1,2019-10-31,Southeast,Bikes,"Mountain-200 Silver, 46",2,2783.99
+SO55331 - 10,2019-10-31,Southeast,Bikes,"Mountain-500 Silver, 48",3,1016.98
+SO55331 - 11,2019-10-31,Southeast,Bikes,"Mountain-200 Black, 38",2,2753.99
+SO55331 - 12,2019-10-31,Southeast,Components,HL Mountain Pedal,2,97.19
+SO55331 - 13,2019-10-31,Southeast,Bikes,"Mountain-200 Silver, 38",6,8351.96
+SO55331 - 14,2019-10-31,Southeast,Bikes,"Mountain-500 Black, 48",1,323.99
+SO55331 - 15,2019-10-31,Southeast,Bikes,"Mountain-500 Silver, 44",3,1016.98
+SO55331 - 16,2019-10-31,Southeast,Clothing,"Women's Mountain Shorts, L",7,293.96
+SO55331 - 17,2019-10-31,Southeast,Bikes,"Mountain-200 Black, 42",2,2753.99
+SO55331 - 18,2019-10-31,Southeast,Components,"LL Mountain Frame - Silver, 42",2,316.86
+SO55331 - 19,2019-10-31,Southeast,Bikes,"Mountain-200 Black, 46",1,1376.99
+SO55331 - 2,2019-10-31,Southeast,Components,ML Mountain Pedal,1,37.25
+SO55331 - 20,2019-10-31,Southeast,Clothing,"Women's Mountain Shorts, M",1,41.99
+SO55331 - 21,2019-10-31,Southeast,Bikes,"Mountain-500 Silver, 40",1,338.99
+SO55331 - 22,2019-10-31,Southeast,Bikes,"Mountain-400-W Silver, 40",2,923.39
+SO55331 - 23,2019-10-31,Southeast,Components,"LL Mountain Frame - Silver, 44",2,316.86
+SO55331 - 24,2019-10-31,Southeast,Components,LL Mountain Pedal,1,24.29
+SO55331 - 25,2019-10-31,Southeast,Components,"LL Mountain Frame - Black, 44",1,149.87
+SO55331 - 26,2019-10-31,Southeast,Components,HL Mountain Handlebars,1,72.16
+SO55331 - 27,2019-10-31,Southeast,Components,"ML Mountain Frame-W - Silver, 42",2,436.91
+SO55331 - 28,2019-10-31,Southeast,Bikes,"Mountain-500 Silver, 42",2,677.99
+SO55331 - 3,2019-10-31,Southeast,Components,"HL Mountain Frame - Black, 42",1,809.76
+SO55331 - 4,2019-10-31,Southeast,Bikes,"Mountain-500 Black, 42",4,1295.98
+SO55331 - 5,2019-10-31,Southeast,Components,"ML Mountain Frame-W - Silver, 40",3,655.36
+SO55331 - 6,2019-10-31,Southeast,Components,ML Mountain Handlebars,4,148.61
+SO55331 - 7,2019-10-31,Southeast,Bikes,"Mountain-400-W Silver, 42",1,461.69
+SO55331 - 8,2019-10-31,Southeast,Components,"HL Mountain Frame - Silver, 38",3,2456.1
+SO55331 - 9,2019-10-31,Southeast,Bikes,"Mountain-400-W Silver, 46",3,1385.08
+SO55238 - 12,2019-10-03,Central,Bikes,"Road-350-W Yellow, 40",2,2041.19
+SO55253 - 11,2019-10-07,Southeast,Bikes,"Mountain-500 Black, 44",3,971.98
+SO55268 - 8,2019-10-12,United Kingdom,,"Women's Mountain Shorts, M",2,83.99
+SO55268 - 48,2019-10-12,United Kingdom,Bikes,"Mountain-500 Silver, 42",4,1355.98
+SO55256 - 22,2019-10-07,Southwest,Components,HL Crankset,4,971.98
+SO55297 - 8,2019-10-20,Canada,Bikes,"Mountain-200 Black, 42",6,8261.96
+SO55256 - 20,2019-10-07,Southwest,Bikes,"Touring-3000 Blue, 62",3,1336.23
+SO55331 - 24,2019-10-31,Southeast,Components,LL Mountain Pedal,1,24.29
+SO55254 - 29,2019-10-07,Germany,Bikes,"Touring-1000 Yellow, 50",5,7152.21
+SO55248 - 10,2019-10-05,Northeast,Bikes,"Road-750 Black, 58",3,971.98
+SO55324 - 3,2019-10-29,Central,Accessories,"Sport-100 Helmet, Blue",4,83.98
+SO55234 - 4,2019-10-02,Southeast,Bikes,"Mountain-500 Black, 52",2,647.99
+SO55252 - 45,2019-10-06,France,Components,ML Mountain Handlebars,1,37.15
+SO55264 - 18,2019-10-11,Southwest,Components,ML Road Pedal,2,74.51
+SO55269 - 33,2019-10-13,Northwest,Clothing,"Half-Finger Gloves, L",7,102.86
+SO55243 - 12,2019-10-04,Canada,Components,"ML Road Frame-W - Yellow, 38",3,1070.69
+SO55299 - 21,2019-10-21,Northwest,Bikes,"Touring-2000 Blue, 54",4,2915.64
+SO55322 - 14,2019-10-29,Southwest,Clothing,"Long-Sleeve Logo Jersey, L",4,119.98
+TOTAL,,,,,7457,2282115.52

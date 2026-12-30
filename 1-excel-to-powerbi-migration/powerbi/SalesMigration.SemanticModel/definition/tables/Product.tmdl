@@ -1,0 +1,53 @@
+/// One row per product
+table Product
+
+	column ProductKey
+		dataType: int64
+		isHidden
+		isKey
+		summarizeBy: none
+		sourceColumn: ProductKey
+
+	column SKU
+		dataType: string
+		summarizeBy: none
+		sourceColumn: SKU
+
+	column Product
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Product
+
+	column Subcategory
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Subcategory
+
+	column Category
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Category
+
+	column Color
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Color
+
+	column 'List Price'
+		dataType: decimal
+		formatString: \$#,0.00;(\$#,0.00);\$#,0.00
+		summarizeBy: none
+		sourceColumn: List Price
+
+	partition Product = m
+		mode: import
+		source =
+				let
+				    Book = Excel.Workbook(File.Contents(ProjectFolder & "data\AdventureWorks Sales.xlsx"), null, true),
+				    Sheet = Book{[Item="Product_data",Kind="Sheet"]}[Data],
+				    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+				    Keep = Table.SelectColumns(Headers, {"ProductKey","SKU","Product","Subcategory","Category","Color","List Price"}),
+				    Types = Table.TransformColumnTypes(Keep, {{"ProductKey", Int64.Type}, {"SKU", type text}, {"Product", type text}, {"Subcategory", type text}, {"Category", type text}, {"Color", type text}, {"List Price", Currency.Type}})
+				in
+				    Types
+

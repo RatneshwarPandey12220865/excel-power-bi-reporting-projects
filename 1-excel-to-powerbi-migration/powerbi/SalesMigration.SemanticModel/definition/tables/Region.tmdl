@@ -1,0 +1,36 @@
+/// One row per sales territory
+table Region
+
+	column SalesTerritoryKey
+		dataType: int64
+		isHidden
+		isKey
+		summarizeBy: none
+		sourceColumn: SalesTerritoryKey
+
+	column Region
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Region
+
+	column Country
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Country
+
+	column Group
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Group
+
+	partition Region = m
+		mode: import
+		source =
+				let
+				    Book = Excel.Workbook(File.Contents(ProjectFolder & "data\AdventureWorks Sales.xlsx"), null, true),
+				    Sheet = Book{[Item="Sales Territory_data",Kind="Sheet"]}[Data],
+				    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"SalesTerritoryKey", Int64.Type}, {"Region", type text}, {"Country", type text}, {"Group", type text}})
+				in
+				    Types
+

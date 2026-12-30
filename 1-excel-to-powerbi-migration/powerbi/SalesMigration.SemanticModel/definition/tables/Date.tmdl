@@ -1,0 +1,60 @@
+/// One row per day
+table Date
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Date
+
+	column Year
+		dataType: int64
+		summarizeBy: none
+		sourceColumn: Year
+
+	column 'Month Key'
+		dataType: int64
+		isHidden
+		summarizeBy: none
+		sourceColumn: Month Key
+
+	column Month
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: 'Month Key'
+
+	column 'Month End'
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: Month End
+
+	column 'Fiscal Year'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Fiscal Year
+
+	column 'Fiscal Quarter'
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Fiscal Quarter
+
+	partition Date = m
+		mode: import
+		source =
+				let
+				    Book = Excel.Workbook(File.Contents(ProjectFolder & "data\AdventureWorks Sales.xlsx"), null, true),
+				    Sheet = Book{[Item="Date_data",Kind="Sheet"]}[Data],
+				    Headers = Table.PromoteHeaders(Sheet, [PromoteAllScalars=true]),
+				    Types = Table.TransformColumnTypes(Headers, {{"Date", type date}, {"MonthKey", Int64.Type}, {"Month", type text}, {"Fiscal Year", type text}, {"Fiscal Quarter", type text}}),
+				    Rename = Table.RenameColumns(Types, {{"MonthKey", "Month Key"}}),
+				    AddYear = Table.AddColumn(Rename, "Year", each Date.Year([Date]), Int64.Type),
+				    AddEnd = Table.AddColumn(AddYear, "Month End", each Date.EndOfMonth([Date]), type date),
+				    Keep = Table.SelectColumns(AddEnd, {"Date","Year","Month Key","Month","Month End","Fiscal Year","Fiscal Quarter"})
+				in
+				    Keep
+

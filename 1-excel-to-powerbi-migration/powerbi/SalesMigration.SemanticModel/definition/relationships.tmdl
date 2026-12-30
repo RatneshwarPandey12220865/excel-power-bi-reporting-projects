@@ -1,0 +1,16 @@
+relationship 3a13c4d5-fbcf-5013-9fb7-3033144d9f75
+	fromColumn: Sales.'Order Date'
+	toColumn: Date.Date
+
+relationship d063d0d8-8fdf-560f-98ad-02cc106bfeeb
+	fromColumn: Sales.ProductKey
+	toColumn: Product.ProductKey
+
+relationship a243ef38-7f8a-5341-b8c3-97c9213d6b4d
+	fromColumn: Sales.SalesTerritoryKey
+	toColumn: Region.SalesTerritoryKey
+
+relationship 1e3d10dd-d988-535e-aaa7-018cdc6ef684
+	fromColumn: 'Legacy Report'.'Month Start'
+	toColumn: Date.Date
+
