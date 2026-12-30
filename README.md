@@ -59,6 +59,14 @@ What the quality checks find:
 | Order items whose product is not in the product file | 0 |
 | Orders where payments differ from items plus freight by more than R$ 0.05 | 323 |
 
-## If you move the folder
+## Opening the Power BI files
 
-In Power BI, go to **Transform data > Edit parameters** and change `ProjectFolder` to the new project path, ending with a backslash. Project 2 finds its own folder.
+1. If the project is not in the folder it was built in, go to **Transform data > Edit parameters** and set `ProjectFolder` to your own path, ending with a backslash: the `1-excel-to-powerbi-migration` folder for Project 1, or `3-multi-source-dashboard` for Project 3.
+2. The files hold no data, so visuals are blank at first. Click **Refresh now** in the bar above the report. If the bar comes back, click it again: the first refresh links the tables and the second loads the data.
+
+Project 2 finds its own folder, so it needs no change.
+
+## Data credits
+
+- AdventureWorks Sales sample: Microsoft, `microsoft/powerbi-desktop-samples`.
+- Brazilian E-Commerce Public Dataset: Olist. Kaggle lists it under CC BY-NC-SA 4.0, so it is for non-commercial use.

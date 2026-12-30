@@ -8,6 +8,8 @@ model Model
 
 annotation __PBI_TimeIntelligenceEnabled = 0
 
+annotation PBI_QueryOrder = ["ProjectFolder", "Sales", "Date", "Product", "Region", "Legacy Report"]
+
 ref table Sales
 ref table Date
 ref table Product

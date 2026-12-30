@@ -37,16 +37,16 @@ table 'Quality Checks'
 
 	/// Result of the check on the current row
 	measure 'Issues Found' =
-			SWITCH(
+			IF(HASONEVALUE('Quality Checks'[ID]), SWITCH(
 			    MAX('Quality Checks'[ID]),
 			    1, [Duplicate Key Rows], 2, [Blank Key Rows], 3, [Delivered Without Date], 4, [Products Without Category],
 			    5, [Products Without Translation], 6, [Orders Without Items], 7, [Orders Without Payment],
 			    8, [Items Without Product], 9, [Mismatched Orders]
-			)
+			))
 		formatString: #,0
 
 	/// Pass when no issues were found
-	measure 'Check Status' = IF([Issues Found] = 0, "Pass", "Review")
+	measure 'Check Status' = IF(NOT ISBLANK([Issues Found]), IF([Issues Found] = 0, "Pass", "Review"))
 
 	/// How many checks found something
 	measure 'Checks To Review' = COUNTROWS(FILTER(VALUES('Quality Checks'[ID]), [Issues Found] > 0)) + 0
